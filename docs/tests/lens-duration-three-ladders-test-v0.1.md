@@ -1,7 +1,21 @@
 # Duration: Three Candidate Ladders
 
 Date: 2026-09-13
-Status: Tested candidates; no ladder adopted.
+Status: Historical candidate comparison. Exact tenfold progression was adopted
+later; the ordinary starting increment was revised to six seconds on 2026-10-08.
+
+## Subsequent Decision - 2026-10-08
+
+The user initially approved three seconds, then revisited the six-second
+candidate for its cleaner early arithmetic and more meaningful persistence
+beyond a single three-second round. The user explicitly agreed to replace the
+ordinary duration increment with six seconds. Combat rounds stay three seconds;
+the tenfold progression, Profile/Lens departures, sustaining rules, and existing
+20% surplus conversion are unchanged. Six seconds is a duration ceiling for +1,
+not a mandatory minimum lifetime. Instantaneous adds no duration component.
+The familiar-interval alternative is not adopted. Preserve the original tests
+below as historical comparisons; their unadopted-status wording is superseded
+only where the current baseline and terminology record subsequent decisions.
 
 ## Objective
 

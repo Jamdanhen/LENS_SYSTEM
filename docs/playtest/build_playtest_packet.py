@@ -3,6 +3,7 @@
 from decimal import Decimal, ROUND_FLOOR
 from html import escape
 from pathlib import Path
+import argparse
 import json
 import re
 
@@ -69,7 +70,7 @@ def footer(c, doc):
     c.line(MARGIN, 35, WIDTH - MARGIN, 35)
     c.setFillColor(INK)
     c.setFont("Helvetica", 8)
-    c.drawString(MARGIN, 23, "LENS / First Playable Packet / v0.1 / 2026-09-17")
+    c.drawString(MARGIN, 23, "LENS / First Playable Packet / v0.1 / 2026-10-26")
     c.drawRightString(WIDTH - MARGIN, 23, str(doc.page))
     c.restoreState()
 
@@ -110,6 +111,12 @@ def packet_pdf():
             columns = len(rows[0])
             if table_header[:2] == ["Attribute", "Rating"]:
                 widths = [CONTENT * .19, CONTENT * .10, CONTENT * .71]
+            elif table_header[0] == "Item":
+                widths = [CONTENT * .26, CONTENT * .63, CONTENT * .11]
+            elif table_header[0] == "Added band":
+                widths = [CONTENT * .18, CONTENT * .44, CONTENT * .38]
+            elif table_header[0] == "Declared recipients N":
+                widths = [CONTENT * .34, CONTENT * .36, CONTENT * .30]
             elif columns == 2:
                 widths = [CONTENT * .38, CONTENT * .62]
             elif columns == 3:
@@ -336,6 +343,62 @@ def check_math():
     check("ordinary99 at120", effects(120, 99), 3)
     check("area original25 plus2", d(25) * (1 + d('.2') * 2), d(35))
     check("duration original6 plus5", d(6) * (1 + d('.2') * 5), d(12))
+    check("compound complete capability mean", (d(80) + d(40)) / 2, d(60))
+    check("compound lowest required Function once", floor(d(60) * d('.5') * d('.98')), 29)
+    check("compound one Effect-Level budget", effects(29, 18), 2)
+    check("distinct D2 plus D1 curve once", d('.98') * d('.6') ** (2 + 1 - 1), d('.3528'))
+    q = 6 + 5
+    check("Mara unencumbered pounds", 20 * q, 220)
+    check("Mara fully engaged pounds", 30 * q, 330)
+    for weight, levels in [(220, 0), (230, 0), (253, 3), (286, 6), (308, 8), (330, 10)]:
+        check(f"Mara encumbrance at {weight}lb", max(0, (weight - 20 * q) // q), levels)
+    check("controlled push D1", floor(d('67.32') * d('.98')), 65)
+    check("controlled push output", effects(65, 28), 4)
+    check("controlled push total pounds", 30 * q + 20 * effects(65, 28), 410)
+    # Current worked damage accounting: status pressure never fills damage boxes.
+    check("seven slashes plus restraint3 combined Load", 7 + 3, 10)
+    check("damage1 fills eighth box while restraint remains", 7 + 1 + 3, 11)
+    check("damage1 with three empty boxes has no overflow", max(0, 1 - (10 - 7)), 0)
+    check("eight slashes hit5 fills two boxes", min(5, 10 - 8), 2)
+    check("eight slashes hit5 faces three overflow", max(0, 5 - (10 - 8)), 3)
+    check("zero cancellation leaves seven slashes three Xs", (10 - 3, 3), (7, 3))
+    check("supported two-X exchange preserves three inflicted Xs", (7 - 5, 3 + 2), (2, 5))
+    check("same exchange reaches Load7", (7 - 5) + (3 + 2), 7)
+    for removed, xs, total in [(2, 1, 9), (5, 2, 7), (8, 3, 5)]:
+        check(f"exchange {xs} lasting Xs", 10 - removed + xs, total)
+    check("early exchange one X at eight", 8 - 2 + 1, 7)
+    check("two suitable hours exhaustion", 10 - 2, 8)
+    check("seven suitable hours exhaustion", 10 - 7, 3)
+    check("two suitable wound recovery days", 5 - 2 + 2, 5)
+    check("five suitable wound recovery days retain Xs", 5 - 5 + 2, 2)
+    check("Framework restoration retains pledge", 5 - 3 + 2, 4)
+    check("Framework restoration Effects", effects(63, 40), 3)
+    check("converted marks keep ten occupied", (7 + 3, 0), (10, 0))
+    check("new severity round3 resets readiness", 3 + 5, 8)
+    check("handoff round6 preserves remaining time", 8 - 6, 2)
+    check("failed check round8 next readiness", 8 + 5, 13)
+    check("ten combined asterisks endpoint", 8 + 2, 10)
+    check("five round interval seconds", 5 * 3, 15)
+    check("selected five recipients Final", floor(d(160) * d('.588')), 94)
+    check("selected roll30 Effects", effects(94, 30), 7)
+    check("selected personal cancellations", tuple(max(0, 7 - n) for n in (0, 2, 4)), (7, 5, 3))
+    for n, upper, allocated, result in [(1, 1, 5, 2), (3, 5, 2, 5), (5, 5, 2, 7), (6, 10, 2, 10)]:
+        check(f"selected expansion {n} plus {allocated}", n + upper * allocated // 5, result)
+    check("selected expansion leaves strength5", 7 - 2, 5)
+    check("heavier protection after successful block", 4 - 1 - 2, 1)
+    check("heavier protection after failed block", 4 - 0 - 2, 2)
+    for hit in (1, 2, 3):
+        check(f"heavier protection against {hit}", max(0, hit - 2), 0 if hit < 3 else 1)
+    check("light equipment total", 2 + 10 + 6, 18)
+    check("heavier equipment total", 2 + 40 + 6, 48)
+    check("Q10 unencumbered", 20 * 10, 200)
+    check("target native fraction floors once", floor(d('.73')), 0)
+    check("S2 remainder to S1 before flooring", floor(d('.73') * 10), 7)
+    for band, distance, area in [(1, 25, 10), (5, 400, 160), (10, 12800, 5120)]:
+        check(f"distance ceiling D{band}", 25 * 2 ** (band - 1), distance)
+        check(f"area ceiling +{band}", 10 * 2 ** (band - 1), area)
+    check("ordinary duration +4 seconds", 6 * 10 ** 3, 6000)
+    check("ordinary duration +5 seconds", 6 * 10 ** 4, 60000)
     for name, ratings in {
         "Mara": [[5, 1, 1, 1, 1], [2, 2, 2, 5, 2], [5, 2, 5, 0, 2], [2, 0, 1, 1, 2], [5, 2, 2, 1, 0]],
         "Ilen": [[1, 1, 1, 0, 2], [1, 2, 1, 0, 2], [2, 5, 5, 5, 2], [2, 2, 5, 2, 2], [1, 5, 0, 1, 2]],
@@ -349,14 +412,21 @@ def check_math():
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--packet-only", action="store_true",
+                        help="Refresh the packet without rebuilding character-sheet drafts.")
+    args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     QA.mkdir(parents=True, exist_ok=True)
     checks = check_math()
     packet = packet_pdf()
-    sheet = sheet_pdf()
+    sheet = None if args.packet_only else sheet_pdf()
+    targets = [(packet, 21)]
+    if sheet:
+        targets.append((sheet, 5))
     page_counts = {}
     words_checked = 0
-    for path, expected in [(packet, 12), (sheet, 5)]:
+    for path, expected in targets:
         reader = PdfReader(path)
         page_counts[path.name] = len(reader.pages)
         assert len(reader.pages) == expected, (path.name, len(reader.pages), expected)
@@ -365,19 +435,35 @@ def main():
             assert len(extracted) > 150, (path.name, "near-empty", index)
             assert float(page.mediabox.width) == WIDTH
             assert float(page.mediabox.height) == HEIGHT
+        if path == packet:
+            source = (ROOT / "docs/playtest/lens-first-playable-packet-v0.1.md").read_text(encoding="utf-8")
+            headings = re.findall(r"^# (.+)$", source, flags=re.MULTILINE)
+            assert len(headings) == expected
+            for page, heading in zip(reader.pages, headings):
+                assert heading in " ".join(page.extract_text().split()), heading
+            text = " ".join(" ".join(p.extract_text().split()) for p in reader.pages)
+            for required in ["Damage and Mortal Danger", "Emergency Care", "Selected Recipients",
+                             "Equipment and Scale", "Combined Load", "five-round", "permanent removal",
+                             "floor(U x E / 5)", "Direct-X purchases remain unadopted"]:
+                assert required in text, required
+            for stale in ["Death thresholds", "Death, universal rest", "does not regenerate the older PDF",
+                          "overwhelming threshold", "below overwhelming discard"]:
+                assert stale not in text, stale
         with pdfplumber.open(path) as pdf:
             for index, page in enumerate(pdf.pages, 1):
                 for word in page.extract_words():
                     words_checked += 1
                     assert word["x0"] >= 35 and word["x1"] <= 577, (path.name, index, word)
                     assert word["top"] >= 20 and word["bottom"] <= 776, (path.name, index, word)
-    sheet_text = "\n".join(page.extract_text() for page in PdfReader(sheet).pages)
-    for attribute, derived in ATTRIBUTES.items():
-        assert attribute in sheet_text
-        for name in derived:
-            assert name in sheet_text, name
+    if sheet:
+        sheet_text = "\n".join(page.extract_text() for page in PdfReader(sheet).pages)
+        for attribute, derived in ATTRIBUTES.items():
+            assert attribute in sheet_text
+            for name in derived:
+                assert name in sheet_text, name
     report = {"numeric_checks": checks, "foundation_pairs_checked": 65,
-              "pages": page_counts, "all_25_derived_on_sheet": True,
+              "pages": page_counts, "all_25_derived_on_sheet": True if sheet else None,
+              "sheet_rebuilt": sheet is not None,
               "words_within_print_bounds": words_checked,
               "visual_qa": "Pending separate rendered-page inspection; not established by text checks."}
     (QA / "build-checks.json").write_text(json.dumps(report, indent=2), encoding="utf-8")

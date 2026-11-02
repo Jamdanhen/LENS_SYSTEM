@@ -49,7 +49,7 @@ or mandatory movement roll. These are not complete equal-budget character sheets
 
 ## Results
 
-Rank order is Mobility / Movement / Traverse / Field / Specialty / Precision.
+Rank order is Mobility / Movement / Move / Field / Specialty / Precision.
 All columns are meters accompanying another action over three seconds.
 
 | Ranks | E | Direct | B = 2 | B = 4 | B = 6 |

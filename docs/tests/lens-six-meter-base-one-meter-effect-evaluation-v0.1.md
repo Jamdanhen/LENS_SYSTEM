@@ -26,7 +26,7 @@ conventions and full-precision Rating calculation.
 
 ## Total Movement
 
-Rank order: Mobility / Movement / Traverse / Field / Specialty / Precision.
+Rank order: Mobility / Movement / Move / Field / Specialty / Precision.
 Each meter equals one square. The base is available once per turn, not once
 per action. Ranges are TOTAL distance on an ordinary successful push, not extra
 distance and not distance guaranteed every turn.

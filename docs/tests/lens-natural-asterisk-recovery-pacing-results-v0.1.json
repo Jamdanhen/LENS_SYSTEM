@@ -1,0 +1,1578 @@
+{
+  "status": "Authorized test; candidate natural recovery package is not adopted",
+  "assumptions": [
+    "Already stabilized, below ten combined asterisks, one addressed column per roll",
+    "One independent permitted attempt after each completed 24-hour recovery period",
+    "Fixed applicable capability and environment across attempts; no intervening damage",
+    "Full-track Function exempted for the candidate natural recovery roll",
+    "Training fixtures are conditional on actual passive recovery applicability, not healer labels",
+    "Environment multipliers are sensitivity fixtures, not adopted bed/mud/rain ratings",
+    "Success converts all addressed asterisks to Xs, frees no boxes, and heals no additional wounds",
+    "No paid boosts/rerolls, new care, interruptions, changing conditions, or separate complication consequences modeled",
+    "Results measure time carrying asterisks after stabilization, not survival or return to participation"
+  ],
+  "formulas": {
+    "perAttempt": "min(99,max(1,FinalRating))/100 for a permitted attempt",
+    "cumulative": "1-(1-p)^days",
+    "mean": "1/p days",
+    "quantile": "ceil(log(1-target)/log(1-p))"
+  },
+  "rows": [
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 6,
+      "final": 2,
+      "p": 0.02,
+      "expectedDays": 50,
+      "medianDays": 35,
+      "p90Days": 114,
+      "byDays": {
+        "1": 0.020000000000000018,
+        "3": 0.05880800000000008,
+        "7": 0.13187446675328007,
+        "14": 0.2463580585250983,
+        "30": 0.4545156806175631
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 6,
+      "final": 4,
+      "p": 0.04,
+      "expectedDays": 25,
+      "medianDays": 17,
+      "p90Days": 57,
+      "byDays": {
+        "1": 0.040000000000000036,
+        "3": 0.11526400000000014,
+        "7": 0.24855252189184018,
+        "14": 0.4353266876448867,
+        "30": 0.7061423567692946
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 6,
+      "final": 5,
+      "p": 0.05,
+      "expectedDays": 20,
+      "medianDays": 14,
+      "p90Days": 45,
+      "byDays": {
+        "1": 0.050000000000000044,
+        "3": 0.1426250000000001,
+        "7": 0.3016627039062503,
+        "14": 0.5123250208844705,
+        "30": 0.7853612360570628
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 6,
+      "final": 7,
+      "p": 0.07,
+      "expectedDays": 14.285714285714285,
+      "medianDays": 10,
+      "p90Days": 32,
+      "byDays": {
+        "1": 0.07000000000000006,
+        "3": 0.19564300000000012,
+        "7": 0.3982991293924303,
+        "14": 0.6379560623100926,
+        "30": 0.8866325294937001
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 6,
+      "final": 8,
+      "p": 0.08,
+      "expectedDays": 12.5,
+      "medianDays": 9,
+      "p90Days": 28,
+      "byDays": {
+        "1": 0.07999999999999996,
+        "3": 0.22131199999999995,
+        "7": 0.4421533987635198,
+        "14": 0.6888071694889075,
+        "30": 0.9180337964226617
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 6,
+      "final": 1,
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 6,
+      "final": 2,
+      "p": 0.02,
+      "expectedDays": 50,
+      "medianDays": 35,
+      "p90Days": 114,
+      "byDays": {
+        "1": 0.020000000000000018,
+        "3": 0.05880800000000008,
+        "7": 0.13187446675328007,
+        "14": 0.2463580585250983,
+        "30": 0.4545156806175631
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 6,
+      "final": 3,
+      "p": 0.03,
+      "expectedDays": 33.333333333333336,
+      "medianDays": 23,
+      "p90Days": 76,
+      "byDays": {
+        "1": 0.030000000000000027,
+        "3": 0.08732700000000004,
+        "7": 0.1920171552188702,
+        "14": 0.34716372253939265,
+        "30": 0.5989929314568425
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 6,
+      "final": 4,
+      "p": 0.04,
+      "expectedDays": 25,
+      "medianDays": 17,
+      "p90Days": 57,
+      "byDays": {
+        "1": 0.040000000000000036,
+        "3": 0.11526400000000014,
+        "7": 0.24855252189184018,
+        "14": 0.4353266876448867,
+        "30": 0.7061423567692946
+      }
+    },
+    {
+      "fixture": "Bare 4+2",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 6,
+      "final": 5,
+      "p": 0.05,
+      "expectedDays": 20,
+      "medianDays": 14,
+      "p90Days": 45,
+      "byDays": {
+        "1": 0.050000000000000044,
+        "3": 0.1426250000000001,
+        "7": 0.3016627039062503,
+        "14": 0.5123250208844705,
+        "30": 0.7853612360570628
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 8,
+      "final": 3,
+      "p": 0.03,
+      "expectedDays": 33.333333333333336,
+      "medianDays": 23,
+      "p90Days": 76,
+      "byDays": {
+        "1": 0.030000000000000027,
+        "3": 0.08732700000000004,
+        "7": 0.1920171552188702,
+        "14": 0.34716372253939265,
+        "30": 0.5989929314568425
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 8,
+      "final": 6,
+      "p": 0.06,
+      "expectedDays": 16.666666666666668,
+      "medianDays": 12,
+      "p90Days": 38,
+      "byDays": {
+        "1": 0.06000000000000005,
+        "3": 0.16941600000000012,
+        "7": 0.35152240580736027,
+        "14": 0.5794768098301261,
+        "30": 0.8437443938333354
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 8,
+      "final": 7,
+      "p": 0.07,
+      "expectedDays": 14.285714285714285,
+      "medianDays": 10,
+      "p90Days": 32,
+      "byDays": {
+        "1": 0.07000000000000006,
+        "3": 0.19564300000000012,
+        "7": 0.3982991293924303,
+        "14": 0.6379560623100926,
+        "30": 0.8866325294937001
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 8,
+      "final": 9,
+      "p": 0.09,
+      "expectedDays": 11.11111111111111,
+      "medianDays": 8,
+      "p90Days": 25,
+      "byDays": {
+        "1": 0.08999999999999997,
+        "3": 0.2464289999999999,
+        "7": 0.4832389806426899,
+        "14": 0.7329580488727938,
+        "30": 0.9409470266276425
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 8,
+      "final": 11,
+      "p": 0.11,
+      "expectedDays": 9.090909090909092,
+      "medianDays": 6,
+      "p90Days": 20,
+      "byDays": {
+        "1": 0.10999999999999999,
+        "3": 0.29503099999999993,
+        "7": 0.5576866510447099,
+        "14": 0.8043589013359558,
+        "30": 0.9696820243827637
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 8,
+      "final": 2,
+      "p": 0.02,
+      "expectedDays": 50,
+      "medianDays": 35,
+      "p90Days": 114,
+      "byDays": {
+        "1": 0.020000000000000018,
+        "3": 0.05880800000000008,
+        "7": 0.13187446675328007,
+        "14": 0.2463580585250983,
+        "30": 0.4545156806175631
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 8,
+      "final": 3,
+      "p": 0.03,
+      "expectedDays": 33.333333333333336,
+      "medianDays": 23,
+      "p90Days": 76,
+      "byDays": {
+        "1": 0.030000000000000027,
+        "3": 0.08732700000000004,
+        "7": 0.1920171552188702,
+        "14": 0.34716372253939265,
+        "30": 0.5989929314568425
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 8,
+      "final": 4,
+      "p": 0.04,
+      "expectedDays": 25,
+      "medianDays": 17,
+      "p90Days": 57,
+      "byDays": {
+        "1": 0.040000000000000036,
+        "3": 0.11526400000000014,
+        "7": 0.24855252189184018,
+        "14": 0.4353266876448867,
+        "30": 0.7061423567692946
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 8,
+      "final": 5,
+      "p": 0.05,
+      "expectedDays": 20,
+      "medianDays": 14,
+      "p90Days": 45,
+      "byDays": {
+        "1": 0.050000000000000044,
+        "3": 0.1426250000000001,
+        "7": 0.3016627039062503,
+        "14": 0.5123250208844705,
+        "30": 0.7853612360570628
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 8,
+      "final": 7,
+      "p": 0.07,
+      "expectedDays": 14.285714285714285,
+      "medianDays": 10,
+      "p90Days": 32,
+      "byDays": {
+        "1": 0.07000000000000006,
+        "3": 0.19564300000000012,
+        "7": 0.3982991293924303,
+        "14": 0.6379560623100926,
+        "30": 0.8866325294937001
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 13,
+      "final": 6,
+      "p": 0.06,
+      "expectedDays": 16.666666666666668,
+      "medianDays": 12,
+      "p90Days": 38,
+      "byDays": {
+        "1": 0.06000000000000005,
+        "3": 0.16941600000000012,
+        "7": 0.35152240580736027,
+        "14": 0.5794768098301261,
+        "30": 0.8437443938333354
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 13,
+      "final": 10,
+      "p": 0.1,
+      "expectedDays": 10,
+      "medianDays": 7,
+      "p90Days": 22,
+      "byDays": {
+        "1": 0.09999999999999998,
+        "3": 0.2709999999999999,
+        "7": 0.5217030999999999,
+        "14": 0.7712320754503899,
+        "30": 0.9576088417247838
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 13,
+      "final": 12,
+      "p": 0.12,
+      "expectedDays": 8.333333333333334,
+      "medianDays": 6,
+      "p90Days": 19,
+      "byDays": {
+        "1": 0.12,
+        "3": 0.31852800000000003,
+        "7": 0.59132440363008,
+        "14": 0.8329842569316902,
+        "30": 0.9783986862697484
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 13,
+      "final": 15,
+      "p": 0.15,
+      "expectedDays": 6.666666666666667,
+      "medianDays": 5,
+      "p90Days": 15,
+      "byDays": {
+        "1": 0.15000000000000002,
+        "3": 0.3858750000000001,
+        "7": 0.67942291171875,
+        "14": 0.8972303304691157,
+        "30": 0.9923692404052106
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 13,
+      "final": 19,
+      "p": 0.19,
+      "expectedDays": 5.2631578947368425,
+      "medianDays": 4,
+      "p90Days": 11,
+      "byDays": {
+        "1": 0.18999999999999995,
+        "3": 0.46855899999999995,
+        "7": 0.7712320754503899,
+        "14": 0.9476652366972639,
+        "30": 0.9982029897000856
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 13,
+      "final": 3,
+      "p": 0.03,
+      "expectedDays": 33.333333333333336,
+      "medianDays": 23,
+      "p90Days": 76,
+      "byDays": {
+        "1": 0.030000000000000027,
+        "3": 0.08732700000000004,
+        "7": 0.1920171552188702,
+        "14": 0.34716372253939265,
+        "30": 0.5989929314568425
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 13,
+      "final": 6,
+      "p": 0.06,
+      "expectedDays": 16.666666666666668,
+      "medianDays": 12,
+      "p90Days": 38,
+      "byDays": {
+        "1": 0.06000000000000005,
+        "3": 0.16941600000000012,
+        "7": 0.35152240580736027,
+        "14": 0.5794768098301261,
+        "30": 0.8437443938333354
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 13,
+      "final": 7,
+      "p": 0.07,
+      "expectedDays": 14.285714285714285,
+      "medianDays": 10,
+      "p90Days": 32,
+      "byDays": {
+        "1": 0.07000000000000006,
+        "3": 0.19564300000000012,
+        "7": 0.3982991293924303,
+        "14": 0.6379560623100926,
+        "30": 0.8866325294937001
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 13,
+      "final": 9,
+      "p": 0.09,
+      "expectedDays": 11.11111111111111,
+      "medianDays": 8,
+      "p90Days": 25,
+      "byDays": {
+        "1": 0.08999999999999997,
+        "3": 0.2464289999999999,
+        "7": 0.4832389806426899,
+        "14": 0.7329580488727938,
+        "30": 0.9409470266276425
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 13,
+      "final": 11,
+      "p": 0.11,
+      "expectedDays": 9.090909090909092,
+      "medianDays": 6,
+      "p90Days": 20,
+      "byDays": {
+        "1": 0.10999999999999999,
+        "3": 0.29503099999999993,
+        "7": 0.5576866510447099,
+        "14": 0.8043589013359558,
+        "30": 0.9696820243827637
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 20,
+      "final": 9,
+      "p": 0.09,
+      "expectedDays": 11.11111111111111,
+      "medianDays": 8,
+      "p90Days": 25,
+      "byDays": {
+        "1": 0.08999999999999997,
+        "3": 0.2464289999999999,
+        "7": 0.4832389806426899,
+        "14": 0.7329580488727938,
+        "30": 0.9409470266276425
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 20,
+      "final": 15,
+      "p": 0.15,
+      "expectedDays": 6.666666666666667,
+      "medianDays": 5,
+      "p90Days": 15,
+      "byDays": {
+        "1": 0.15000000000000002,
+        "3": 0.3858750000000001,
+        "7": 0.67942291171875,
+        "14": 0.8972303304691157,
+        "30": 0.9923692404052106
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 20,
+      "final": 19,
+      "p": 0.19,
+      "expectedDays": 5.2631578947368425,
+      "medianDays": 4,
+      "p90Days": 11,
+      "byDays": {
+        "1": 0.18999999999999995,
+        "3": 0.46855899999999995,
+        "7": 0.7712320754503899,
+        "14": 0.9476652366972639,
+        "30": 0.9982029897000856
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 20,
+      "final": 23,
+      "p": 0.23,
+      "expectedDays": 4.3478260869565215,
+      "medianDays": 3,
+      "p90Days": 9,
+      "byDays": {
+        "1": 0.22999999999999998,
+        "3": 0.5434669999999999,
+        "7": 0.83951476733147,
+        "14": 0.9742444900953278,
+        "30": 0.9996067019843924
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 20,
+      "final": 29,
+      "p": 0.29,
+      "expectedDays": 3.4482758620689657,
+      "medianDays": 3,
+      "p90Days": 7,
+      "byDays": {
+        "1": 0.29000000000000004,
+        "3": 0.6420890000000001,
+        "7": 0.90904879841609,
+        "14": 0.991727878930443,
+        "30": 0.9999655054517587
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 20,
+      "final": 5,
+      "p": 0.05,
+      "expectedDays": 20,
+      "medianDays": 14,
+      "p90Days": 45,
+      "byDays": {
+        "1": 0.050000000000000044,
+        "3": 0.1426250000000001,
+        "7": 0.3016627039062503,
+        "14": 0.5123250208844705,
+        "30": 0.7853612360570628
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 20,
+      "final": 9,
+      "p": 0.09,
+      "expectedDays": 11.11111111111111,
+      "medianDays": 8,
+      "p90Days": 25,
+      "byDays": {
+        "1": 0.08999999999999997,
+        "3": 0.2464289999999999,
+        "7": 0.4832389806426899,
+        "14": 0.7329580488727938,
+        "30": 0.9409470266276425
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 20,
+      "final": 11,
+      "p": 0.11,
+      "expectedDays": 9.090909090909092,
+      "medianDays": 6,
+      "p90Days": 20,
+      "byDays": {
+        "1": 0.10999999999999999,
+        "3": 0.29503099999999993,
+        "7": 0.5576866510447099,
+        "14": 0.8043589013359558,
+        "30": 0.9696820243827637
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 20,
+      "final": 14,
+      "p": 0.14,
+      "expectedDays": 7.142857142857142,
+      "medianDays": 5,
+      "p90Days": 16,
+      "byDays": {
+        "1": 0.14,
+        "3": 0.36394400000000005,
+        "7": 0.65207217778304,
+        "14": 0.8789462305273635,
+        "30": 0.989161890429426
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 20,
+      "final": 17,
+      "p": 0.17,
+      "expectedDays": 5.88235294117647,
+      "medianDays": 4,
+      "p90Days": 13,
+      "byDays": {
+        "1": 0.17000000000000004,
+        "3": 0.42821300000000007,
+        "7": 0.7286394901037301,
+        "14": 0.9263634736688364,
+        "30": 0.9962645513448283
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 9.36,
+      "final": 4,
+      "p": 0.04,
+      "expectedDays": 25,
+      "medianDays": 17,
+      "p90Days": 57,
+      "byDays": {
+        "1": 0.040000000000000036,
+        "3": 0.11526400000000014,
+        "7": 0.24855252189184018,
+        "14": 0.4353266876448867,
+        "30": 0.7061423567692946
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 9.36,
+      "final": 7,
+      "p": 0.07,
+      "expectedDays": 14.285714285714285,
+      "medianDays": 10,
+      "p90Days": 32,
+      "byDays": {
+        "1": 0.07000000000000006,
+        "3": 0.19564300000000012,
+        "7": 0.3982991293924303,
+        "14": 0.6379560623100926,
+        "30": 0.8866325294937001
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 9.36,
+      "final": 9,
+      "p": 0.09,
+      "expectedDays": 11.11111111111111,
+      "medianDays": 8,
+      "p90Days": 25,
+      "byDays": {
+        "1": 0.08999999999999997,
+        "3": 0.2464289999999999,
+        "7": 0.4832389806426899,
+        "14": 0.7329580488727938,
+        "30": 0.9409470266276425
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 9.36,
+      "final": 11,
+      "p": 0.11,
+      "expectedDays": 9.090909090909092,
+      "medianDays": 6,
+      "p90Days": 20,
+      "byDays": {
+        "1": 0.10999999999999999,
+        "3": 0.29503099999999993,
+        "7": 0.5576866510447099,
+        "14": 0.8043589013359558,
+        "30": 0.9696820243827637
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 9.36,
+      "final": 13,
+      "p": 0.13,
+      "expectedDays": 7.692307692307692,
+      "medianDays": 5,
+      "p90Days": 17,
+      "byDays": {
+        "1": 0.13,
+        "3": 0.34149700000000005,
+        "7": 0.62274520512217,
+        "14": 0.8576788197416865,
+        "30": 0.9846687495407946
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 9.36,
+      "final": 2,
+      "p": 0.02,
+      "expectedDays": 50,
+      "medianDays": 35,
+      "p90Days": 114,
+      "byDays": {
+        "1": 0.020000000000000018,
+        "3": 0.05880800000000008,
+        "7": 0.13187446675328007,
+        "14": 0.2463580585250983,
+        "30": 0.4545156806175631
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 9.36,
+      "final": 4,
+      "p": 0.04,
+      "expectedDays": 25,
+      "medianDays": 17,
+      "p90Days": 57,
+      "byDays": {
+        "1": 0.040000000000000036,
+        "3": 0.11526400000000014,
+        "7": 0.24855252189184018,
+        "14": 0.4353266876448867,
+        "30": 0.7061423567692946
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 9.36,
+      "final": 5,
+      "p": 0.05,
+      "expectedDays": 20,
+      "medianDays": 14,
+      "p90Days": 45,
+      "byDays": {
+        "1": 0.050000000000000044,
+        "3": 0.1426250000000001,
+        "7": 0.3016627039062503,
+        "14": 0.5123250208844705,
+        "30": 0.7853612360570628
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 9.36,
+      "final": 6,
+      "p": 0.06,
+      "expectedDays": 16.666666666666668,
+      "medianDays": 12,
+      "p90Days": 38,
+      "byDays": {
+        "1": 0.06000000000000005,
+        "3": 0.16941600000000012,
+        "7": 0.35152240580736027,
+        "14": 0.5794768098301261,
+        "30": 0.8437443938333354
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 9.36,
+      "final": 8,
+      "p": 0.08,
+      "expectedDays": 12.5,
+      "medianDays": 9,
+      "p90Days": 28,
+      "byDays": {
+        "1": 0.07999999999999996,
+        "3": 0.22131199999999995,
+        "7": 0.4421533987635198,
+        "14": 0.6888071694889075,
+        "30": 0.9180337964226617
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 40.5,
+      "final": 19,
+      "p": 0.19,
+      "expectedDays": 5.2631578947368425,
+      "medianDays": 4,
+      "p90Days": 11,
+      "byDays": {
+        "1": 0.18999999999999995,
+        "3": 0.46855899999999995,
+        "7": 0.7712320754503899,
+        "14": 0.9476652366972639,
+        "30": 0.9982029897000856
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 40.5,
+      "final": 31,
+      "p": 0.31,
+      "expectedDays": 3.2258064516129035,
+      "medianDays": 2,
+      "p90Days": 7,
+      "byDays": {
+        "1": 0.31000000000000005,
+        "3": 0.6714910000000001,
+        "7": 0.92553646747411,
+        "14": 0.9944551823237657,
+        "30": 0.9999853623040419
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 40.5,
+      "final": 39,
+      "p": 0.39,
+      "expectedDays": 2.564102564102564,
+      "medianDays": 2,
+      "p90Days": 5,
+      "byDays": {
+        "1": 0.39,
+        "3": 0.773019,
+        "7": 0.96857257163979,
+        "14": 0.9990123167466639,
+        "30": 0.9999996370096744
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 40.5,
+      "final": 47,
+      "p": 0.47,
+      "expectedDays": 2.127659574468085,
+      "medianDays": 2,
+      "p90Days": 4,
+      "byDays": {
+        "1": 0.47,
+        "3": 0.851123,
+        "7": 0.98825288860163,
+        "14": 0.9998620053737943,
+        "30": 0.999999994650957
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 40.5,
+      "final": 59,
+      "p": 0.59,
+      "expectedDays": 1.6949152542372883,
+      "medianDays": 1,
+      "p90Days": 3,
+      "byDays": {
+        "1": 0.59,
+        "3": 0.931079,
+        "7": 0.99805245726119,
+        "14": 0.9999962070772805,
+        "30": 0.9999999999975817
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 40.5,
+      "final": 11,
+      "p": 0.11,
+      "expectedDays": 9.090909090909092,
+      "medianDays": 6,
+      "p90Days": 20,
+      "byDays": {
+        "1": 0.10999999999999999,
+        "3": 0.29503099999999993,
+        "7": 0.5576866510447099,
+        "14": 0.8043589013359558,
+        "30": 0.9696820243827637
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 40.5,
+      "final": 19,
+      "p": 0.19,
+      "expectedDays": 5.2631578947368425,
+      "medianDays": 4,
+      "p90Days": 11,
+      "byDays": {
+        "1": 0.18999999999999995,
+        "3": 0.46855899999999995,
+        "7": 0.7712320754503899,
+        "14": 0.9476652366972639,
+        "30": 0.9982029897000856
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 40.5,
+      "final": 23,
+      "p": 0.23,
+      "expectedDays": 4.3478260869565215,
+      "medianDays": 3,
+      "p90Days": 9,
+      "byDays": {
+        "1": 0.22999999999999998,
+        "3": 0.5434669999999999,
+        "7": 0.83951476733147,
+        "14": 0.9742444900953278,
+        "30": 0.9996067019843924
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 40.5,
+      "final": 28,
+      "p": 0.28,
+      "expectedDays": 3.571428571428571,
+      "medianDays": 3,
+      "p90Days": 8,
+      "byDays": {
+        "1": 0.28,
+        "3": 0.626752,
+        "7": 0.89969386995712,
+        "14": 0.9899386802758209,
+        "30": 0.9999475222878594
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 40.5,
+      "final": 35,
+      "p": 0.35,
+      "expectedDays": 2.857142857142857,
+      "medianDays": 2,
+      "p90Days": 6,
+      "byDays": {
+        "1": 0.35,
+        "3": 0.725375,
+        "7": 0.95097772109375,
+        "14": 0.9975968161708378,
+        "30": 0.9999975599389117
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 87.6096,
+      "final": 42,
+      "p": 0.42,
+      "expectedDays": 2.380952380952381,
+      "medianDays": 2,
+      "p90Days": 5,
+      "byDays": {
+        "1": 0.41999999999999993,
+        "3": 0.8048879999999999,
+        "7": 0.97792015832448,
+        "14": 0.9995124805915839,
+        "30": 0.9999999200460716
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 87.6096,
+      "final": 68,
+      "p": 0.68,
+      "expectedDays": 1.4705882352941175,
+      "medianDays": 1,
+      "p90Days": 3,
+      "byDays": {
+        "1": 0.68,
+        "3": 0.967232,
+        "7": 0.99965640261632,
+        "14": 0.9999998819408379,
+        "30": 0.9999999999999986
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 87.6096,
+      "final": 85,
+      "p": 0.85,
+      "expectedDays": 1.1764705882352942,
+      "medianDays": 1,
+      "p90Days": 2,
+      "byDays": {
+        "1": 0.85,
+        "3": 0.996625,
+        "7": 0.99999829140625,
+        "14": 0.9999999999970807,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 87.6096,
+      "final": 103,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 87.6096,
+      "final": 128,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 87.6096,
+      "final": 25,
+      "p": 0.25,
+      "expectedDays": 4,
+      "medianDays": 3,
+      "p90Days": 9,
+      "byDays": {
+        "1": 0.25,
+        "3": 0.578125,
+        "7": 0.86651611328125,
+        "14": 0.9821820519864559,
+        "30": 0.99982141790983
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 87.6096,
+      "final": 41,
+      "p": 0.41,
+      "expectedDays": 2.4390243902439024,
+      "medianDays": 2,
+      "p90Days": 5,
+      "byDays": {
+        "1": 0.4099999999999999,
+        "3": 0.7946209999999999,
+        "7": 0.97511348515181,
+        "14": 0.9993806613787108,
+        "30": 0.9999998664756878
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 87.6096,
+      "final": 51,
+      "p": 0.51,
+      "expectedDays": 1.9607843137254901,
+      "medianDays": 1,
+      "p90Days": 4,
+      "byDays": {
+        "1": 0.51,
+        "3": 0.882351,
+        "7": 0.99321776927151,
+        "14": 0.9999540013463455,
+        "30": 0.9999999994919782
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 87.6096,
+      "final": 61,
+      "p": 0.61,
+      "expectedDays": 1.639344262295082,
+      "medianDays": 1,
+      "p90Days": 3,
+      "byDays": {
+        "1": 0.61,
+        "3": 0.940681,
+        "7": 0.99862768993321,
+        "14": 0.9999981167650805,
+        "30": 0.9999999999994605
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 87.6096,
+      "final": 77,
+      "p": 0.77,
+      "expectedDays": 1.2987012987012987,
+      "medianDays": 1,
+      "p90Days": 2,
+      "byDays": {
+        "1": 0.77,
+        "3": 0.987833,
+        "7": 0.99996595174553,
+        "14": 0.9999999988407163,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 1,
+      "environment": "Adverse 50%",
+      "capability": 320,
+      "final": 156,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 1,
+      "environment": "Adverse 20%",
+      "capability": 320,
+      "final": 250,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 1,
+      "environment": "Neutral",
+      "capability": 320,
+      "final": 313,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 1,
+      "environment": "Helpful 20%",
+      "capability": 320,
+      "final": 376,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 1,
+      "environment": "Helpful 50%",
+      "capability": 320,
+      "final": 470,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 2,
+      "environment": "Adverse 50%",
+      "capability": 320,
+      "final": 94,
+      "p": 0.94,
+      "expectedDays": 1.0638297872340425,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.94,
+        "3": 0.999784,
+        "7": 0.99999999720064,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 2,
+      "environment": "Adverse 20%",
+      "capability": 320,
+      "final": 150,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 2,
+      "environment": "Neutral",
+      "capability": 320,
+      "final": 188,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 2,
+      "environment": "Helpful 20%",
+      "capability": 320,
+      "final": 225,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "difficulty": 2,
+      "environment": "Helpful 50%",
+      "capability": 320,
+      "final": 282,
+      "p": 0.99,
+      "expectedDays": 1.0101010101010102,
+      "medianDays": 1,
+      "p90Days": 1,
+      "byDays": {
+        "1": 0.99,
+        "3": 0.999999,
+        "7": 0.99999999999999,
+        "14": 1,
+        "30": 1
+      }
+    }
+  ],
+  "withoutExemption": [
+    {
+      "fixture": "Bare 4+2",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Bare 5+3",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Bare 7+6",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Bare 10+10",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Applicable modest training",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Applicable trained expression",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Applicable specialist expression",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    },
+    {
+      "fixture": "Six-layer maximum control",
+      "p": 0.01,
+      "expectedDays": 100,
+      "medianDays": 69,
+      "p90Days": 230,
+      "byDays": {
+        "1": 0.010000000000000009,
+        "3": 0.029700999999999977,
+        "7": 0.06793465209301008,
+        "14": 0.13125418723102178,
+        "30": 0.2602996266117198
+      }
+    }
+  ],
+  "stateCases": 90,
+  "checks": 2314
+}

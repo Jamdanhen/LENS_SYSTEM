@@ -1,0 +1,229 @@
+{
+  "status": "Candidate arithmetic reproduced; selected-target rules not adopted",
+  "assumptions": {
+    "ratings": [
+      80,
+      160,
+      320,
+      640
+    ],
+    "ranges": [
+      25,
+      50,
+      100,
+      200,
+      400
+    ],
+    "durations": [
+      0,
+      6,
+      60,
+      600,
+      6000,
+      28800
+    ],
+    "subjects": "1 through 80",
+    "profile": "ordinary six-second duration increment; range in applicable increments",
+    "candidate": "1/+0, 2-5/+1, 6-10/+2, 11-20/+3, 21-40/+4, 41-80/+5",
+    "scope": "one permitted coherent manifestation; full strength per recipient is an unadopted assumption",
+    "omitted": "Special percentile outcomes, empirical balance, paid spending, surplus-recipient rounding, beyond-D10 resolution"
+  },
+  "matrix": {
+    "combinations": 9600,
+    "supported": 6084,
+    "aboveD10": 3516,
+    "priorCountAgreement": true,
+    "difficultyCounts": {
+      "1": 4,
+      "2": 24,
+      "3": 64,
+      "4": 144,
+      "5": 304,
+      "6": 620,
+      "7": 916,
+      "8": 1176,
+      "9": 1376,
+      "10": 1456,
+      "11": 1296,
+      "12": 980,
+      "13": 680,
+      "14": 400,
+      "15": 160
+    }
+  },
+  "assertions": 15728,
+  "boundaryControls": [
+    {
+      "subjects": 1,
+      "difficulty": 1,
+      "final": 156,
+      "roll": 30,
+      "strengthPerRecipient": 13,
+      "sumBeforeOpposition": 13
+    },
+    {
+      "subjects": 2,
+      "difficulty": 2,
+      "final": 94,
+      "roll": 30,
+      "strengthPerRecipient": 7,
+      "sumBeforeOpposition": 14
+    },
+    {
+      "subjects": 5,
+      "difficulty": 2,
+      "final": 94,
+      "roll": 30,
+      "strengthPerRecipient": 7,
+      "sumBeforeOpposition": 35
+    },
+    {
+      "subjects": 6,
+      "difficulty": 3,
+      "final": 56,
+      "roll": 30,
+      "strengthPerRecipient": 3,
+      "sumBeforeOpposition": 18
+    },
+    {
+      "subjects": 10,
+      "difficulty": 3,
+      "final": 56,
+      "roll": 30,
+      "strengthPerRecipient": 3,
+      "sumBeforeOpposition": 30
+    },
+    {
+      "subjects": 11,
+      "difficulty": 4,
+      "final": 33,
+      "roll": 30,
+      "strengthPerRecipient": 1,
+      "sumBeforeOpposition": 11
+    },
+    {
+      "subjects": 20,
+      "difficulty": 4,
+      "final": 33,
+      "roll": 30,
+      "strengthPerRecipient": 1,
+      "sumBeforeOpposition": 20
+    },
+    {
+      "subjects": 21,
+      "difficulty": 5,
+      "final": 20,
+      "roll": 30,
+      "strengthPerRecipient": 0,
+      "sumBeforeOpposition": 0
+    }
+  ],
+  "application": {
+    "fullStrength": 7,
+    "splitAllocation": [
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "personalOnly": [
+      7,
+      5,
+      3
+    ],
+    "changedPersonal": [
+      7,
+      0,
+      3
+    ],
+    "wholeCancellation": 2,
+    "wholeThenPersonal": [
+      5,
+      3,
+      1
+    ],
+    "matchingMitigation": [
+      0,
+      1,
+      2
+    ],
+    "afterMitigation": [
+      7,
+      4,
+      1
+    ]
+  },
+  "examples": [
+    {
+      "use": "Direct assault",
+      "subjects": 5,
+      "reach": 25,
+      "duration": 0,
+      "roll": 30,
+      "difficulty": 2,
+      "final": 94,
+      "matchingEffects": 7
+    },
+    {
+      "use": "Shared warning at one resolved quality",
+      "subjects": 5,
+      "reach": 25,
+      "duration": 0,
+      "roll": 30,
+      "difficulty": 2,
+      "final": 94,
+      "matchingEffects": 7
+    },
+    {
+      "use": "Matching permitted temporary healing",
+      "subjects": 5,
+      "reach": 25,
+      "duration": 0,
+      "roll": 30,
+      "difficulty": 2,
+      "final": 94,
+      "matchingEffects": 7
+    },
+    {
+      "use": "Defined protection for six seconds",
+      "subjects": 5,
+      "reach": 25,
+      "duration": 6,
+      "roll": 30,
+      "difficulty": 3,
+      "final": 56,
+      "matchingEffects": 3
+    },
+    {
+      "use": "Defined communication for one minute",
+      "subjects": 5,
+      "reach": 25,
+      "duration": 60,
+      "roll": 30,
+      "difficulty": 4,
+      "final": 33,
+      "matchingEffects": 1
+    }
+  ],
+  "areaComparisons": [
+    {
+      "coveredUnits": 10,
+      "difficulty": 2,
+      "final": 94,
+      "strengthPerExposedTarget": 7
+    },
+    {
+      "coveredUnits": 20,
+      "difficulty": 3,
+      "final": 56,
+      "strengthPerExposedTarget": 3
+    },
+    {
+      "coveredUnits": 40,
+      "difficulty": 4,
+      "final": 33,
+      "strengthPerExposedTarget": 1
+    }
+  ]
+}

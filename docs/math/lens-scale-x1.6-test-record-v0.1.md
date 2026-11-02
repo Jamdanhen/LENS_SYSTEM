@@ -1,10 +1,16 @@
 # LENS Scale Test Record
 
 Version: 0.1
-Status: Working math test record
+Status: Historical before-roll Scale test record; not the current magnitude ladder
 Date: 2026-06-30
 Subject: Exponential x1.6 Scale candidate
 Reference: lens-system-working-reference-v0.2.md
+
+Status clarification, 2026-10-11: retain the calculations below as dated research.
+The selected working magnitude model is now tenfold units across main Scales
+1-50. Its integration with this older roll-amplifying model remains unresolved;
+do not stack them automatically. See
+`../handoffs/lens-scale-complete-results-2026-10-11-v0.1.md` and the current baseline.
 
 ---
 
@@ -400,4 +406,3 @@ Frost expression in ice palace vs. volcanic chamber
 Human sight in darkness
 Tool / preparation / terrain as Resonance
 ```
-

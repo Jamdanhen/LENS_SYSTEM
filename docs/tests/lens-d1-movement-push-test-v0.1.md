@@ -61,7 +61,7 @@ No truncation of a repeated01 tail is required for that success probability.
 
 ## Single Push
 
-Ranks: Mobility / Movement / Traverse / Field / Specialty / Precision.
+Ranks: Mobility / Movement / Move / Field / Specialty / Precision.
 
 | Ranks | Raw capability | D1 Final Rating | Push success | Extra feet on ordinary success |
 | --- | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ range, or fix its magnitude by inventing unrelated movement penalties.
 ## Findings and Recommendation
 
 The mechanism distinguishes routine travel from uncertain additional output
-without making ordinary travel depend on low training Ratings. Traverse and
+without making ordinary travel depend on low training Ratings. Move and
 expertise improve the push; action division affects its chance and Effect output.
 This is operationally different from the abandoned full-Rating-as-speed formula.
 

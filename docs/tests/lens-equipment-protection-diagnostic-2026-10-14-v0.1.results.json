@@ -1,0 +1,983 @@
+{
+  "status": "Diagnostic fixtures and recommendations only; no adoption.",
+  "method": {
+    "difficulty": 3,
+    "functionPercent": 100,
+    "context": 1,
+    "axis": 1,
+    "aspect": 1,
+    "beforeRollScaleFactor": 1,
+    "paidBoost": false,
+    "paidReroll": false,
+    "defense": "Matching contact block only, raw160 at D3;56 without bonus,67 with shield.",
+    "protection": "Armor matches the covered mechanical contact in each scalar row.",
+    "omittedProbabilityPerRoll": 1e-14,
+    "opposedProbabilityErrorBound": 2e-14,
+    "meanWoundErrorBoundForS1Matrix": 1e-11,
+    "complicationTreatment": "00 successful output is zero; own separate consequences require fiction and are not counted as incoming attack Wounds.",
+    "metric": "Final incoming Wounds per attempted event, before track, defeat, exchange, severity or mortality handling."
+  },
+  "builds": [
+    {
+      "id": "lower",
+      "attribute": 5,
+      "derived": 5,
+      "ranks": [
+        10,
+        10,
+        0,
+        0
+      ],
+      "raw": 40
+    },
+    {
+      "id": "middle",
+      "attribute": 5,
+      "derived": 5,
+      "ranks": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "raw": 160
+    },
+    {
+      "id": "higher",
+      "attribute": 10,
+      "derived": 10,
+      "ranks": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "raw": 320
+    }
+  ],
+  "matrix": [
+    {
+      "build": "lower",
+      "weapon": "no-bonus control",
+      "final": 14,
+      "successPercent": 14,
+      "ordinarySuccessMin": 1,
+      "ordinarySuccessMax": 2,
+      "bounded01Effects": 12,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.13999999999999016,
+          "meanWounds": 0.22847464554469027,
+          "pImpact": 0.13999999999999016
+        },
+        {
+          "armor": 1,
+          "pWound": 0.039999999999990085,
+          "meanWounds": 0.08847464554469994,
+          "pImpact": 0.039999999999990085
+        },
+        {
+          "armor": 2,
+          "pWound": 0.009299999999989995,
+          "meanWounds": 0.04847464554471003,
+          "pImpact": 0.009299999999989995
+        },
+        {
+          "armor": 3,
+          "pWound": 0.008299999999989994,
+          "meanWounds": 0.03917464554472001,
+          "pImpact": 0.008299999999989994
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.06899948024406401,
+          "meanWounds": 0.12448686655270727,
+          "pImpact": 0.06899948024406401
+        },
+        {
+          "armor": 1,
+          "pWound": 0.021474727768816274,
+          "meanWounds": 0.055487386308643465,
+          "pImpact": 0.021474727768816274
+        },
+        {
+          "armor": 2,
+          "pWound": 0.007412965392578566,
+          "meanWounds": 0.03401265853982718,
+          "pImpact": 0.007412965392578566
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.054117301927221466,
+          "meanWounds": 0.10092120019507991,
+          "pImpact": 0.054117301927221466
+        },
+        {
+          "armor": 1,
+          "pWound": 0.01748363856088557,
+          "meanWounds": 0.04680389826785776,
+          "pImpact": 0.01748363856088557
+        },
+        {
+          "armor": 2,
+          "pWound": 0.006689965293558777,
+          "meanWounds": 0.02932025970697214,
+          "pImpact": 0.006689965293558777
+        }
+      ]
+    },
+    {
+      "build": "lower",
+      "weapon": "compact",
+      "final": 15,
+      "successPercent": 15,
+      "ordinarySuccessMin": 1,
+      "ordinarySuccessMax": 2,
+      "bounded01Effects": 12,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.14999999999999014,
+          "meanWounds": 0.2494847464547903,
+          "pImpact": 0.14999999999999014
+        },
+        {
+          "armor": 1,
+          "pWound": 0.049999999999990115,
+          "meanWounds": 0.09948474645479999,
+          "pImpact": 0.049999999999990115
+        },
+        {
+          "armor": 2,
+          "pWound": 0.009399999999989994,
+          "meanWounds": 0.04948474645481002,
+          "pImpact": 0.009399999999989994
+        },
+        {
+          "armor": 3,
+          "pWound": 0.008399999999989994,
+          "meanWounds": 0.04008474645482001,
+          "pImpact": 0.008399999999989994
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.07444503470049976,
+          "meanWounds": 0.13520875904800642,
+          "pImpact": 0.07444503470049976
+        },
+        {
+          "armor": 1,
+          "pWound": 0.025930183215351028,
+          "meanWounds": 0.060763724347506834,
+          "pImpact": 0.025930183215351028
+        },
+        {
+          "armor": 2,
+          "pWound": 0.007512321829212323,
+          "meanWounds": 0.034833541132155796,
+          "pImpact": 0.007512321829212323
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.058473747472766166,
+          "meanWounds": 0.1093924877288928,
+          "pImpact": 0.058473747472766166
+        },
+        {
+          "armor": 1,
+          "pWound": 0.020849985096529206,
+          "meanWounds": 0.05091874025612601,
+          "pImpact": 0.020849985096529206
+        },
+        {
+          "armor": 2,
+          "pWound": 0.006789212819301446,
+          "meanWounds": 0.03006875515959669,
+          "pImpact": 0.006789212819301446
+        }
+      ]
+    },
+    {
+      "build": "lower",
+      "weapon": "reach",
+      "final": 18,
+      "successPercent": 18,
+      "ordinarySuccessMin": 1,
+      "ordinarySuccessMax": 2,
+      "bounded01Effects": 12,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.17999999999999017,
+          "meanWounds": 0.3125150494840799,
+          "pImpact": 0.17999999999999017
+        },
+        {
+          "armor": 1,
+          "pWound": 0.07999999999999005,
+          "meanWounds": 0.1325150494840903,
+          "pImpact": 0.07999999999999005
+        },
+        {
+          "armor": 2,
+          "pWound": 0.009699999999989994,
+          "meanWounds": 0.052515049484100025,
+          "pImpact": 0.009699999999989994
+        },
+        {
+          "armor": 3,
+          "pWound": 0.008699999999989994,
+          "meanWounds": 0.042815049484110024,
+          "pImpact": 0.008699999999989994
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.09078169806980685,
+          "meanWounds": 0.16737443683289366,
+          "pImpact": 0.09078169806980685
+        },
+        {
+          "armor": 1,
+          "pWound": 0.03929654955495452,
+          "meanWounds": 0.0765927387630868,
+          "pImpact": 0.03929654955495452
+        },
+        {
+          "armor": 2,
+          "pWound": 0.007810391139113608,
+          "meanWounds": 0.03729618920813173,
+          "pImpact": 0.007810391139113608
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.07154308410940115,
+          "meanWounds": 0.1348063506293214,
+          "pImpact": 0.07154308410940115
+        },
+        {
+          "armor": 1,
+          "pWound": 0.03094902470346027,
+          "meanWounds": 0.06326326651992037,
+          "pImpact": 0.03094902470346027
+        },
+        {
+          "armor": 2,
+          "pWound": 0.007086955396529465,
+          "meanWounds": 0.03231424181646041,
+          "pImpact": 0.007086955396529465
+        }
+      ]
+    },
+    {
+      "build": "middle",
+      "weapon": "no-bonus control",
+      "final": 56,
+      "successPercent": 56,
+      "ordinarySuccessMin": 1,
+      "ordinarySuccessMax": 6,
+      "bounded01Effects": 16,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.5599999999999892,
+          "meanWounds": 1.9104948474638506,
+          "pImpact": 0.5599999999999892
+        },
+        {
+          "armor": 1,
+          "pWound": 0.4599999999999901,
+          "meanWounds": 1.3504948474638605,
+          "pImpact": 0.4599999999999901
+        },
+        {
+          "armor": 2,
+          "pWound": 0.3599999999999901,
+          "meanWounds": 0.8904948474638704,
+          "pImpact": 0.3599999999999901
+        },
+        {
+          "armor": 3,
+          "pWound": 0.25999999999999013,
+          "meanWounds": 0.5304948474638803,
+          "pImpact": 0.25999999999999013
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.37692029212722555,
+          "meanWounds": 1.1585623152007345,
+          "pImpact": 0.37692029212722555
+        },
+        {
+          "armor": 1,
+          "pWound": 0.28781138123613664,
+          "meanWounds": 0.7816420230735031,
+          "pImpact": 0.28781138123613664
+        },
+        {
+          "armor": 2,
+          "pWound": 0.20860346044406616,
+          "meanWounds": 0.4938306418373638,
+          "pImpact": 0.20860346044406616
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.3162955395529593,
+          "meanWounds": 0.9533429632765317,
+          "pImpact": 0.3162955395529593
+        },
+        {
+          "armor": 1,
+          "pWound": 0.23807771777078843,
+          "meanWounds": 0.6370474237235668,
+          "pImpact": 0.23807771777078843
+        },
+        {
+          "armor": 2,
+          "pWound": 0.16976088608762013,
+          "meanWounds": 0.3989697059527837,
+          "pImpact": 0.16976088608762013
+        }
+      ]
+    },
+    {
+      "build": "middle",
+      "weapon": "compact",
+      "final": 62,
+      "successPercent": 62,
+      "ordinarySuccessMin": 1,
+      "ordinarySuccessMax": 7,
+      "bounded01Effects": 16,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.6199999999999889,
+          "meanWounds": 2.28645545352444,
+          "pImpact": 0.6199999999999889
+        },
+        {
+          "armor": 1,
+          "pWound": 0.5199999999999889,
+          "meanWounds": 1.66645545352445,
+          "pImpact": 0.5199999999999889
+        },
+        {
+          "armor": 2,
+          "pWound": 0.41999999999999005,
+          "meanWounds": 1.1464554535244604,
+          "pImpact": 0.41999999999999005
+        },
+        {
+          "armor": 3,
+          "pWound": 0.31999999999999007,
+          "meanWounds": 0.7264554535244705,
+          "pImpact": 0.31999999999999007
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.4338559451034639,
+          "meanWounds": 1.4227988683210355,
+          "pImpact": 0.4338559451034639
+        },
+        {
+          "armor": 1,
+          "pWound": 0.3392964901529691,
+          "meanWounds": 0.9889429232175665,
+          "pImpact": 0.3392964901529691
+        },
+        {
+          "armor": 2,
+          "pWound": 0.2541479753014848,
+          "meanWounds": 0.6496464330645915,
+          "pImpact": 0.2541479753014848
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.3671865890638511,
+          "meanWounds": 1.177338322766526,
+          "pImpact": 0.3671865890638511
+        },
+        {
+          "armor": 1,
+          "pWound": 0.28302817322226714,
+          "meanWounds": 0.810151733702674,
+          "pImpact": 0.28302817322226714
+        },
+        {
+          "armor": 2,
+          "pWound": 0.2087707474797,
+          "meanWounds": 0.5271235604804017,
+          "pImpact": 0.2087707474797
+        }
+      ]
+    },
+    {
+      "build": "middle",
+      "weapon": "reach",
+      "final": 73,
+      "successPercent": 73,
+      "ordinarySuccessMin": 1,
+      "ordinarySuccessMax": 8,
+      "bounded01Effects": 18,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.7299999999999891,
+          "meanWounds": 3.08746455453453,
+          "pImpact": 0.7299999999999891
+        },
+        {
+          "armor": 1,
+          "pWound": 0.6299999999999891,
+          "meanWounds": 2.3574645545345407,
+          "pImpact": 0.6299999999999891
+        },
+        {
+          "armor": 2,
+          "pWound": 0.5299999999999891,
+          "meanWounds": 1.7274645545345504,
+          "pImpact": 0.5299999999999891
+        },
+        {
+          "armor": 3,
+          "pWound": 0.42999999999999017,
+          "meanWounds": 1.1974645545345601,
+          "pImpact": 0.42999999999999017
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.5428410937143086,
+          "meanWounds": 2.0179500032494033,
+          "pImpact": 0.5428410937143086
+        },
+        {
+          "armor": 1,
+          "pWound": 0.4437618857935033,
+          "meanWounds": 1.4751089095350887,
+          "pImpact": 0.4437618857935033
+        },
+        {
+          "armor": 2,
+          "pWound": 0.34870244063910744,
+          "meanWounds": 1.0313470237415785,
+          "pImpact": 0.34870244063910744
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.47075890559449446,
+          "meanWounds": 1.693201228876029,
+          "pImpact": 0.47075890559449446
+        },
+        {
+          "armor": 1,
+          "pWound": 0.3764935296489995,
+          "meanWounds": 1.222442323281529,
+          "pImpact": 0.3764935296489995
+        },
+        {
+          "armor": 2,
+          "pWound": 0.29134501479751446,
+          "meanWounds": 0.8459487936325267,
+          "pImpact": 0.29134501479751446
+        }
+      ]
+    },
+    {
+      "build": "higher",
+      "weapon": "no-bonus control",
+      "final": 112,
+      "successPercent": 99,
+      "ordinarySuccessMin": 2,
+      "ordinarySuccessMax": 12,
+      "bounded01Effects": 21,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.9899999999999889,
+          "meanWounds": 6.726455453524391,
+          "pImpact": 0.9899999999999889
+        },
+        {
+          "armor": 1,
+          "pWound": 0.9899999999999889,
+          "meanWounds": 5.736455453524402,
+          "pImpact": 0.9899999999999889
+        },
+        {
+          "armor": 2,
+          "pWound": 0.9199999999999888,
+          "meanWounds": 4.746455453524412,
+          "pImpact": 0.9199999999999888
+        },
+        {
+          "armor": 3,
+          "pWound": 0.8199999999999888,
+          "meanWounds": 3.8264554535244204,
+          "pImpact": 0.8199999999999888
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.8699925787639023,
+          "meanWounds": 5.006698395803899,
+          "pImpact": 0.8699925787639023
+        },
+        {
+          "armor": 1,
+          "pWound": 0.8175272322292486,
+          "meanWounds": 4.136705817040008,
+          "pImpact": 0.8175272322292486
+        },
+        {
+          "armor": 2,
+          "pWound": 0.7313608955955849,
+          "meanWounds": 3.319178584810753,
+          "pImpact": 0.7313608955955849
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.8117856381688522,
+          "meanWounds": 4.4173922561889585,
+          "pImpact": 0.8117856381688522
+        },
+        {
+          "armor": 1,
+          "pWound": 0.7484292025252876,
+          "meanWounds": 3.6056066180201007,
+          "pImpact": 0.7484292025252876
+        },
+        {
+          "armor": 2,
+          "pWound": 0.659071776782713,
+          "meanWounds": 2.8571774154948204,
+          "pImpact": 0.659071776782713
+        }
+      ]
+    },
+    {
+      "build": "higher",
+      "weapon": "compact",
+      "final": 124,
+      "successPercent": 99,
+      "ordinarySuccessMin": 3,
+      "ordinarySuccessMax": 13,
+      "bounded01Effects": 23,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.9899999999999892,
+          "meanWounds": 7.918474645544581,
+          "pImpact": 0.9899999999999892
+        },
+        {
+          "armor": 1,
+          "pWound": 0.9899999999999892,
+          "meanWounds": 6.9284746455445925,
+          "pImpact": 0.9899999999999892
+        },
+        {
+          "armor": 2,
+          "pWound": 0.9899999999999892,
+          "meanWounds": 5.938474645544601,
+          "pImpact": 0.9899999999999892
+        },
+        {
+          "armor": 3,
+          "pWound": 0.9399999999999892,
+          "meanWounds": 4.948474645544611,
+          "pImpact": 0.9399999999999892
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.9196876284667944,
+          "meanWounds": 6.110763533331147,
+          "pImpact": 0.9196876284667944
+        },
+        {
+          "armor": 1,
+          "pWound": 0.8791034700509527,
+          "meanWounds": 5.191075904864356,
+          "pImpact": 0.8791034700509527
+        },
+        {
+          "armor": 2,
+          "pWound": 0.8286183215361009,
+          "meanWounds": 4.31197243481341,
+          "pImpact": 0.8286183215361009
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.8745499948024371,
+          "meanWounds": 5.466198767754701,
+          "pImpact": 0.8745499948024371
+        },
+        {
+          "armor": 1,
+          "pWound": 0.8230747472776844,
+          "meanWounds": 4.591648772952271,
+          "pImpact": 0.8230747472776844
+        },
+        {
+          "armor": 2,
+          "pWound": 0.7616985096539217,
+          "meanWounds": 3.768574025674576,
+          "pImpact": 0.7616985096539217
+        }
+      ]
+    },
+    {
+      "build": "higher",
+      "weapon": "reach",
+      "final": 146,
+      "successPercent": 99,
+      "ordinarySuccessMin": 5,
+      "ordinarySuccessMax": 15,
+      "bounded01Effects": 25,
+      "noActiveDefense": [
+        {
+          "armor": 0,
+          "pWound": 0.9899999999999891,
+          "meanWounds": 10.100494847463757,
+          "pImpact": 0.9899999999999891
+        },
+        {
+          "armor": 1,
+          "pWound": 0.9899999999999891,
+          "meanWounds": 9.110494847463768,
+          "pImpact": 0.9899999999999891
+        },
+        {
+          "armor": 2,
+          "pWound": 0.9899999999999891,
+          "meanWounds": 8.120494847463782,
+          "pImpact": 0.9899999999999891
+        },
+        {
+          "armor": 3,
+          "pWound": 0.9899999999999891,
+          "meanWounds": 7.130494847463791,
+          "pImpact": 0.9899999999999891
+        }
+      ],
+      "noBonusBlock56": [
+        {
+          "armor": 0,
+          "pWound": 0.9743232722291901,
+          "meanWounds": 8.232117309817834,
+          "pImpact": 0.9743232722291901
+        },
+        {
+          "armor": 1,
+          "pWound": 0.9555212920311701,
+          "meanWounds": 7.257794037588679,
+          "pImpact": 0.9555212920311701
+        },
+        {
+          "armor": 2,
+          "pWound": 0.9268183217341402,
+          "meanWounds": 6.302272745557512,
+          "pImpact": 0.9268183217341402
+        }
+      ],
+      "shieldBlock67": [
+        {
+          "armor": 0,
+          "pWound": 0.9531460346044374,
+          "meanWounds": 7.526364205407542,
+          "pImpact": 0.9531460346044374
+        },
+        {
+          "armor": 1,
+          "pWound": 0.9234529652975064,
+          "meanWounds": 6.573218170803104,
+          "pImpact": 0.9234529652975064
+        },
+        {
+          "armor": 2,
+          "pWound": 0.8838589058915655,
+          "meanWounds": 5.649765205505604,
+          "pImpact": 0.8838589058915655
+        }
+      ]
+    }
+  ],
+  "worked": {
+    "compactMiddleRoll35": 3,
+    "reachMiddleRoll35": 4,
+    "noBonusBlockRoll35": 3,
+    "shieldBlockRoll35": 4,
+    "reachVersusLight": 0,
+    "reachVersusHeavyFailedBlock": 2,
+    "compactExceptionalVsHeavy": 10,
+    "shieldSurplus": 1,
+    "shieldCounterVsMatchingLight": 0,
+    "nonmatchingProtection": 4,
+    "uncoveredHit": 4,
+    "separateThreeHitsVsArmor2": 3,
+    "genuineReinforcedNineVsArmor2": 7,
+    "reinforcedWithOneFailedContributor": 4,
+    "S1ThreeAgainstS2Armor1OnS1": 0,
+    "S1SixteenAgainstS2Armor1OnS1": 6,
+    "S2ThreeAgainstS1Armor2OnS1": 28,
+    "S2ThreeAgainstS2Block1S2Armor1OnS2": 1,
+    "lowerScaleFraction": {
+      "targetUnits": 0.6,
+      "wounds": 0,
+      "canceled": "0",
+      "mitigated": "10"
+    },
+    "maximumS1IntoS3": {
+      "targetUnits": 0.73,
+      "wounds": 0,
+      "canceled": "100",
+      "mitigated": "0"
+    },
+    "maximumS2IntoS3": {
+      "targetUnits": 16.3,
+      "wounds": 16,
+      "canceled": "100",
+      "mitigated": "0"
+    }
+  },
+  "crossScale": [
+    {
+      "final": 15,
+      "againstS2Armor1OnS1": {
+        "pWound": 0.0013999999999900008,
+        "meanWounds": 0.002284746454890002,
+        "pImpact": 0.0013999999999900008
+      },
+      "againstS2Armor1OnS2": {
+        "pWound": 0.00002299999999,
+        "meanWounds": 0.00002322212013999999,
+        "pImpact": 0.0013999999999900008
+      }
+    },
+    {
+      "final": 62,
+      "againstS2Armor1OnS1": {
+        "pWound": 0.0060999999999900014,
+        "meanWounds": 0.02215545352454001,
+        "pImpact": 0.0060999999999900014
+      },
+      "againstS2Armor1OnS2": {
+        "pWound": 0.0000699999999900001,
+        "meanWounds": 0.00007069686761000012,
+        "pImpact": 0.0060999999999900014
+      }
+    },
+    {
+      "final": 73,
+      "againstS2Armor1OnS1": {
+        "pWound": 0.007199999999990001,
+        "meanWounds": 0.030064554534630007,
+        "pImpact": 0.007199999999990001
+      },
+      "againstS2Armor1OnS2": {
+        "pWound": 0.0000809999999900001,
+        "meanWounds": 0.00008180797872000012,
+        "pImpact": 0.007199999999990001
+      }
+    },
+    {
+      "final": 124,
+      "againstS2Armor1OnS1": {
+        "pWound": 0.23999999999999014,
+        "meanWounds": 0.46847464554467977,
+        "pImpact": 0.23999999999999014
+      },
+      "againstS2Armor1OnS2": {
+        "pWound": 0.003299999999989997,
+        "meanWounds": 0.003332313029220003,
+        "pImpact": 0.23999999999999014
+      }
+    },
+    {
+      "final": 146,
+      "againstS2Armor1OnS1": {
+        "pWound": 0.4599999999999901,
+        "meanWounds": 1.3504948474638605,
+        "pImpact": 0.4599999999999901
+      },
+      "againstS2Armor1OnS2": {
+        "pWound": 0.005499999999990002,
+        "meanWounds": 0.005554535251439997,
+        "pImpact": 0.4599999999999901
+      }
+    },
+    {
+      "final": 1630,
+      "againstS2Armor1OnS1": {
+        "pWound": 0.989999999999989,
+        "meanWounds": 147.1145352515028,
+        "pImpact": 0.989999999999989
+      },
+      "againstS2Armor1OnS2": {
+        "pWound": 0.989999999999989,
+        "meanWounds": 14.263938373635126,
+        "pImpact": 0.989999999999989
+      }
+    }
+  ],
+  "weightCases": [
+    {
+      "id": "light compact only",
+      "q": 10,
+      "weight": 12,
+      "levels": 0,
+      "functionPercent": 100,
+      "fullyEngaged": false
+    },
+    {
+      "id": "heavy reach shield only",
+      "q": 10,
+      "weight": 53,
+      "levels": 0,
+      "functionPercent": 100,
+      "fullyEngaged": false
+    },
+    {
+      "id": "loaded light compact shield",
+      "q": 10,
+      "weight": 228,
+      "levels": 2,
+      "functionPercent": 100,
+      "fullyEngaged": false
+    },
+    {
+      "id": "loaded heavy compact shield",
+      "q": 10,
+      "weight": 258,
+      "levels": 5,
+      "functionPercent": 75,
+      "fullyEngaged": false
+    },
+    {
+      "id": "loaded light reach no shield",
+      "q": 10,
+      "weight": 227,
+      "levels": 2,
+      "functionPercent": 100,
+      "fullyEngaged": false
+    },
+    {
+      "id": "loaded heavy reach no shield",
+      "q": 10,
+      "weight": 257,
+      "levels": 5,
+      "functionPercent": 75,
+      "fullyEngaged": false
+    }
+  ],
+  "loadedArmorComparison": [
+    {
+      "id": "light armor, active shield",
+      "defenseFinal": 67,
+      "armor": 1,
+      "pWound": 0.3764935296489995,
+      "meanWounds": 1.222442323281529,
+      "pImpact": 0.3764935296489995
+    },
+    {
+      "id": "heavy armor, active shield, loaded",
+      "defenseFinal": 50,
+      "armor": 2,
+      "pWound": 0.37974996499746405,
+      "meanWounds": 1.1318781868988743,
+      "pImpact": 0.37974996499746405
+    },
+    {
+      "id": "heavy armor, active shield, unburdened",
+      "defenseFinal": 67,
+      "armor": 2,
+      "pWound": 0.29134501479751446,
+      "meanWounds": 0.8459487936325267,
+      "pImpact": 0.29134501479751446
+    }
+  ],
+  "equipmentBandControl": [
+    {
+      "percent": 100,
+      "final": 14
+    },
+    {
+      "percent": 105,
+      "final": 14
+    },
+    {
+      "percent": 110,
+      "final": 15
+    },
+    {
+      "percent": 115,
+      "final": 16
+    },
+    {
+      "percent": 120,
+      "final": 16
+    },
+    {
+      "percent": 125,
+      "final": 17
+    },
+    {
+      "percent": 130,
+      "final": 18
+    }
+  ],
+  "difficultyControl": [
+    {
+      "difficulty": 1,
+      "final": 43,
+      "pWound": 0.22999999999999013,
+      "meanWounds": 0.4374645545345799,
+      "pImpact": 0.22999999999999013
+    },
+    {
+      "difficulty": 2,
+      "final": 25,
+      "pWound": 0.049999999999990115,
+      "meanWounds": 0.09948474645479999,
+      "pImpact": 0.049999999999990115
+    },
+    {
+      "difficulty": 3,
+      "final": 15,
+      "pWound": 0.009399999999989994,
+      "meanWounds": 0.04948474645481002,
+      "pImpact": 0.009399999999989994
+    }
+  ],
+  "checks": 431
+}

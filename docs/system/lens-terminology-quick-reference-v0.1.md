@@ -1,7 +1,7 @@
 # LENS TERMINOLOGY QUICK REFERENCE
 
 Version: 0.1
-Updated: 2026-09-17
+Updated: 2026-10-28
 
 Status: Working reference
 
@@ -23,6 +23,16 @@ Character
 
 The local source of action. The Character's potential is focused through
 progressively narrower Lenses into an Expression.
+
+Being
+
+Accepted working terminology, 2026-10-19: An entity with the capacity for
+agency: the ability to initiate and direct actions according to its own
+perceptions, intentions, or purposes. Orders, unconsciousness, restraint, or
+coercive control do not by themselves remove that capacity. Artificial and
+supernatural entities can qualify; input-response behavior alone is insufficient.
+Being identifies the subject, not an automatic Task assignment. It does not
+replace Character, grant control, or alter player agency and valid Effects.
 
 Lens
 
@@ -84,13 +94,133 @@ its scope. Ordinary dictionary meanings do not expand a defined Task beyond
 that scope. This convention applies universally; apparently familiar or
 naturally bounded Task names are not exempt from definition.
 
-Exert is the current leading name for the physical-force Task previously
-called Physically Force. Its established scope is applying or directing
-physical force to move a target or hold it against opposing force. The choice
-between displaying a brief parenthetical scope cue, such as `Exert (physical)`,
-and carrying the limiting word only within the definition remains unresolved.
-Any parenthetical cue would be reference metadata, not part of the one-word
-Task name or a new mechanical layer.
+Exert
+
+User-approved working definition, 2026-10-18: Apply and control bodily force
+against physical resistance. The force may act on the Character, another
+subject, or be transmitted through an implement. Lifting, supporting, dragging, bracing,
+twisting, bending, and compressing are examples, not an exhaustive scope list.
+No external load or resulting movement is required.
+
+Includes bodily-force-transmitting implements and enhanced bodily force.
+Operating crane controls or directing telekinesis or magnetism does not qualify
+merely because physical force results. Mental strain or gestures alone are
+insufficient; assess the actual means. Move retains speed-push coverage.
+Legitimate overlap does not duplicate a Task contribution. Older Physically
+Force and load-only definitions and their broader crane/telekinesis mappings
+are superseded on these points. Operate and Direct subsequently received
+separate working approval on October 19; their definitions follow below.
+Numerical rules, costs, and existing character records are unchanged.
+
+Move
+
+Adopted Task name, 2026-10-04, replacing Traverse / Traversing. Move through an
+environment through the Character's own available locomotion. This is a rename
+of the same practiced activity, not a new rank purchase or expanded permission.
+Movement is still the Derived Attribute under Mobility; Move is the Task.
+Existing ranks, costs, factors, and routes are unchanged. Legacy Traverse labels
+refer to Move, not a second Task. Navigate remains distinct; piloting is now
+an application of Operate under the October 19 working decision.
+
+Command / Operate / Direct
+
+Separate Task identities accepted at working status, 2026-10-19. The compact
+definitions below express the accepted distinctions:
+
+- Command: Direct and coordinate the actions of Beings available to be directed.
+- Operate: Manage a subject's functioning through its designated controls or
+  operating mechanisms.
+- Direct: Guide or regulate an external subject's actions or functioning by
+  managing the applied force or influence itself, rather than instructions or
+  designated controls.
+
+Command directs execution; Operate manages provided functions; Direct manages
+applied influence, not only movement. Command does not grant obedience, office,
+control, transferred ranks, or extra actions. Operate does not supply a machine;
+Direct does not supply extraordinary permission. Subject, means, and actual
+practice all matter. Speaking into a non-agent interface can be Operate;
+telepathic instructions can be Command; telekinetically moving machine controls
+does not automatically add Direct.
+
+Piloting is an application of Operate, with vehicle-handling expertise in
+applicable Fields and Specialties. No mandatory Piloting Field, automatic
+conversion of old Pilot ranks, or existing-character change follows.
+
+Legitimate overlap remains: a settings adjustment can also fit Reconfigure;
+a remotely guided blow can remain Strike; directed outgoing streams remain
+Discharge. One contribution is counted once. These distinctions do not impose
+extra rolls, purchases, or sustaining actions for integral control.
+
+Grapple
+
+Accepted working definition, 2026-10-19: Use bodily engagement to establish,
+maintain, contest, or escape a hold.
+
+Position, balance, coordination, leverage, and escape technique can contribute;
+bodily is not Strength-only. Enhanced limbs and implements transmitting actual
+bodily engagement can qualify. Contact or a restrained result alone is not
+enough. This supersedes mental-only telekinetic hold regulation as Grapple
+without bodily engagement; such external regulation fits Direct instead.
+A genuinely embodied extraordinary limb can qualify, not merely an effect
+shaped like a limb. Bodily Grapple may escape Direct-maintained restraint where
+the technique actually works; opponents need not use identical Tasks.
+No new hold sequence, resistance roll, or automatic escape is introduced.
+
+Source for the October 19 package and its approvals:
+`../tests/lens-practiced-activity-means-comparison-v0.1.md`.
+Formulas, prices, parent caps, Access, and app/character records are unchanged.
+
+Create
+
+Provisional Task, definition revised by user approval on 2026-10-21:
+Produce a work by forming, assembling, or composing materials, components,
+or ideas. Shaping can be part of making, but reshaping is no longer an
+independent function. Cooking, wood-to-chair creation, composition, integrated
+blade-making, replacement-part fabrication, and permitted extraordinary
+formation remain supported. Existing works can involve creation; no originality
+or brand-new-object requirement follows. Alteration requires actual constructive
+work, not shape change alone. Preserve Access, legitimate overlap, and one
+factor per contribution without compulsory constituent-step rolls or purchases.
+See the baseline's Create Task Definition and the Task map's Create Scope Revision.
+
+Transmute
+
+Accepted provisionally, 2026-10-21: Change an existing subject into a different
+form or material nature. Covers practiced conversion, including experiential
+shapeshifting, flesh to stone, and managed juice-to-wine conversion. Partial
+and reversible changes qualify; anatomy and permanence are not prerequisites.
+Access and applicable expertise remain necessary where the actual attempt
+requires them; training grants no power permission.
+
+Create retains cooking and wood-to-chair creation, with shaping as part of making.
+A changed result alone does not add Transmute. Preserve legitimate overlap
+without duplicate factors or compulsory extra rolls for integrated steps.
+Tanning is not an accepted exemplar. Social conversion is excluded; physical
+phase changes and energy-form conversion remain unresolved.
+See the baseline's Transmute Task Definition and
+`../tests/lens-transmute-enhance-task-boundary-test-v0.1.md`.
+
+Enhance
+
+Accepted provisionally, 2026-10-21: Deliberately improve an existing subject's
+capability or useful qualities. Supported applications include blade improvement
+through tempering, structural reinforcement, engine-output tuning, and permitted
+enhancement of strength or senses. Identify the actual practiced improvement;
+merely achieving a beneficial result is insufficient.
+
+Restoring damaged function alone is Repair or the appropriate treatment/recovery
+activity, not a distinct Enhance contribution. Repair with a genuine upgrade
+may overlap Enhance. Reconfigure can improve, diminish, or simply change
+functioning; Create retains fabrication and shaping within creation. Improvement can be
+specific to an intended use and involve tradeoffs, without a new baseline test.
+Passive enhancement or using an already-enhanced capability does not automatically
+add this Task. Preserve Access, legitimate overlap, and one factor per contribution;
+no extra constituent-step rolls or purchases follow.
+
+Enhance is a Task, not the separate Effect Enhancement procedure or an automatic
+grant of additional Effects. Numerical rules and existing character records
+are unchanged. See the baseline's Enhance Task Definition and
+`../tests/lens-transmute-enhance-task-boundary-test-v0.1.md`.
 
 Field
 
@@ -690,8 +820,31 @@ Expressions operate.
 
 Scale Rank or Magnitude
 
-The mechanical 1-10 magnitude value. Translation labels such as Self, Region,
-Planet, or Universe are examples, not default entity assignments.
+The mechanical magnitude value. User-selected working scope, 2026-10-10/11:
+1-50, with ten times the applicable magnitude per step; higher extensions remain
+available. This is not the Rank-10 development ceiling. Translation labels such
+as Self, Region, Planet, or Universe are examples, not default entity assignments.
+
+Scale Magnitude Unit
+
+Starting unit x 10^(Scale - 1) for the comparable quantity. Metric fixtures use
+one meter for linear distance and one square meter for covered area at Scale 1.
+Tenfold covered area does not mean tenfold radius. Impact and matching protection
+use comparable native units without a universal joule value or armor rating.
+The received tests use before-roll M1 x1; the older x1.6 roll model is retained
+research with integration unresolved, not a second automatic Scale benefit.
+
+Working Area-Based Travel Reference
+
+User-clarified comparison: cross one native area's end-to-end circular comparison
+span every three seconds. Span = 2 x sqrt(area / pi); time = distance / span x 3
+seconds. No giant physical field or independent volume cost is required. Actual
+travel means and Access remain necessary. This does not change ordinary movement,
+the six-second duration increment, or action allowances. Warp thresholds and drive
+categories remain proposals. The star and planetary region is the accepted working
+Star System benchmark; fixture sizes are not universal entity values.
+
+Source: `../handoffs/lens-scale-complete-results-2026-10-11-v0.1.md`.
 
 Difficulty
 
@@ -733,8 +886,13 @@ Count each demand once, without a duplicate generic manifestation charge or
 contextual penalty for the same demand. Absent components add nothing;
 Automatic and Trivial remain outside the curve, not a new D0 calculation.
 Preserve Access, Scale, Function, normal opposition, and Effect allocation.
-Distance/area thresholds, starting time increments, surplus conversions, and
-procedures beyond the current Difficulty horizon are not settled by aggregation.
+Starting time increments and procedures beyond the current Difficulty horizon
+are not settled by aggregation. The distance and area ladders and surplus
+conversions have their own subsequent adoptions.
+
+Selected-target count is a separately accepted provisional challenge component.
+Use the actual coverage method without charging the same coverage as both area
+and count; see Selected-Target Expressions and Selected-Target Count Difficulty.
 
 Resonance
 
@@ -912,12 +1070,32 @@ Effect Mitigation
 A relevant feature that prevents or removes matching Effect Levels after the
 primary resolution.
 
+User-confirmed 2026-10-09: mitigation has an Effect-Level amount and an
+applicable Scale defining its magnitude. A relevant HOLD or other established
+Lens may supply higher-Scale protection. Same-Scale subtraction uses existing
+mitigation. The 2026-10-11 working comparison uses tenfold units per Scale step:
+convert comparable impact and matching opposition/mitigation to common units,
+subtract, and express the remainder in target units. No armor values, automatic
+immunity, additional roll multiplier, or new protection subsystem follow. Actual
+matching scope and limits remain; matching blocks do not define every dodge.
+
 Approved application scope: mitigation follows the actual effect application
 and the protection's defined scope, not contributor count. A single genuine
 reinforced matching effect encounters applicable mitigation once; separate
 hits remain separate. Preserve matching forms, individual targets, and explicit
 limits, including finite reserves and per-round restrictions. An ordinary
 equipment multiplier is not applied again without a distinct mitigation function.
+
+Final Target-Scale Wound Rounding
+
+Settled with the user, 2026-10-11: carry full precision through conversion and
+opposition, then floor the final Wounds in the target's Scale. A remainder of
+0.73 in target units records zero; 0.73 Scale-2 units against Scale 1 becomes
+7.3 and records seven. Never floor before conversion or convert an already
+target-relative remainder twice. No fractional boxes, banked remainder, or
+minimum-one damage is introduced. This denomination change is not the named
+Effect Conversion Lens. Existing operational defeat and Load rules still apply;
+it does not adopt a death threshold or called-damage starting bonus.
 
 Applied Effect Levels
 
@@ -976,6 +1154,27 @@ when they perform distinct jobs.
 
 Individual weapon and tool placements, armor values, shield functions, range
 bands, and equipment properties remain provisional.
+
+Equipment and Protection Table-Test Set
+
+Accepted for provisional table testing, 2026-10-14; not a universal catalogue.
+All five examples operate at Scale 1: compact one-handed blade x1.10 attack
+(2 lb); two-handed reach weapon x1.30 attack (7 lb); light protective suit
+mitigation 1 (10 lb); heavier rigid torso protection mitigation 2 (40 lb);
+hand-held shield x1.20 active block (6 lb), with no passive mitigation.
+Weights are fixtures, not acquisition prices or universal item weights.
+
+Both armors answer mechanical blunt/edge/thrust contact at their covered torso
+portions, not uncovered portions, internal poison, heat, electricity, or mental
+influence. Heavier armor intentionally stops one or two surviving matching
+Scale-1 Effects; stronger output can penetrate. Armor remains after failed
+defense. Multipliers apply once; shield interception requires an available
+hand, path, time, and Access, and cannot accompany the tested reach-weapon use
+while both hands are committed. Preserve actual reach/motion, existing actions,
+and total-weight encumbrance without automatic armor penalties. See the
+[full accepted card](../tests/lens-equipment-protection-table-card-2026-10-14-v0.1.md)
+and baseline Equipment and Protection Table-Test Set for scope and examples.
+No mortality rule or existing character change follows.
 
 Active Opposition
 
@@ -1082,6 +1281,11 @@ Physical Load, Mental Load, Framework Load, and Expression Dissonance are
 derived by querying this ledger. Conditions are not copied into separate
 tracks.
 
+The accepted working Combat Testing package separates Physical/Mental damage
+marks from non-damaging status entries without duplicating either. Their relevant
+levels add for Load and Function. Damage occupancy alone determines damage
+overflow. The sheet's list-versus-columns layout remains a presentation choice.
+
 Capacity
 
 How much relevant Load a locus can bear before losing the affected function.
@@ -1093,6 +1297,148 @@ The accumulated condition pressure currently being borne.
 Load Composition
 
 The named Conditions and levels that create the current Load.
+
+Damage Marks and Status Load
+
+Accepted working procedure, 2026-10-14. Physical and Mental each use ten damage
+boxes: `/` ordinary temporary damage, `X` lasting injury, `*` mortal severity.
+Each occupies ONE box, not the number of strokes. Record the actual cause and
+recovery requirement. Non-damaging statuses such as Restrained or Exhausted
+remain separate and contribute their relevant levels to combined Load without
+being displaced or converted into wounds.
+
+Damage occupancy = slashes + Xs + asterisks.
+Combined Load = damage occupancy + relevant status levels.
+Empty damage boxes S = 10 - damage occupancy.
+
+Combined Load may exceed ten while actual damage and statuses persist; damage
+occupancy itself stays within ten. Seven slashes plus Restrained 3 give Load
+ten; one further damaging Effect fills the eighth damage box, not an overflow
+wound, leaving Load eleven. Ten Load remains defeat, not automatically death.
+
+Damage Overflow and Survival Cancellation
+
+Accepted working ordinary-damage sequence: resolve ordinary opposition,
+protection, eligible replacement, and Scale comparison once. The surviving
+whole target-unit ordinary allocation H fills up to S empty damage boxes as
+slashes; max(0, H-S) is ordinary overflow. For ordinary damage alone, no
+overflow means no extra survival roll. Direct or mixed damage uses the ONE
+shared D1 survival-cancellation roll below, including a direct allocation
+that can purchase injury even when ordinary overflow is zero.
+
+Use the full applicable Expression, normally Might + Resilience or Psyche +
+Resolve, with genuinely relevant training/Lenses. A specific Mental Condition
+may support another appropriate parent-paired route. Damage-track Function loss
+does not reduce this natural survival roll; ordinary Function, recovery checks,
+actions, and same-fight self-return gain no exemption. Each successful Effect
+Level cancels one overflow Effect, not ordinary damage already filled.
+
+Uncancelled overflow changes damage slashes to Xs, then Xs to asterisks when
+no eligible slashes remain, spending each Effect once. Newly inflicted Xs can
+advance in that same event; no second survival roll occurs at the boundary.
+Large hits receive the same cancellation and injury accounting without a
+separate defeat cutoff.
+Check ten combined Physical/Mental asterisks immediately. Any otherwise eligible
+Accepted Consequence follows all ordinary and direct injury accounting and
+preserves all inflicted lasting injuries. Hit size does not independently
+prohibit that exchange. Direct injury is accepted provisionally below.
+
+The Scale procedure's final target-unit Wounds are incoming harm for this
+sequence, not an automatic grant of one lasting X per unit. Do not reapply armor
+or Scale during injury accounting. Framework destruction remains deferred.
+
+Direct Injury
+
+Complete procedure accepted provisionally, 2026-10-27; verified and integrated
+2026-10-28. One permitted damaging application to one Physical or Mental column
+may include ordinary damage, direct lasting injury, or both. Declare the actual
+intended injury and means; preserve Access, actual execution Difficulty,
+actions, and scope. No automatic Difficulty surcharge applies, and an X alone
+does not authorize an arbitrary disabling or lethal Condition.
+
+After normal opposition, matching protection, eligible replacement, and Scale
+comparison once, commit the surviving whole target-unit Effects between the
+ordinary and direct allocations BEFORE seeing survival cancellation. Their sum
+cannot exceed the available damaging Effects; no Effect is used twice and the
+allocation cannot change afterward. Direct Effects do not fill ordinary slashes.
+
+Mixed Damage Allocation and Shared Cancellation
+
+Fill empty boxes from the ordinary allocation; only its excess is ordinary
+overflow. Resolve at most ONE full-capability D1 survival-cancellation Expression
+using the existing applicable routes and narrow Function exemption. Cancel
+ordinary overflow first, one for one, then use only unused cancellation against
+the direct allocation. Do not cancel ordinary marks already filled or apply the
+whole roll separately to both portions. With no ordinary overflow and fewer
+than five direct Effects, no purchase can succeed and no survival roll is needed.
+
+Apply surviving ordinary overflow through its one-for-one slash-to-X-to-asterisk
+sequence, then resolve direct placements. Every full FIVE surviving direct
+Effects buys one placement. The price stays five even when a purchase adds
+mortal severity. Direct remainders do nothing: no temporary fallback,
+reallocation, or banking. Separately allocated ordinary damage remains even
+when the direct allocation produces nothing.
+
+Direct Injury Placement
+
+Use the current addressed column after previous damage accounting for each
+purchase: mark an empty box X first; if none remains, change an eligible slash
+to X; if neither empty boxes nor eligible slashes remain, change one X to an
+asterisk. Never erase, downgrade, or displace an existing injury or status,
+or exceed ten damage boxes. Check ten combined Physical/Mental asterisks
+immediately after each severity increase and stop there, including before
+further allocation, an exchange, or treatment. No additional defense,
+protection, Scale conversion, survival roll, attack, target, or locus follows.
+
+Otherwise, any eligible supported Accepted Consequence follows all injury
+accounting, preserving every inflicted lasting mark and the shared one-use
+limit; then finalize ordinary defeat and apply existing mortal care. The
+exchange adds its own Xs AND actual debilitating Condition and cannot undo
+an earlier resolved defeat. Statuses remain separate and contribute to combined
+Load. Framework lethality remains deferred; overwhelming defeat remains removed.
+
+For example, eight slashes with ordinary four/direct seven and cancellation
+three become nine slashes and one X: two fill, two overflow are canceled,
+one cancellation reduces direct seven to six, and five buy one placement.
+Six direct minus three cancellation adds nothing, even against ten existing Xs.
+Failed purchases add no severity or countdown reset. Purchased injuries retain
+their actual lasting-recovery requirements and existing mortal-care rules;
+new mortal severity resets readiness without automatically interrupting
+suitable continuous care. Stabilization, conversion, and healing remain distinct.
+
+Source: `../tests/lens-direct-wound-purchase-test-v0.1.md`, Complete procedure
+provisionally adopted October 27; baseline Direct Injury and Mixed Damage.
+The five-Effect price, placement order, and cancellation priority are accepted
+provisionally. Historical test-time unadopted labels are superseded for this
+bundle; actual table balance and usability remain unverified.
+
+Mortal Danger and Asterisk
+
+Accepted working procedure: ten injury Xs in one Physical or Mental column
+starts its five-round (fifteen-second) countdown, even at zero asterisks. Each
+completed untreated interval changes one X to an asterisk and starts the next.
+Ten Xs split between columns do not trigger a countdown. Once active, progression
+does not stop because an X changed to an asterisk. The columns' clocks are
+independent; simultaneous starts align their separate deterioration events.
+
+Further actual damage surviving cancellation adds mortal severity through the
+same injury sequence and replaces that column's countdown with a fresh five
+rounds, whether previously active or stabilized. Fully cancelled damage does
+not reset it. Do not stack clocks by wound. Care and stabilization can hold or
+stop the addressed progression; they do not themselves remove marks.
+
+Permanent-Removal Endpoint
+
+Ten combined Physical and Mental asterisks immediately remove the Character
+permanently from the story under the established fiction, including death where
+supported. Either column may supply all ten. No fresh countdown grants grace
+past the endpoint; stabilization/conversion cannot reverse it. Framework is
+excluded. Restraint or other non-damaging defeat does not manufacture injury.
+
+Source for the accepted working damage/recovery package:
+`../tests/lens-emergency-stabilization-d2-test-v0.1.md`, current accepted sections;
+verified decision trail in `../../NEXT_STEPS.md`, Combat Damage and Recovery
+Integration. Later explicit corrections supersede historical proposals there.
 
 Physical Capacity
 
@@ -1145,6 +1491,39 @@ Dissonance do not partially close Access.
 The same Condition Levels are not counted once through a Function Band and
 again as separate numerical Dissonance in the same calculation.
 
+Proportional Encumbrance
+
+User-approved provisional playtest rule, 2026-09-25. Q = Might + Strength.
+Ordinary unencumbered carrying is 20Q pounds; each additional Q pounds is one
+encumbrance Condition Level; 30Q pounds reaches ten levels and full engagement.
+Use existing Function Bands for other affected physical Expressions and
+movement allowance. Total worn and carried weight first, then count completed
+Q-pound increments above 20Q: max(0, floor((weight - 20Q) / Q)). Do not round
+each item separately or raise the 30Q reference through rounding. The first
+two levels retain existing 100% Function; do not replace the bands with a
+linear ten-percent penalty or charge the same weight again as Dissonance.
+
+Fully Engaged With a Load
+
+Ten encumbrance levels mean the Character is planted and committed to lifting
+or holding, not injured, unconscious, or unable to lift. Other activity cannot
+freely coexist with the effort. The lifting/holding Expression excludes that
+same load's encumbrance, not independent injury or exhaustion. Relieving the
+weight removes its encumbrance only. No new named action or universal holding
+duration is introduced by this description.
+
+Dedicated Pushed Lifting Output
+
+On success, 30Q pounds plus 20 pounds per allocated Effect Level, including
+the baseline success level. Failure grants no extra output. Use the full
+applicable Expression; do not multiply the weight references by Exert again.
+Enough output is required for the declared load, and partial achievement must
+fit the fiction. Routine carrying requires no roll; D1 is the working default
+for a straightforward, controlled dedicated push. Distinct demands use normal
+Difficulty and context rules without charging again for weight already
+represented by required output. Extraordinary and non-human calibration remain separate.
+See the baseline's Carrying, Encumbrance, and Dedicated Lifting section.
+
 Relevant Dissonance
 
 The portion of current condition pressure and other opposition that actually
@@ -1153,8 +1532,129 @@ applies to the attempted Expression.
 Accepted Consequence
 
 Working term for accepting a meaningful, persistent loss or restriction in
-exchange for removing enough Load to continue functioning. Current candidate
-consequences alter Access and require a named recovery condition.
+exchange for relieving immediate Load. Earlier candidate consequences alter
+Access; the user-approved provisional shoulder reference (2026-09-27) instead
+uses targeted Dissonance with a distinct recovery requirement.
+
+In that reference, six of eight Wounded levels become a lasting shoulder injury,
+leaving two and restoring general Physical Function from 25% to 100%. Activities
+substantially relying on the arm face 0.50 Dissonance. Treatment and weeks of
+appropriate recovery are the illustrative burden, not a universal duration.
+The 75-point relief versus 50-point targeted penalty is a valuation starting
+reference, weighed with actual scope, persistence, and recovery. Ordinary
+Resonance offsetting remains; replaced Load is not charged again. No universal
+exchange rate, automatic relief, or lethal-threshold procedure follows from that
+reference alone. The shared procedure below now governs its own scope; the
+earlier shoulder example is a valuation reference, not a competing X-free rule.
+See `../tests/lens-lasting-shoulder-consequence-test-v0.1.md`.
+
+Approved incoming-harm timing, 2026-09-28: a narratively supported exchange may
+be agreed after incoming harm is known and before resulting functional loss is
+finalized. The GM adjudicates the burden and relief; the
+player accepts or declines. Apply the substitution once if accepted, otherwise
+the unexchanged outcome. An exchange and sufficient relief are not guaranteed.
+No retrospective reversal of a resolved defeat or automatic lethal relief is
+implied. The current damaging-overflow procedure supersedes discarded overage
+for Physical/Mental damage; the shared exchange retains its existing scope.
+The user corrected the earlier assistant attribution of mandatory overage
+inclusion as an approved exchange rule; do not retain that interpretation. See
+`../tests/lens-capacity-crossing-consequence-test-v0.1.md`.
+
+Overwhelming Defeat
+
+REMOVED. Jamie's explicit record correction, 2026-10-24, deletes the separate
+Attribute-based defeat threshold and its consequence-exchange prohibition across
+the loci. Earlier retained-provisional/open-review labels are superseded.
+Ordinary defeat, D1 survival cancellation, injury escalation, and the once-only
+supported exchange remain. The resulting injuries and existing fit requirements
+may still prevent an exchange; hit size supplies no independent cutoff.
+
+Discarded Overage
+
+Historical 2026-09-29 procedure, SUPERSEDED for Physical/Mental damaging overflow
+by the accepted fill/cancel/escalate sequence. No hidden recovery debt or extra
+operational boxes are created: actual excess deepens injury within ten damage
+boxes. Recorded damage and independent statuses are not erased to force combined
+Load back to ten. Non-damaging Load and Framework do not acquire lethal escalation
+from this replacement; preserve their actual resolution and losses. Ordinary
+encumbrance is not an attack.
+
+Lasting X and One-Time Exchange
+
+Approved provisional exchange, preserved after removal of overwhelming defeat.
+One exchange per Character
+per continuous struggle is SHARED across Physical, Mental, and Framework; changing
+locus does not grant another exchange. It is available at any time, including before functional
+loss (user clarification, 2026-09-29). It restores 25/50/75 percentage points of
+general Function for one/two/three new lasting Xs PLUS a justified debilitating Condition and
+its specific restrictions and recovery. Count lasting marks once alongside
+relevant ordinary Load. Physical/Mental injury marks occupy the damage column;
+non-damaging statuses remain separate. Framework retains its own existing
+Condition accounting, not a newly imported mortal-damage column.
+From functional loss, remove supported ordinary Load only enough to finish at
+nine, seven, or five COMBINED Load after all lasting marks are included.
+Early use restores from current Function using the resulting band's upper box
+edge; all Xs must still fit, and Function cannot exceed 100%. Apply Function once;
+do not introduce a separate ceiling or duplicate general per-box Dissonance.
+
+Existing and newly inflicted Xs/asterisks are not exchanged away. A tier is
+unavailable if those marks, proposed new Xs, and unrelieved statuses exceed its
+required combined total; no supported consequence means no exchange.
+Specific restrictions still apply even when general Function improves. Ordinary
+recovery does not clear Xs or their Conditions or reset the one-use allowance.
+Their own recovery requirements govern them. One Condition may occupy multiple
+Xs. Existing injuries persist beyond the struggle until appropriately resolved.
+
+Mental defeat follows the declared activity without itself granting control of
+beliefs, loyalty, or actions. Player agency does not negate valid social Effects
+or the failed activity. Framework defeat does not automatically erase contacts
+or destroy/confiscate property. Actual losses require fictional support; Load
+relief does not undo a completed loss. Numerical room alone does not create an
+available bargain or new resources. Applicable Function remains locus-specific.
+
+Early-use permission does not reverse an already resolved defeat. User
+clarification, 2026-09-29: defeat
+takes the Character out of that fight. They cannot bring themselves back into
+the same fight and must accept its actual resolved terms, under existing stakes,
+Effects, Access, and agency boundaries. Self-recovery or a later exchange cannot
+negate that outcome. Outside return is governed by the approved rule below;
+appropriate recovery after the struggle is not prohibited. The later accepted
+working mortal-danger procedure supplies the Physical/Mental endpoint; setting
+healing requires its actual permissions. Do not substitute a Toughness or other repeat-use
+allowance. See `../tests/lens-overwhelming-hit-threshold-test-v0.1.md` and
+`../tests/lens-mental-framework-consequence-test-v0.1.md`.
+
+Terms of Defeat
+
+Approved working guidance, 2026-09-30. The GM establishes appropriate terms from
+the stakes and actual outcome. The defeated player may suggest an equivalent
+alternative, but cannot insist on a lesser loss. Examples include lost position,
+the contested object, capture or retreat, an opponent's escape, rejected support,
+or loss of a contested resource arrangement. These are alternatives supported by
+the situation, not an automatic bundle. Individual defeat does not automatically
+defeat surviving allies. Preserve actual Access and agency.
+
+No automatic additional injury or lasting X is charged merely for defeat.
+Terms of defeat are distinct from an Accepted Consequence paid to remain in the
+struggle. Restored capability does not undo completed losses; changing those
+requires actual intervention. This guidance does not grant a final Expression.
+
+Return Through Outside Intervention
+
+Approved working rule, 2026-09-30. Another actor's appropriate intervention can
+bring a defeated Character back by addressing the actual Load-producing Condition,
+reducing relevant combined Load below ten and restoring usable Function.
+Count damage marks and relevant statuses once. Healing wounds or relieving restraint
+Load can each suffice; one matching level can be enough. No additional significance
+toll, healing minimum, second obstacle, or required action count is introduced.
+Use actual Access, time, actions, opposition, and Effect Levels. Stabilization
+without sufficient relief does not restore participation.
+
+The Character cannot bring themselves back. Actual remaining restrictions and
+completed losses still stand; do not invent extra barriers or require every lost
+objective to be won back first. Return grants no extra action or exchange refresh.
+Lasting Xs and Conditions retain their own recovery. No extra rescue-count limit
+is adopted; repeated rapid rescue remains a pacing concern for playtesting.
 
 Social Effects and Agency
 
@@ -1204,12 +1704,54 @@ once-per-target limit is introduced.
 Recovery
 
 An Expression applying an appropriate counter-Lens to a matching Condition.
-Current testing removes one matching Condition Level on success and one
-additional level for each complete 10 points of Successful Margin.
+Success generates one matching recovery Effect Level plus one per complete ten
+points of positive Successful Margin. The declared function determines whether
+those Effects remove levels, stabilize, convert, or restore Access; they do not
+all automatically remove wounds.
 
 A Recovery Expression must identify the Condition it answers, the recovery
 function being attempted, and any required Access, tools, environment, and
 time. The recovery function may stabilize, remove, convert, or restore Access.
+
+Accepted provisional benchmark, 2026-10-14: ordinary temporary and lasting
+recovery use D1 WHEN a test is needed. Existing routine recovery remains
+automatic. One matching removal Effect clears one eligible temporary level.
+Lasting recovery success completes the declared treatment/recovery step; Xs
+clear only when that result and the Condition's care, time, materials, and other
+requirements permit it. Surplus cannot bypass those requirements or automatically
+clear every X. Use normal Function/context; do not import the survival exemption.
+
+Rest and Ordinary Exhaustion
+
+Approved working rule, 2026-09-30: a full suitable rest after the struggle clears
+all matching ordinary Exhausted Load without an Expression roll. It must match the
+actual cause and circumstances; stopping alone does not automatically clear Load.
+Wounded, lasting Xs, and other Conditions keep their own recovery requirements.
+A full suitable rest is a complete restorative rest appropriate to the Character,
+with their necessary needs met and no continuing circumstances preventing recovery.
+Ordinary human baseline: each completed suitable hour removes one matching
+ordinary Exhausted level without a roll; eight hours of full suitable rest clears
+all remaining matching ordinary Exhausted Load. Seven hours remove up to seven
+levels, not necessarily all ten. Profiles and applicable Lenses may establish
+different rest needs and timing. Passing a night alone does not establish
+suitability; no imported Node timing or same-fight self-return is granted.
+Partial rest does not clear Wounded Load or lasting Xs and their Conditions,
+undo completed losses, or refresh the shared Accepted Consequence exchange.
+
+Ordinary Wounded and Lasting Recovery
+
+Approved provisional baseline, 2026-09-30: one ordinary Wounded level is removed
+per suitable recovery day (24 hours), without a roll when recovery is routine.
+The day must permit the actual injury's required care, rest, and protection;
+preserve injury-specific requirements and applicable Profile or Lens departures.
+This is not the hourly exhaustion rate or an automatic effect of passing time.
+
+Agree an Accepted Consequence's specific recovery requirements and approximate
+timing when accepting it. Its residual ordinary Load can recover normally; its
+lasting Xs and actual debilitating Condition retain their defined recovery.
+Multiple Xs may represent one Condition. No universal per-X timer or automatic
+staged X-removal schedule is introduced. Existing Recovery Expressions, defeat,
+completed losses, and the shared exchange limit remain unchanged.
 
 Recovery Attempt
 
@@ -1221,6 +1763,70 @@ Stabilization
 
 Stops or reduces continuing generation, escalation, or another ongoing
 consequence without automatically removing accumulated Condition Levels.
+
+Emergency Care and D2 Stabilization
+
+Accepted working Physical/Mental procedure. Suitable continuous care holds the
+addressed mortal deterioration without recurring checks. After five rounds,
+an optional D2 stabilization check becomes available using the completing
+helper's normal applicable Expression. One matching Effect stops that progression
+without needing continued holding care for it. Existing marks and defeat remain.
+Waiting longer banks no checks; asterisk count alone does not raise Difficulty.
+
+Failure releases one held natural asterisk and starts a fresh five-round
+interval. Suitable care may continue holding while readiness rebuilds. Actual
+interruption releases the natural worsening immediately. A continuous handoff
+preserves elapsed progress/readiness. New damage adding mortal severity applies
+normally and resets readiness to five rounds while suitable care continues;
+that reset is not interruption and adds no automatic natural asterisk. Actual
+interruption accompanying damage still has its own consequence. Stop immediately
+at the combined endpoint. No backlog, extra failure wound, or recurring tax.
+
+Ordinary recovery does not inherit this five-round procedure. Each column
+requires suitable care; addressing one does not automatically stabilize both.
+
+Stabilized Asterisk Conversion
+
+Accepted working rule: after stabilization, convert ALL addressed asterisks to
+Xs either automatically after qualifying recovery rest (normally a suitable
+24-hour recovery day), or on successful completed suitable treatment at
+provisional D1. Preserve Profile/Lens departures. The treatment uses one test,
+not another after a successful healing test, with normal Function and context.
+
+Conversion frees no boxes and supplies no extra wound removal from surplus.
+Seven Xs plus three asterisks become ten stable Xs. Failure leaves the stabilized
+marks unchanged; conversion to ten Xs does not restart a stopped countdown.
+Actual wound healing retains its requirements, without an additional mandatory
+wait solely for conversion or a compulsory X-to-slash healing stage. Qualifying
+rest needs no natural-conversion or comfort roll. Treatment/retry timing beyond
+emergency care follows actual methods, not a newly adopted universal interval.
+
+Rapid Healing Order
+
+Accepted working rule: stabilize active deterioration, convert asterisks to Xs,
+then heal wounds. Skip already satisfied steps. Suitable capabilities may compress
+timing or accomplish multiple steps through their actual scope and ordinary
+Effect allocation; no universal three-cast requirement is imposed. The conversion
+itself still grants no additional healing or Function. Outside-return rules,
+remaining restrictions, and completed losses persist.
+
+Optional D5 Natural Self-Stabilization
+
+Retained for playtesting, OFF BY DEFAULT. Immediately before natural deterioration
+would cause the tenth combined asterisk, the provisional option permits one
+involuntary D5 check of full genuinely applicable survival capability despite
+track Function loss: normally Might + Resilience or Psyche + Resolve. One matching
+Effect stops only the addressed progression. Failure allows the pending natural
+event. It cancels no direct incoming damage, clears no marks, grants no action,
+and does not reverse defeat. Same-instant terminal-event ordering remains an
+unresolved detail of this optional extension. See the source report's D5 section.
+
+Superseded Recovery Proposals
+
+The daily natural asterisk-recovery roll and its Function exemption, per-asterisk
+conversion prices, mandatory stabilization checks every five rounds, and free
+simultaneous wound healing from whole-column conversion are not current rules.
+The later accepted rest/treatment and sustained-care procedures above govern.
 
 Access Restoration
 
@@ -1424,6 +2030,20 @@ cancellation. Zero remaining Effects or actual loss of necessary means prevents
 delivery. Surplus distance is governed separately below, not by subtracting
 Effects from an already assessed Difficulty.
 
+Distance Difficulty Progression
+
+Adopted working ladder, 2026-10-08: upper distances of 25, 50, 100, 200, 400,
+800, 1,600, 3,200, 6,400, and 12,800 applicable increments correspond to D1-D10.
+Use the smallest whole band covering the initial declared reach, inclusive at
+the upper boundary. Do not round the actual declaration up or grant unused reach.
+Meters are the ordinary comparison unit, not a universal Profile unit; preserve
+consistent Profile/Lens increments across scenes. Add distinct challenge bands
+and apply the curve once, without a generic manifestation D1 surcharge.
+Single-target instantaneous delivery adds no area or duration component.
+Preserve routine automatic actions, actual Access and reach, Scale, opposition,
+and equipment/context applicability. The lookup grants no automatic support.
+It does not recost resolved surplus extension or adopt beyond-D10 resolution.
+
 Surplus Distance Extension
 
 Approved working conversion, 2026-09-14: each additional Effect allocated to
@@ -1436,8 +2056,9 @@ Preserve the actual intended target and any reliance on surplus to reach it.
 This variable-reach option changes output, not the assessed Difficulty. Falling
 short cannot affect a remote target. Preserve Access, actual means, dependencies,
 and opposition according to scope and timing, without another delivery roll for
-travel already inherent in the attack. No universal ceiling, range thresholds,
-physical increment size, extra attack, or character movement allowance is granted.
+travel already inherent in the attack. No universal ceiling, physical increment
+size, extra attack, or character movement allowance is granted by the conversion.
+Initial range thresholds are separately adopted above.
 
 Permitted Area Application
 
@@ -1461,6 +2082,59 @@ actual exposure, dependencies, and explicit Lens limits. This does not grant
 free selective exclusion, automatic repeated harm, duration, or an area-growth formula.
 Conservation is traced through each authorized target application, not a finite
 harm total divided among occupants.
+
+Selected-Target Expressions
+
+Accepted working application, 2026-10-15; verified and integrated 2026-10-24.
+One permitted manifestation reaches declared recipients through its actual
+means and Access without inventing an enclosing area. A spreading effect still
+uses its actual footprint and exposure; neither physical nor psychic form alone
+decides the coverage method. Do not charge the same coverage as both area and
+count. Selected coverage grants no ammunition, unrelated outcomes, or extra
+independent attacks or actions.
+
+Success establishes the declared coverage without a per-recipient entry
+expenditure or extra Effect award. Each permitted recipient faces the resolved
+strength, not a fraction of a finite shared pool. Effects allocated elsewhere
+cannot also supply that strength. Personal opposition protects its recipient;
+whole-manifestation interventions change dependent results only within their
+actual scope and timing. Preserve matching protection, Scale, action accounting,
+Access, dependencies, and each outcome's damage or recovery procedure. No new
+uncommitted pool per recipient, free selective area exclusion, universal
+retargeting, or repeated application follows.
+
+Selected-Target Count Difficulty
+
+Provisionally accepted ladder, 2026-10-15: one recipient adds no count Difficulty;
+2-5 adds +1, 6-10 +2, 11-20 +3, 21-40 +4, and 41-80 +5. Continue doubling
+inclusive ceilings within the existing combined-Difficulty horizon. Use the
+smallest covering band and add other distinct challenge components before
+applying the curve once. No generic manifestation D1 surcharge, duplicate area
+charge, automatic fill to the band's ceiling, or new D0 rule is introduced.
+Routine certain activity remains automatic. Final calibration needs table use;
+the provisional ladder does not settle beyond-D10 resolution.
+
+Surplus Selected-Target Expansion
+
+Accepted working conversion and rounding, 2026-10-17: each allocated additional
+Effect Level adds 20% of the ORIGINAL count band's ceiling. Combine the allocation
+before flooring once, then add whole recipients to the actual declared count:
+
+Resulting count = N + floor(U x E / 5)
+
+N is the actual declared count, U the original band's ceiling (one for a single
+recipient), and E the additional Effect Levels allocated to expansion. Keep U
+fixed across band crossings; do not compound growth or recost the resolved
+declaration. One plus five allocated Effects reaches two; three plus two reaches
+five; five plus two reaches seven; six plus two reaches ten.
+
+Each allocated Effect is spent once and cannot also provide strength. Preserve
+the successful manifestation, actual reach, targeting, Access, opposition, and
+normal actions. Remaining strength applies at each permitted recipient. This
+band-ceiling reference does not change area, distance, or duration expansion,
+which retain their original actual declarations. See the baseline's
+Selected-Target Expressions and
+`../tests/lens-selected-target-coverage-test-v0.1.md` for the decision trail.
 
 Hazardous Exposure Scope
 
@@ -1518,14 +2192,21 @@ an automatic extra concentration penalty or a grant of free independent actions.
 
 Duration Time Reference
 
+Revised and approved 2026-10-08: the ordinary Profile uses a six-second increment,
+superseding the earlier three-second choice. Combat rounds remain three seconds.
+Duration ceilings: +1 six seconds, +2 one minute, +3 ten minutes, +4 one hour
+forty minutes, +5 sixteen hours forty minutes; continue tenfold. Instantaneous
+application adds no duration component.
+Other Profiles and applicable Lenses retain their defined departures.
+
 Approved working boundary, 2026-09-13: the Campaign Profile supplies the default
 duration increment. An applicable Lens may establish another within its defined
 scope. The reference follows its covered manifestations across scenes; narrative
 pacing alone changes neither duration Difficulty nor a resolved expiration.
 Actual requirements, opposition, action costs, Access, and disruption still apply.
 Scene transitions alone do not require recasting or grant extra duration.
-Increment values and package prices remain unresolved; the finite progression
-is now adopted separately below.
+The ordinary increment is now six seconds; other Profile references and
+package prices require their own definitions. The finite progression is below.
 This creates no temporal rating or automatic overall-Scale-to-time conversion.
 
 Finite Duration Progression
@@ -1533,7 +2214,7 @@ Finite Duration Progression
 Approved working progression, 2026-09-13: D1 references one applicable time
 increment, D2 ten, D3 one hundred, and D4 one thousand. Each further duration
 step multiplies the reference by ten. The time increment comes from the Profile
-or applicable Lens, not the scene's pacing. Starting time references remain open.
+or applicable Lens, not the scene's pacing. The ordinary increment is six seconds.
 Instantaneous application has no added duration modifier, not automatic success.
 This does not change the Difficulty multiplier curve, determine surplus extension,
 or turn a finite span into indefinite persistence. Distinct challenge bands add
@@ -1562,13 +2243,34 @@ growth ceiling, starting time unit, or time-rounding rule is adopted. Initial
 duration boundaries are established above. This conversion adds no duration-entry
 charge or success award.
 
+Area Difficulty Progression
+
+User-adopted working ladder, 2026-10-08: expanded coverage beyond the ordinary
+one-unit/single-target reference through ten covered area units adds +1 area
+Difficulty. Further ceilings double: 20/+2, 40/+3, 80/+4, 160/+5, 320/+6,
+640/+7, 1,280/+8, 2,560/+9, and 5,120/+10. The ordinary reference adds no area
+component. Use the smallest covering whole band; exact upper bounds stay in
+that band. Add distinct distance, duration, or other demands normally, without
+extending the combined-Difficulty horizon.
+
+Coverage is the actual footprint, not radius, target count, or affected-hex
+count. No rings or circles are required: lines, waves, and other shapes follow
+the permitted manifestation. The starting spatial reference is one meter,
+adjusted by Scale (user clarification, 2026-10-08), not an open calibration
+question. Preserve covered-footprint measurement and half-hex inclusion.
+Surplus growth still adds 20% of the original declaration, not of its band's
+ceiling. Ten grows by two per allocated additional Effect Level; smaller
+declarations retain their own reference. Do not retroactively recost surplus.
+This selects ten over earlier area anchors, not a distance or duration unit.
+
 Area Growth Reference
 
 Approved working measurement, 2026-09-12: use total covered footprint, not its
 radius/diameter or the resulting affected-hex count, as the area-growth quantity.
 Retain the original declared covered area as the growth reference. Determine
 the resulting footprint, then apply the half-hex threshold; cell inclusion does
-not feed back into expansion. Final area bands and growth rate remain separate.
+not feed back into expansion. The subsequently adopted area ladder and growth
+conversion are recorded in their respective entries.
 
 Surplus Area Extension
 
@@ -1662,24 +2364,48 @@ added. Do not resolve the same resistance again under another name. Methods
 must genuinely affect the connection; ordinary case-specific assessment,
 action costs, and timing remain applicable.
 
-Two-Axis Compound Mean
+Two-Component Full-Expression Mean
 
-Approved working rule: when one Expression genuinely requires two higher-order
-Axis contributions, average their applicable modifiers, whether they belong
-to the same HOLT or different HOLTs (including Domains).
+User decision, 2026-09-24: one Source's two-component compound attempt averages
+the two complete component Expressions, not just their Axis modifiers. Each
+uses its applicable parent-paired foundation, training, Axis, and other factors.
 
-Combined higher-order modifier = (Axis modifier A + Axis modifier B) / 2.
-For example, Sea Movement x1.4 and Sea Control x1.2 produce x1.3.
+The inputs are complete capability contributions before the combined attempt's
+Difficulty, context, and Function, not two already-adjusted Final Ratings.
+Compound capability = (capability contribution A + capability contribution B) / 2.
+Apply combined Difficulty and context once after averaging. User-approved
+2026-09-24: apply the lowest Function percentage among genuinely required
+Capacities once after averaging, not separate or multiplied Function penalties.
+Do not count the same Condition again as contextual Dissonance.
+For example, capabilities 80 and 40 give 60; required Physical 75% and Mental
+50% give 30 before Difficulty/context. Unrelated impaired Capacities do not
+apply. Preserve full precision until the final floor, resolve once, and generate
+one shared Effect budget. Actual functional loss and Access restrictions remain.
 
 Both functions require Access and distinct work. Open unranked contributes
-x1.0; Closed Access or an unmet Access Condition cannot be averaged open.
-Do not average the whole Expression stack or Scale. Equal modifiers retain
+x1.0 within its component; Closed Access or an unmet Access Condition cannot
+be averaged open. Equal complete Ratings retain
 their value without an extra splitting-focus penalty. Expanded function does
 not duplicate Effect Levels; dependencies and partial counters remain relevant.
 
-Replaces the former lowest-required-Axis rule for two contributions only.
-Three or more contributors, mixed non-HOLT contributions, team rolls, and
-Sorcery's initial-access procedure are not settled or changed by this rule.
+Replaces the Axis-only mean for this two-component case. Separate acting
+Sources retain independent rolls and earned output, not averaged Ratings.
+This supersedes the earlier component-specific context/Function recommendation.
+Unequal-Scale construction, three-or-more-component formulas, and general
+non-harm output requirements are not settled by this decision. No new Condition
+price or delivery toll is introduced.
+
+User-approved 2026-10-20: the same mean applies to one Source's coherent
+ordinary-equipment-plus-Axis attempt when both required contributions are
+permitted and distinct. The ordinary component needs no invented Axis or HOLT
+purchase. This resolves the October 19 scope question without changing the
+arithmetic, common factors, action accounting, or one shared Effect budget.
+Two Task labels or a shared objective alone do not establish a compound.
+Integral remote operation is not automatically a second contribution;
+independent full activities and separate Sources retain their own procedures.
+Autonomous equipment support is not automatically an active component to average.
+All-ordinary compounds and three-or-more-component formulas are not adopted
+by this clarification. Preserve actual Access, equipment limits, and dependencies.
 
 ===============================================================================
 INFRASTRUCTURE

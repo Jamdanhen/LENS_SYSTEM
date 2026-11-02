@@ -109,7 +109,7 @@ Tasks:
 - Repair: 3
 - Pilot: 3
 - Navigate: 2
-- Traverse: 2
+- Move: 2
 - Exert: 1
 - Research: 3
 - Teaching: 2
@@ -152,7 +152,7 @@ Tasks:
 - Observation: 6
 - Planning: 5
 - Command: 4
-- Traverse: 4
+- Move: 4
 - Pilot: 3
 - Withstand: 4
 - Dodge: 4

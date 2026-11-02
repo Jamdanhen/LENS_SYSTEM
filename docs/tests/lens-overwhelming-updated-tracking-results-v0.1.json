@@ -1,0 +1,1285 @@
+{
+  "date": "2026-10-17",
+  "status": "comparison only; retained provisional rule unchanged",
+  "checks": 6323857,
+  "states": 220,
+  "damageCases": 182160,
+  "fitCases": 1092960,
+  "thresholdComparisons": 3643200,
+  "counts": {
+    "gateChangesReturn": 1362333,
+    "gateAlreadyBlockedByInjuryOrStatus": 1395367,
+    "belowThreshold": 885500,
+    "terminal": 420840,
+    "changedWithNoForcedXs": 963793,
+    "changedWithForcedXs": 398540,
+    "changedAt25": 436169,
+    "changedAt50": 472052,
+    "changedAt75": 454112
+  },
+  "fixtures": [
+    {
+      "name": "Fresh, threshold hit, no cancellation",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 15,
+      "k": 0,
+      "attribute": 5,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 5
+        },
+        "options": [],
+        "result": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 5
+        },
+        "options": [
+          {
+            "t": 0,
+            "x": 7,
+            "a": 0,
+            "r": 0,
+            "tier": 2
+          },
+          {
+            "t": 3,
+            "x": 6,
+            "a": 0,
+            "r": 0,
+            "tier": 1
+          }
+        ],
+        "result": {
+          "t": 0,
+          "x": 7,
+          "a": 0,
+          "r": 0,
+          "tier": 2
+        },
+        "defeated": false,
+        "terminal": false,
+        "function": 50,
+        "exchangeUsed": true
+      }
+    },
+    {
+      "name": "Eight temporary, original threshold example",
+      "s": {
+        "t": 8,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 8,
+      "k": 0,
+      "attribute": 6,
+      "withGate": {
+        "threshold": 8,
+        "overwhelming": true,
+        "post": {
+          "t": 4,
+          "x": 6,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 2,
+          "promoted": 6
+        },
+        "options": [],
+        "result": {
+          "t": 4,
+          "x": 6,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 8,
+        "overwhelming": true,
+        "post": {
+          "t": 4,
+          "x": 6,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 2,
+          "promoted": 6
+        },
+        "options": [
+          {
+            "t": 2,
+            "x": 7,
+            "a": 0,
+            "r": 0,
+            "tier": 1
+          }
+        ],
+        "result": {
+          "t": 2,
+          "x": 7,
+          "a": 0,
+          "r": 0,
+          "tier": 1
+        },
+        "defeated": false,
+        "terminal": false,
+        "function": 25,
+        "exchangeUsed": true
+      }
+    },
+    {
+      "name": "Below threshold, forced injury exhausts exchange room",
+      "s": {
+        "t": 6,
+        "x": 2,
+        "a": 0,
+        "r": 0
+      },
+      "h": 9,
+      "k": 0,
+      "attribute": 10,
+      "overrideX": 2,
+      "withGate": {
+        "threshold": 12,
+        "overwhelming": false,
+        "post": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 2,
+          "promoted": 7
+        },
+        "options": [],
+        "result": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 12,
+        "overwhelming": false,
+        "post": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 2,
+          "promoted": 7
+        },
+        "options": [],
+        "result": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      }
+    },
+    {
+      "name": "Nine lasting injuries naturally prevent exchange",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 19,
+      "k": 0,
+      "attribute": 5,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 9
+        },
+        "options": [],
+        "result": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 9
+        },
+        "options": [],
+        "result": {
+          "t": 1,
+          "x": 9,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      }
+    },
+    {
+      "name": "Mortal threshold naturally prevents exchange",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 20,
+      "k": 0,
+      "attribute": 5,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 0,
+          "x": 10,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 10
+        },
+        "options": [],
+        "result": {
+          "t": 0,
+          "x": 10,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 0,
+          "x": 10,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 10
+        },
+        "options": [],
+        "result": {
+          "t": 0,
+          "x": 10,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      }
+    },
+    {
+      "name": "High cancellation preserves exchange room",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 20,
+      "k": 10,
+      "attribute": 5,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 0
+        },
+        "options": [],
+        "result": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 0
+        },
+        "options": [
+          {
+            "t": 2,
+            "x": 3,
+            "a": 0,
+            "r": 0,
+            "tier": 3
+          },
+          {
+            "t": 5,
+            "x": 2,
+            "a": 0,
+            "r": 0,
+            "tier": 2
+          },
+          {
+            "t": 8,
+            "x": 1,
+            "a": 0,
+            "r": 0,
+            "tier": 1
+          }
+        ],
+        "result": {
+          "t": 2,
+          "x": 3,
+          "a": 0,
+          "r": 0,
+          "tier": 3
+        },
+        "defeated": false,
+        "terminal": false,
+        "function": 75,
+        "exchangeUsed": true
+      }
+    },
+    {
+      "name": "Status pressure, no damage overflow",
+      "s": {
+        "t": 3,
+        "x": 0,
+        "a": 0,
+        "r": 6
+      },
+      "h": 3,
+      "k": 0,
+      "attribute": 2,
+      "withGate": {
+        "threshold": 3,
+        "overwhelming": true,
+        "post": {
+          "t": 6,
+          "x": 0,
+          "a": 0,
+          "r": 6,
+          "terminal": false,
+          "filled": 3,
+          "promoted": 0
+        },
+        "options": [],
+        "result": {
+          "t": 6,
+          "x": 0,
+          "a": 0,
+          "r": 6,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 3,
+        "overwhelming": true,
+        "post": {
+          "t": 6,
+          "x": 0,
+          "a": 0,
+          "r": 6,
+          "terminal": false,
+          "filled": 3,
+          "promoted": 0
+        },
+        "options": [
+          {
+            "t": 2,
+            "x": 1,
+            "a": 0,
+            "r": 6,
+            "tier": 1
+          }
+        ],
+        "result": {
+          "t": 2,
+          "x": 1,
+          "a": 0,
+          "r": 6,
+          "tier": 1
+        },
+        "defeated": false,
+        "terminal": false,
+        "function": 25,
+        "exchangeUsed": true
+      }
+    },
+    {
+      "name": "Status pressure can be relieved by supported consequence",
+      "s": {
+        "t": 3,
+        "x": 0,
+        "a": 0,
+        "r": 6
+      },
+      "h": 3,
+      "k": 0,
+      "attribute": 2,
+      "relieveStatus": true,
+      "withGate": {
+        "threshold": 3,
+        "overwhelming": true,
+        "post": {
+          "t": 6,
+          "x": 0,
+          "a": 0,
+          "r": 6,
+          "terminal": false,
+          "filled": 3,
+          "promoted": 0
+        },
+        "options": [],
+        "result": {
+          "t": 6,
+          "x": 0,
+          "a": 0,
+          "r": 6,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 3,
+        "overwhelming": true,
+        "post": {
+          "t": 6,
+          "x": 0,
+          "a": 0,
+          "r": 6,
+          "terminal": false,
+          "filled": 3,
+          "promoted": 0
+        },
+        "options": [
+          {
+            "t": 0,
+            "x": 3,
+            "a": 0,
+            "r": 2,
+            "tier": 3
+          },
+          {
+            "t": 0,
+            "x": 2,
+            "a": 0,
+            "r": 5,
+            "tier": 2
+          },
+          {
+            "t": 2,
+            "x": 1,
+            "a": 0,
+            "r": 6,
+            "tier": 1
+          }
+        ],
+        "result": {
+          "t": 0,
+          "x": 3,
+          "a": 0,
+          "r": 2,
+          "tier": 3
+        },
+        "defeated": false,
+        "terminal": false,
+        "function": 75,
+        "exchangeUsed": true
+      }
+    },
+    {
+      "name": "Terminal endpoint cannot be exchanged",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 30,
+      "k": 0,
+      "attribute": 5,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 0,
+          "x": 0,
+          "a": 10,
+          "r": 0,
+          "terminal": true,
+          "filled": 10,
+          "promoted": 10
+        },
+        "options": [],
+        "result": {
+          "t": 0,
+          "x": 0,
+          "a": 10,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": true,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 0,
+          "x": 0,
+          "a": 10,
+          "r": 0,
+          "terminal": true,
+          "filled": 10,
+          "promoted": 10
+        },
+        "options": [],
+        "result": {
+          "t": 0,
+          "x": 0,
+          "a": 10,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": true,
+        "function": 0,
+        "exchangeUsed": false
+      }
+    },
+    {
+      "name": "Combined Physical Mental terminal endpoint",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 21,
+      "k": 0,
+      "attribute": 5,
+      "otherStars": 9,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 0,
+          "x": 9,
+          "a": 1,
+          "r": 0,
+          "terminal": true,
+          "filled": 10,
+          "promoted": 10
+        },
+        "options": [],
+        "result": {
+          "t": 0,
+          "x": 9,
+          "a": 1,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": true,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 0,
+          "x": 9,
+          "a": 1,
+          "r": 0,
+          "terminal": true,
+          "filled": 10,
+          "promoted": 10
+        },
+        "options": [],
+        "result": {
+          "t": 0,
+          "x": 9,
+          "a": 1,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": true,
+        "function": 0,
+        "exchangeUsed": false
+      }
+    },
+    {
+      "name": "Prior exchange already used",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 15,
+      "k": 0,
+      "attribute": 5,
+      "used": true,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 5
+        },
+        "options": [],
+        "result": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": true
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 5
+        },
+        "options": [],
+        "result": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": true
+      }
+    },
+    {
+      "name": "No supported debilitating consequence",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 15,
+      "k": 0,
+      "attribute": 5,
+      "supported": false,
+      "withGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 5
+        },
+        "options": [],
+        "result": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 15,
+        "overwhelming": true,
+        "post": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 10,
+          "promoted": 5
+        },
+        "options": [],
+        "result": {
+          "t": 5,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      }
+    },
+    {
+      "name": "Previously resolved defeat cannot be reversed",
+      "s": {
+        "t": 10,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "h": 1,
+      "k": 1,
+      "attribute": 5,
+      "alreadyDefeated": true,
+      "withGate": {
+        "threshold": 5,
+        "overwhelming": false,
+        "post": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 0,
+          "promoted": 0
+        },
+        "options": [],
+        "result": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      },
+      "withoutGate": {
+        "threshold": 5,
+        "overwhelming": false,
+        "post": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0,
+          "terminal": false,
+          "filled": 0,
+          "promoted": 0
+        },
+        "options": [],
+        "result": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0,
+          "tier": 0
+        },
+        "defeated": true,
+        "terminal": false,
+        "function": 0,
+        "exchangeUsed": false
+      }
+    }
+  ],
+  "probabilities": [
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 14,
+      "attribute": 5,
+      "rawSurvival": 7,
+      "survivalRating": 6,
+      "withGateReturnPct": 100.00000000000004,
+      "withoutGateReturnPct": 100.00000000000004,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 99.05000000000005,
+      "withoutGate75Pct": 0.9500000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 14,
+      "attribute": 5,
+      "rawSurvival": 50.625,
+      "survivalRating": 49,
+      "withGateReturnPct": 100.00000000000003,
+      "withoutGateReturnPct": 100.00000000000003,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 61.00000000000002,
+      "withoutGate75Pct": 39
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 14,
+      "attribute": 5,
+      "rawSurvival": 160,
+      "survivalRating": 156,
+      "withGateReturnPct": 100.00000000000007,
+      "withoutGateReturnPct": 100.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 1,
+      "withoutGate75Pct": 99.00000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 14,
+      "attribute": 5,
+      "rawSurvival": 320,
+      "survivalRating": 313,
+      "withGateReturnPct": 100.00000000000007,
+      "withoutGateReturnPct": 100.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 1,
+      "withoutGate75Pct": 99.00000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 15,
+      "attribute": 5,
+      "rawSurvival": 7,
+      "survivalRating": 6,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 100.00000000000004,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 99.15000000000005,
+      "withoutGate75Pct": 0.8500000000000004
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 15,
+      "attribute": 5,
+      "rawSurvival": 50.625,
+      "survivalRating": 49,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 100.00000000000003,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 71.00000000000003,
+      "withoutGate75Pct": 29
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 15,
+      "attribute": 5,
+      "rawSurvival": 160,
+      "survivalRating": 156,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 100.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 1,
+      "withoutGate75Pct": 99.00000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 15,
+      "attribute": 5,
+      "rawSurvival": 320,
+      "survivalRating": 313,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 100.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 1,
+      "withoutGate75Pct": 99.00000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 19,
+      "attribute": 5,
+      "rawSurvival": 7,
+      "survivalRating": 6,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 5.999999999999999,
+      "withoutGate25Pct": 5.250000000000001,
+      "withoutGate50Pct": 0.30000000000000004,
+      "withoutGate75Pct": 0.45
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 19,
+      "attribute": 5,
+      "rawSurvival": 50.625,
+      "survivalRating": 49,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 49.00000000000001,
+      "withoutGate25Pct": 30,
+      "withoutGate50Pct": 18.120000000000005,
+      "withoutGate75Pct": 0.8800000000000006
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 19,
+      "attribute": 5,
+      "rawSurvival": 160,
+      "survivalRating": 156,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 99.00000000000004,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 3,
+      "withoutGate75Pct": 96.00000000000004
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 19,
+      "attribute": 5,
+      "rawSurvival": 320,
+      "survivalRating": 313,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 99.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 0,
+      "withoutGate75Pct": 99.00000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 20,
+      "attribute": 5,
+      "rawSurvival": 7,
+      "survivalRating": 6,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 0.9500000000000001,
+      "withoutGate25Pct": 0.30000000000000004,
+      "withoutGate50Pct": 0.30000000000000004,
+      "withoutGate75Pct": 0.3500000000000001
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 20,
+      "attribute": 5,
+      "rawSurvival": 50.625,
+      "survivalRating": 49,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 39.00000000000001,
+      "withoutGate25Pct": 30,
+      "withoutGate50Pct": 8.22,
+      "withoutGate75Pct": 0.7800000000000002
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 20,
+      "attribute": 5,
+      "rawSurvival": 160,
+      "survivalRating": 156,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 99.00000000000004,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 13,
+      "withoutGate75Pct": 86.00000000000004
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 20,
+      "attribute": 5,
+      "rawSurvival": 320,
+      "survivalRating": 313,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 99.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 0,
+      "withoutGate75Pct": 99.00000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 25,
+      "attribute": 5,
+      "rawSurvival": 7,
+      "survivalRating": 6,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 0.4500000000000001,
+      "withoutGate25Pct": 0.30000000000000004,
+      "withoutGate50Pct": 0.14160000000000003,
+      "withoutGate75Pct": 0.00839999999999999
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 25,
+      "attribute": 5,
+      "rawSurvival": 50.625,
+      "survivalRating": 49,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 0.8800000000000001,
+      "withoutGate25Pct": 0.30000000000000004,
+      "withoutGate50Pct": 0.30000000000000004,
+      "withoutGate75Pct": 0.28
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 25,
+      "attribute": 5,
+      "rawSurvival": 160,
+      "survivalRating": 156,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 96,
+      "withoutGate25Pct": 30,
+      "withoutGate50Pct": 30,
+      "withoutGate75Pct": 36
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 25,
+      "attribute": 5,
+      "rawSurvival": 320,
+      "survivalRating": 313,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 99.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 0,
+      "withoutGate75Pct": 99.00000000000007
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 30,
+      "attribute": 5,
+      "rawSurvival": 7,
+      "survivalRating": 6,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 0.0094,
+      "withoutGate25Pct": 0.003,
+      "withoutGate50Pct": 0.003,
+      "withoutGate75Pct": 0.0034000000000000002
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 30,
+      "attribute": 5,
+      "rawSurvival": 50.625,
+      "survivalRating": 49,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 0.38000000000000006,
+      "withoutGate25Pct": 0.30000000000000004,
+      "withoutGate50Pct": 0.07230000000000002,
+      "withoutGate75Pct": 0.007699999999999993
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 30,
+      "attribute": 5,
+      "rawSurvival": 160,
+      "survivalRating": 156,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 46.00000000000001,
+      "withoutGate25Pct": 30,
+      "withoutGate50Pct": 15.15,
+      "withoutGate75Pct": 0.8500000000000004
+    },
+    {
+      "startingLoad": 0,
+      "incomingAfterDefense": 30,
+      "attribute": 5,
+      "rawSurvival": 320,
+      "survivalRating": 313,
+      "withGateReturnPct": 0,
+      "withoutGateReturnPct": 99.00000000000007,
+      "withoutGate25Pct": 0,
+      "withoutGate50Pct": 0,
+      "withoutGate75Pct": 99.00000000000007
+    }
+  ],
+  "split": [
+    {
+      "threshold": 8,
+      "overwhelming": false,
+      "post": {
+        "t": 8,
+        "x": 2,
+        "a": 0,
+        "r": 0,
+        "terminal": false,
+        "filled": 2,
+        "promoted": 2
+      },
+      "options": [
+        {
+          "t": 0,
+          "x": 5,
+          "a": 0,
+          "r": 0,
+          "tier": 3
+        },
+        {
+          "t": 3,
+          "x": 4,
+          "a": 0,
+          "r": 0,
+          "tier": 2
+        },
+        {
+          "t": 6,
+          "x": 3,
+          "a": 0,
+          "r": 0,
+          "tier": 1
+        }
+      ],
+      "result": {
+        "t": 0,
+        "x": 5,
+        "a": 0,
+        "r": 0,
+        "tier": 3
+      },
+      "defeated": false,
+      "terminal": false,
+      "function": 75,
+      "exchangeUsed": true
+    },
+    {
+      "threshold": 11,
+      "overwhelming": false,
+      "post": {
+        "t": 4,
+        "x": 5,
+        "a": 0,
+        "r": 0,
+        "terminal": false,
+        "filled": 4,
+        "promoted": 0
+      },
+      "options": [],
+      "result": {
+        "t": 4,
+        "x": 5,
+        "a": 0,
+        "r": 0,
+        "tier": 0
+      },
+      "defeated": false,
+      "terminal": false,
+      "function": 25,
+      "exchangeUsed": true
+    }
+  ],
+  "assumptions": {
+    "incoming": "actual ordinary damaging Effects after opposition/protection at target Scale",
+    "survival": "full applicable D1 cancellation against damage overflow only",
+    "scopes": "Physical and Mental ordinary damage, not Framework destruction or direct X purchases",
+    "matrix": "active pre-hit combined Load below ten; no initial asterisks; old Xs and separate ordinary statuses",
+    "statuses": "both unrelievable and expressly relievable fixtures; removal always requires actual supported cause relief",
+    "exchange": "unused, supported and accepted; choose highest available general Function; actual specific restrictions persist",
+    "off": "remove only overwhelming-defeat prohibition; do not undo earlier resolved defeat",
+    "exclusions": "early voluntary exchanges, spending/rerolls, 00 complications, full combat/campaign frequency",
+    "counts": "enumerated arithmetic cases, not population frequencies",
+    "probabilities": "conditional on stated incoming hit already surviving defense; no extra damage from undefined 00 consequences"
+  }
+}

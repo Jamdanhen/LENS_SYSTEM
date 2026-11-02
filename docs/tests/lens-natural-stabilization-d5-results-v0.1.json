@@ -1,0 +1,258 @@
+{
+  "status": "Authorized test, not adoption",
+  "date": "2026-10-14",
+  "checks": 443,
+  "assumptions": [
+    "Unopposed matching one-Effect threshold; ordinary natural 01/00 rules",
+    "Proposed full-track Function exception for this involuntary check only",
+    "Physical Might + Resilience; Mental Psyche + Resolve are proposed mappings",
+    "Training applies only when it genuinely supports personal stabilization",
+    "Neutral context, matched Scale; no additional factors or resource spending",
+    "Only a pending terminal natural event triggers the candidate; direct damage does not",
+    "Success halts one progression without clearing marks, returning Function, or granting actions",
+    "Dual figures assume both progressions require their own check before other rescue"
+  ],
+  "rows": [
+    {
+      "name": "Modest fixture",
+      "a": 4,
+      "d": 2,
+      "training": [
+        3,
+        2,
+        0,
+        0
+      ],
+      "capability": 9.36,
+      "finalD5": 1,
+      "probabilityD5": 0.01,
+      "foundationOnlyFinal": 0,
+      "foundationOnlyProbability": 0.01,
+      "permittedZeroRatingProbability": 0.01,
+      "sensitivity": [
+        {
+          "difficulty": 4,
+          "final": 1,
+          "probability": 0.01
+        },
+        {
+          "difficulty": 5,
+          "final": 1,
+          "probability": 0.01
+        },
+        {
+          "difficulty": 6,
+          "final": 0,
+          "probability": 0.01
+        }
+      ]
+    },
+    {
+      "name": "Trained fixture",
+      "a": 5,
+      "d": 3,
+      "training": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "capability": 40.5,
+      "finalD5": 5,
+      "probabilityD5": 0.05,
+      "foundationOnlyFinal": 1,
+      "foundationOnlyProbability": 0.01,
+      "permittedZeroRatingProbability": 0.01,
+      "sensitivity": [
+        {
+          "difficulty": 4,
+          "final": 8,
+          "probability": 0.08
+        },
+        {
+          "difficulty": 5,
+          "final": 5,
+          "probability": 0.05
+        },
+        {
+          "difficulty": 6,
+          "final": 3,
+          "probability": 0.03
+        }
+      ]
+    },
+    {
+      "name": "Specialist fixture",
+      "a": 7,
+      "d": 6,
+      "training": [
+        8,
+        8,
+        6,
+        3
+      ],
+      "capability": 87.6096,
+      "finalD5": 11,
+      "probabilityD5": 0.11,
+      "foundationOnlyFinal": 1,
+      "foundationOnlyProbability": 0.01,
+      "permittedZeroRatingProbability": 0.01,
+      "sensitivity": [
+        {
+          "difficulty": 4,
+          "final": 18,
+          "probability": 0.18
+        },
+        {
+          "difficulty": 5,
+          "final": 11,
+          "probability": 0.11
+        },
+        {
+          "difficulty": 6,
+          "final": 6,
+          "probability": 0.06
+        }
+      ]
+    },
+    {
+      "name": "Ordinary six-layer maximum",
+      "a": 10,
+      "d": 10,
+      "training": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "capability": 320,
+      "finalD5": 40,
+      "probabilityD5": 0.4,
+      "foundationOnlyFinal": 2,
+      "foundationOnlyProbability": 0.02,
+      "permittedZeroRatingProbability": 0.01,
+      "sensitivity": [
+        {
+          "difficulty": 4,
+          "final": 67,
+          "probability": 0.67
+        },
+        {
+          "difficulty": 5,
+          "final": 40,
+          "probability": 0.4
+        },
+        {
+          "difficulty": 6,
+          "final": 24,
+          "probability": 0.24
+        }
+      ]
+    }
+  ],
+  "dual": [
+    {
+      "fixture": "Modest fixture",
+      "bothStabilized": 0.0001
+    },
+    {
+      "fixture": "Trained fixture",
+      "bothStabilized": 0.0025
+    },
+    {
+      "fixture": "Specialist fixture",
+      "bothStabilized": 0.0121
+    },
+    {
+      "fixture": "Ordinary six-layer maximum",
+      "bothStabilized": 0.16
+    }
+  ],
+  "mixedDual": [
+    {
+      "physical": "Modest fixture",
+      "mental": "Modest fixture",
+      "bothStabilized": 0.0001
+    },
+    {
+      "physical": "Modest fixture",
+      "mental": "Trained fixture",
+      "bothStabilized": 0.0005
+    },
+    {
+      "physical": "Modest fixture",
+      "mental": "Specialist fixture",
+      "bothStabilized": 0.0011
+    },
+    {
+      "physical": "Modest fixture",
+      "mental": "Ordinary six-layer maximum",
+      "bothStabilized": 0.004
+    },
+    {
+      "physical": "Trained fixture",
+      "mental": "Modest fixture",
+      "bothStabilized": 0.0005
+    },
+    {
+      "physical": "Trained fixture",
+      "mental": "Trained fixture",
+      "bothStabilized": 0.0025
+    },
+    {
+      "physical": "Trained fixture",
+      "mental": "Specialist fixture",
+      "bothStabilized": 0.0055
+    },
+    {
+      "physical": "Trained fixture",
+      "mental": "Ordinary six-layer maximum",
+      "bothStabilized": 0.02
+    },
+    {
+      "physical": "Specialist fixture",
+      "mental": "Modest fixture",
+      "bothStabilized": 0.0011
+    },
+    {
+      "physical": "Specialist fixture",
+      "mental": "Trained fixture",
+      "bothStabilized": 0.0055
+    },
+    {
+      "physical": "Specialist fixture",
+      "mental": "Specialist fixture",
+      "bothStabilized": 0.0121
+    },
+    {
+      "physical": "Specialist fixture",
+      "mental": "Ordinary six-layer maximum",
+      "bothStabilized": 0.044
+    },
+    {
+      "physical": "Ordinary six-layer maximum",
+      "mental": "Modest fixture",
+      "bothStabilized": 0.004
+    },
+    {
+      "physical": "Ordinary six-layer maximum",
+      "mental": "Trained fixture",
+      "bothStabilized": 0.02
+    },
+    {
+      "physical": "Ordinary six-layer maximum",
+      "mental": "Specialist fixture",
+      "bothStabilized": 0.044
+    },
+    {
+      "physical": "Ordinary six-layer maximum",
+      "mental": "Ordinary six-layer maximum",
+      "bothStabilized": 0.16
+    }
+  ],
+  "conclusions": {
+    "fullTrackWithoutException": "No ordinary usable Function; a specially permitted zero-Rating check would be 1% for every fixture",
+    "pureFoundation": "1-2% at D5 for these fixtures; the ordinary maximum foundation is 20",
+    "matchedTraining": "1%, 5%, 11%, 40%; final value is ordinary six-layer maximum, not a universal cap"
+  }
+}

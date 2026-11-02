@@ -1,0 +1,795 @@
+{
+  "date": "2026-10-26",
+  "status": "tested complete candidate; not adopted",
+  "checks": 317523,
+  "cases": 24167,
+  "fixtures": [
+    {
+      "name": "Six minus three fails without fallback",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 6,
+      "k": 3,
+      "expected": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 3,
+        "survivingOverflow": 0,
+        "directRemaining": 3,
+        "purchases": 0,
+        "remainder": 3,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 0,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 0
+      }
+    },
+    {
+      "name": "Direct purchase below cost needs no survival roll",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 4,
+      "k": 0,
+      "expected": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 4,
+        "purchases": 0,
+        "remainder": 4,
+        "rollNeeded": false,
+        "ordinaryApplied": 0,
+        "directApplied": 0,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 0
+      }
+    },
+    {
+      "name": "Empty box receives an X",
+      "s": {
+        "t": 8,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 5,
+      "k": 0,
+      "expected": {
+        "t": 8,
+        "x": 1,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 8,
+          "x": 1,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 8,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 5,
+        "purchases": 1,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 1,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 9
+      }
+    },
+    {
+      "name": "One empty then one slash promoted",
+      "s": {
+        "t": 7,
+        "x": 2,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 10,
+      "k": 0,
+      "expected": {
+        "t": 6,
+        "x": 4,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 6,
+          "x": 4,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 7,
+          "x": 2,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 10,
+        "purchases": 2,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 2,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "Full temporary track",
+      "s": {
+        "t": 10,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 10,
+      "k": 0,
+      "expected": {
+        "t": 8,
+        "x": 2,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 8,
+          "x": 2,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 10,
+        "purchases": 2,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 2,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "New tenth X then mortal severity",
+      "s": {
+        "t": 0,
+        "x": 9,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 10,
+      "k": 0,
+      "expected": {
+        "t": 0,
+        "x": 9,
+        "a": 1,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 9,
+          "a": 1,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 9,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 10,
+        "purchases": 2,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 2,
+        "terminal": false,
+        "trigger": true,
+        "newMortalSeverity": true,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "Full lasting track, proposed mortal extension",
+      "s": {
+        "t": 0,
+        "x": 10,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 5,
+      "k": 0,
+      "expected": {
+        "t": 0,
+        "x": 9,
+        "a": 1,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 9,
+          "a": 1,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 10,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 5,
+        "purchases": 1,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 1,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": true,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "Full lasting track, failed purchase",
+      "s": {
+        "t": 0,
+        "x": 10,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 6,
+      "k": 3,
+      "expected": {
+        "t": 0,
+        "x": 10,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 10,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 10,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 3,
+        "survivingOverflow": 0,
+        "directRemaining": 3,
+        "purchases": 0,
+        "remainder": 3,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 0,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "Mixed fresh target, no overflow",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 3,
+      "direct": 7,
+      "k": 2,
+      "expected": {
+        "t": 3,
+        "x": 1,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 3,
+          "x": 1,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 3,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 3,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 2,
+        "survivingOverflow": 0,
+        "directRemaining": 5,
+        "purchases": 1,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 1,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 4
+      }
+    },
+    {
+      "name": "Mixed ordinary remains when direct fails",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 3,
+      "direct": 6,
+      "k": 3,
+      "expected": {
+        "t": 3,
+        "x": 0,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 3,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 3,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 3,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 3,
+        "survivingOverflow": 0,
+        "directRemaining": 3,
+        "purchases": 0,
+        "remainder": 3,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 0,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 3
+      }
+    },
+    {
+      "name": "Shared cancellation crosses allocations",
+      "s": {
+        "t": 8,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 4,
+      "direct": 7,
+      "k": 3,
+      "expected": {
+        "t": 9,
+        "x": 1,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 9,
+          "x": 1,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 10,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 2,
+        "overflow": 2,
+        "cancelOrdinary": 2,
+        "cancelDirect": 1,
+        "survivingOverflow": 0,
+        "directRemaining": 6,
+        "purchases": 1,
+        "remainder": 1,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 1,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "Ordinary injury then direct injury",
+      "s": {
+        "t": 8,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 4,
+      "direct": 5,
+      "k": 1,
+      "expected": {
+        "t": 8,
+        "x": 2,
+        "a": 0,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 8,
+          "x": 2,
+          "a": 0,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 9,
+          "x": 1,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 2,
+        "overflow": 2,
+        "cancelOrdinary": 1,
+        "cancelDirect": 0,
+        "survivingOverflow": 1,
+        "directRemaining": 5,
+        "purchases": 1,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 1,
+        "directApplied": 1,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "Separate restraint persists",
+      "s": {
+        "t": 6,
+        "x": 0,
+        "a": 0,
+        "r": 3,
+        "other": 0
+      },
+      "ordinary": 1,
+      "direct": 7,
+      "k": 2,
+      "expected": {
+        "t": 7,
+        "x": 1,
+        "a": 0,
+        "r": 3
+      },
+      "result": {
+        "out": {
+          "t": 7,
+          "x": 1,
+          "a": 0,
+          "r": 3
+        },
+        "ordinaryStage": {
+          "t": 7,
+          "x": 0,
+          "a": 0,
+          "r": 3
+        },
+        "filled": 1,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 2,
+        "survivingOverflow": 0,
+        "directRemaining": 5,
+        "purchases": 1,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 1,
+        "terminal": false,
+        "trigger": false,
+        "newMortalSeverity": false,
+        "combinedLoad": 11
+      }
+    },
+    {
+      "name": "Combined terminal endpoint stops further purchases",
+      "s": {
+        "t": 0,
+        "x": 3,
+        "a": 7,
+        "r": 0,
+        "other": 2
+      },
+      "ordinary": 0,
+      "direct": 10,
+      "k": 0,
+      "expected": {
+        "t": 0,
+        "x": 2,
+        "a": 8,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 2,
+          "a": 8,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 3,
+          "a": 7,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 10,
+        "purchases": 2,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 1,
+        "terminal": true,
+        "trigger": false,
+        "newMortalSeverity": true,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "Ordinary terminal endpoint stops direct allocation",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 30,
+      "direct": 10,
+      "k": 0,
+      "expected": {
+        "t": 0,
+        "x": 0,
+        "a": 10,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 0,
+          "a": 10,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 0,
+          "a": 10,
+          "r": 0
+        },
+        "filled": 10,
+        "overflow": 20,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 20,
+        "directRemaining": 10,
+        "purchases": 2,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 20,
+        "directApplied": 0,
+        "terminal": true,
+        "trigger": true,
+        "newMortalSeverity": true,
+        "combinedLoad": 10
+      }
+    },
+    {
+      "name": "One large direct event can reach endpoint",
+      "s": {
+        "t": 0,
+        "x": 0,
+        "a": 0,
+        "r": 0,
+        "other": 0
+      },
+      "ordinary": 0,
+      "direct": 100,
+      "k": 0,
+      "expected": {
+        "t": 0,
+        "x": 0,
+        "a": 10,
+        "r": 0
+      },
+      "result": {
+        "out": {
+          "t": 0,
+          "x": 0,
+          "a": 10,
+          "r": 0
+        },
+        "ordinaryStage": {
+          "t": 0,
+          "x": 0,
+          "a": 0,
+          "r": 0
+        },
+        "filled": 0,
+        "overflow": 0,
+        "cancelOrdinary": 0,
+        "cancelDirect": 0,
+        "survivingOverflow": 0,
+        "directRemaining": 100,
+        "purchases": 20,
+        "remainder": 0,
+        "rollNeeded": true,
+        "ordinaryApplied": 0,
+        "directApplied": 20,
+        "terminal": true,
+        "trigger": true,
+        "newMortalSeverity": true,
+        "combinedLoad": 10
+      }
+    }
+  ],
+  "exchangeExample": {
+    "before": {
+      "t": 8,
+      "x": 2,
+      "a": 0,
+      "r": 0
+    },
+    "after": {
+      "t": 3,
+      "x": 4,
+      "a": 0,
+      "r": 0
+    }
+  },
+  "scope": "one permitted Physical or Mental damaging application at target Scale; ordinary/direct allocations committed before one survival result",
+  "candidate": "five Effects per direct placement; ordinary overflow cancellation first; residual cancellation against direct allocation; ordinary escalation before direct placements",
+  "extensions": "empty-to-X; otherwise slash-to-X; otherwise X-to-asterisk; no fallback or second roll",
+  "exclusions": "no balance simulation, no cross-locus attack permission, no automatic incapacitating Condition, no change to stabilization/recovery or removed defeat threshold",
+  "fileProtection": "October 17 script and results preserved unchanged"
+}

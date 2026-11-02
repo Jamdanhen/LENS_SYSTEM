@@ -65,7 +65,7 @@ Whether arriving grants cover depends on actual geometry, not the movement roll.
 
 | Build | Single-push chance to reach 12 units | Reach 12 units while reserving an attack as a second action |
 | --- | --- | --- |
-| Mobility/Movement/Traverse/Field 5; no narrow training | 0.65% | 0.57% |
+| Mobility/Movement/Move/Field 5; no narrow training | 0.65% | 0.57% |
 | All six entries at 5 | 0.86% | 0.67% |
 | All six entries at 7 | 47% | 0.97% |
 | All six entries at 8 | 98% | 24% |

@@ -72,9 +72,9 @@ in their existing layers. All current Task statuses remain as recorded.
 | Survival | Field candidate; Withstand, Observation, Inference, Create, Navigate, or Treat according to the activity. |
 | Conditioning | Training/preparation or the performed activity; Vigor is capability. No new Conditioning Task. |
 | Healing | Treat or Recover according to the work. Medical expertise is separate. |
-| Stealth | Conceal; Traverse or Deceive may describe legitimate overlapping approaches. |
-| Acrobatics | Field candidate crossing Traverse, Dodge, Recover, and Perform; not mandatory Task ownership. |
-| Balancing | Stability supplies equilibrium capability; the actual Task can be Traverse, Recover, or Withstand. |
+| Stealth | Conceal; Move or Deceive may describe legitimate overlapping approaches. |
+| Acrobatics | Field candidate crossing Move, Dodge, Recover, and Perform; not mandatory Task ownership. |
+| Balancing | Stability supplies equilibrium capability; the actual Task can be Move, Recover, or Withstand. |
 | Ranged Combat | Discharge or Throw for the actual release; relevant weapon or power expertise remains separate. |
 | Dodging | Dodge. |
 | Planning; Research; Observation; Inference | Retained Task activities. |
@@ -94,7 +94,7 @@ in their existing layers. All current Task statuses remain as recorded.
 | Administration | Institutional expertise/undertaking candidate; Planning, Command, Research, Convey. |
 | Animal Handling | Animal-care and training expertise candidate; Teaching, Command, Convey, Treat as fiction permits. Riding a living mount needs a clear example rather than assuming it is a machine. |
 | Arts | Browsing umbrella; named media may supply Fields. Create and Perform carry activities. |
-| Athletics | Reference umbrella or Field candidate; Traverse, Exert, Throw and other actual Tasks. No universal Athletics Task. |
+| Athletics | Reference umbrella or Field candidate; Move, Exert, Throw and other actual Tasks. No universal Athletics Task. |
 | Craft | Create and Repair carry activities; named trades supply subject candidates. |
 | Disguise | Conceal or Deceive; Appearance or narrower disguise expertise may contribute. |
 | Engineering | Field-family candidate with a breadth issue; Planning, Create, Inference, Repair, Reconfigure. |
@@ -173,7 +173,7 @@ Earlier parent suggestions are examples, not imported locks under the new model.
 | Archery; Handguns; Heavy Weapons; Shields; Weapon Families | Weapon expertise candidates; Field versus Specialty breadth unresolved. |
 | Bribery; Canvassing; Recruiting; Requisition | Actual Persuade, Convey, Command, etc.; leverage and permissions remain distinct. |
 | Budgeting | Planning with relevant material position or financial expertise. |
-| Climbing; Jumping; Swimming | Traverse applications; relevant learned practices may be Fields or Specialties. |
+| Climbing; Jumping; Swimming | Move applications; relevant learned practices may be Fields or Specialties. |
 | First Aid; Surgery; Toxicology | Medical expertise candidates; narrow placement depends on adopted parent scope. |
 | Foraging | Observation/Inference and other actual gathering activity with environmental expertise. |
 | Forgery | Create/Deceive/Conceal as applicable; document or object expertise. |

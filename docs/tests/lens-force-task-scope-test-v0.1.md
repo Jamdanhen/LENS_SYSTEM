@@ -10,6 +10,15 @@ it or change the baseline.
 
 ## Question
 
+Subsequent decision, 2026-10-18: Exert now means "Apply and control bodily
+force against physical resistance." This file preserves historical candidate
+wording and tests, not current authority for source-neutral crane operation
+or telekinetic load handling. Those routes no longer qualify solely because
+physical force results. Bodily-force-transmitting implements remain compatible;
+the current scope does not require an external load. See the baseline's
+Exert Task Definition and the Task map's current entry. No historical numbers
+or original findings have been rewritten.
+
 Does Force describe a recognizable practiced activity, including useful
 lateral applications, or does it become a universal bonus for overcoming
 anything difficult?

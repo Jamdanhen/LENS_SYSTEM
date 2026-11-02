@@ -2,11 +2,99 @@
 
 Date: 2026-09-03
 
-Updated: 2026-09-05
+Updated: 2026-10-20 (mixed-compound eligibility; other decisions retain their dates)
 
 Status: Active discussion and test map. Not a final Task catalogue, mandatory
 character sheet, or replacement for the baseline. Individual decisions below
 retain their stated status.
+
+## Adopted Working Definition: Exert
+
+Jamie accepted in LENS System, 2026-10-18:
+
+> **Exert: Apply and control bodily force against physical resistance.**
+
+The force may act on the Character, another subject, or be transmitted through
+an implement.
+Push, pull, lift, support, drag, brace, twist, bend, and compress are examples,
+not a closed list. No external load or movement is required. Bodily-force
+enhancement and implements transmitting bodily effort remain applicable.
+Crane operation, mental-only telekinesis, and directed magnetism do not qualify
+merely because a physical force or displaced load results. Strain and gestures
+alone do not establish bodily force application. Actual extraordinary means
+still require assessment. Move covers speed pushing; effort alone is not Exert.
+
+Decision context: following the HOS Theory Tests correction, Jamie requested
+comparison with the former definition here, confirmed Move's speed-push use,
+rejected a load-only boundary, and accepted the general bodily-force definition
+without an exhaustive verb list. This later main-task wording supersedes the
+earlier HOS verb-list version as well as the older current summaries below.
+
+Historical discussions and tests below retain their original wording and
+findings. Their source-neutral crane/telekinesis mappings and load-only
+definitions are not current authority. Retain legitimate overlap and count
+each contribution once. The October 18 decision itself did not adopt replacement
+routes; the October 19 package below subsequently establishes Operate and Direct.
+No price, numerical formula, extra roll, or character conversion follows.
+
+## October 19 Practiced-Activity Package
+
+Status: User-accepted working decisions, verified in LENS system tests and
+integrated by main LENS after Jamie requested the complete package be sent
+for review and implementation. Approval records and conceptual comparisons:
+[practiced-activity report](../tests/lens-practiced-activity-means-comparison-v0.1.md#approved-command-operate-and-direct-distinction).
+
+**Being:** An entity with the capacity for agency: the ability to initiate and
+direct actions according to its own perceptions, intentions, or purposes.
+Orders, unconsciousness, restraint, and coercive control do not by themselves
+remove Being status. Artificial or supernatural entities can qualify; merely
+responding to inputs does not establish agency. Being does not automatically
+select Command for every interaction or change existing player-agency rules.
+
+Accepted centers, expressed in compact editorial definitions:
+
+| Task | Definition | Teaching contrast |
+| --- | --- | --- |
+| Command | Direct and coordinate the actions of Beings available to be directed. | Instruct a cooperating furnace tender; rank does not create obedience or extraordinary control. |
+| Operate | Manage a subject's functioning through its designated controls or operating mechanisms. | Manage furnace valves or a powered hoist, whether controls are manipulated by hand or permitted telekinesis. |
+| Direct | Guide or regulate an external subject's actions or functioning by managing the applied force or influence itself, rather than instructions or designated controls. | Regulate existing flame or telekinetic support directly; neither extraordinary means nor absence of controls alone establishes this practice. |
+
+**Piloting is an application of Operate**, with vehicle-handling expertise
+represented through Fields and Specialties. Those layers remain portable;
+there is no mandatory Piloting Field or automatic conversion of existing ranks.
+Move and Navigate remain distinct. The earlier deferred Operating and separate
+Pilot discussions below are retained history, superseded on this placement.
+
+**Grapple: Use bodily engagement to establish, maintain, contest, or escape a hold.**
+Its revised scope and superseded telekinetic example are recorded under
+[Grapple](#grapple-accepted-provisional-scope) below. Exert retains its October
+18 bodily-force definition.
+
+The compatibility checks support these distinctions without exclusive Task
+territories. Reconfigure retains its settings example; Strike retains remote
+blow delivery; Discharge retains sustained directed streams. A control interface
+or extraordinary means alone does not add another Task factor. No automatic
+highest-rank choice, extra activation roll, purchase, or new familiarity penalty
+is introduced. Actual independent work retains ordinary action accounting;
+integral tracking is not charged twice.
+
+Subsequent approval, October 20: one Source's coherent ordinary-equipment-plus-
+Axis attempt is eligible for the existing full-Expression mean when both
+required contributions are permitted and distinct. Arithmetic, action accounting,
+and one shared Effect budget are unchanged; two Task labels alone do not
+establish a compound. See the baseline's Two-Component Full-Expression Mean.
+Conversion, relocation, absorption,
+and other residual manifestation-placement candidates are not adopted here.
+
+## Adopted Rename: Move
+
+User decision, 2026-10-04: **Move** replaces Traverse / Traversing as the Task
+name. The existing locomotion scope is unchanged. Movement remains a Derived
+Attribute. Navigate remains distinct; piloting subsequently became an Operate
+application in the October 19 working package. Current-use labels
+below use Move; historical alternatives such as `Traverse Terrain` are retained
+as history, not current names. No rank, cost, multiplier, Access, or movement
+rule changes. See `lens-move-task-rename-adoption-v0.1.md`.
 
 ## Active Objective
 
@@ -28,7 +116,7 @@ Points, and 100 shared Training Points. No new budget is decided here.
 
 ## Consolidated Task Review List
 
-This snapshot consolidates 28 retained working entries and candidates. The
+This snapshot consolidates 29 retained working entries and candidates. The
 count is descriptive, not a target, mandatory catalogue, or purchase limit.
 Definitions here are short scope summaries of the fuller discussions below,
 not newly adopted replacements. No purchase math or permission rule changes.
@@ -40,25 +128,28 @@ Status key:
   catalogue adoption or a new approval of every naming detail.
 - Candidate: separate confirmation of Task retention or scope remains open.
 
-Short forms such as Pilot, Navigate, and Withstand refer to the corresponding
-Piloting, Navigation, and Withstanding discussions. They do not enact a fresh
+Short forms such as Navigate and Withstand refer to the corresponding
+Navigation and Withstanding discussions. They do not enact a fresh
 rename or resolve the broader noun/verb presentation question.
 
 | Entry | Short scope summary | Status |
 |---|---|---|
-| Exert | Apply and control physical force to move, support, or hold a resisting load. | Direction; provisional |
-| Traverse | Move through an environment through the Character's own available locomotion. | Direction |
-| Pilot | Guide a vehicle, craft, or comparable controlled conveyance. | Direction |
+| Exert | Apply and control bodily force against physical resistance. | Working definition accepted 2026-10-18 |
+| Move | Move through an environment through the Character's own available locomotion. | Name adopted 2026-10-04; existing scope retained |
+| Operate | Manage a subject's functioning through its designated controls or operating mechanisms; includes piloting. | Accepted working distinction, 2026-10-19 |
+| Direct | Guide or regulate an external subject's actions or functioning by managing the applied force or influence itself, rather than instructions or designated controls. | Accepted working distinction, 2026-10-19 |
 | Navigate | Establish or follow a route through an applicable physical or organizational layout. | Direction |
 | Strike | Deliver a blow. | Accepted; provisional |
 | Discharge | Deliberately release and direct an outgoing projectile, burst, or stream. | Accepted; provisional replacement for Shooting |
 | Throw | Propel a held object through release. | Direction; distinct from Discharge |
-| Grapple | Establish, maintain, contest, or escape a hold. | Accepted; provisional |
+| Grapple | Use bodily engagement to establish, maintain, contest, or escape a hold. | Bodily working definition accepted 2026-10-19 |
 | Block | Intercept, stop, or deflect a threat to oneself, another, or an object. | Direction |
 | Dodge | Avoid a developing threat rather than intercept it. | Direction |
 | Withstand | Preserve function or intended purpose through punishment or adverse pressure. | Accepted; provisional |
 | Weaken | Deliberately reduce the integrity, strength, or functional capacity of something. | Accepted; provisional; further testing as needed |
-| Create | Produce or reshape a work by forming, assembling, or composing materials, components, or ideas. | Accepted; provisional |
+| Create | Produce a work by forming, assembling, or composing materials, components, or ideas. | Accepted; provisional scope revised 2026-10-21 |
+| Transmute | Change an existing subject into a different form or material nature. | Accepted; provisional, 2026-10-21 |
+| Enhance | Deliberately improve an existing subject's capability or useful qualities. | Accepted; provisional, 2026-10-21 |
 | Repair | Correct faults or damage in equipment, structures, or mechanisms to restore intended function. | Direction |
 | Reconfigure | Change existing connections, settings, or component arrangements to alter how something operates. | Accepted; provisional |
 | Treat | Address an injury, illness, or health condition. | Direction; leading term |
@@ -67,13 +158,97 @@ rename or resolve the broader noun/verb presentation question.
 | Research | Locate, compare, evaluate, and assemble information from sources to answer a question. | Direction; preserved teaching activity |
 | Inference | Derive plausible unstated conclusions from evidence and context. | Direction; preserved teaching activity |
 | Planning | Organize objectives, resources, constraints, and anticipated developments into a usable course of action. | Accepted |
-| Command | Direct and coordinate participants available to be directed. | Accepted |
+| Command | Direct and coordinate the actions of Beings available to be directed. | Accepted; distinction clarified 2026-10-19 |
 | Teaching | Help another acquire knowledge or develop practice through instruction, demonstration, and feedback. | Accepted |
 | Convey | Get a deliberate message across, including through nonverbal means. | Direction; provisionally agreed |
 | Persuade | Change an attitude or decision through reasons, appeals, incentives, or values presented for consideration. | Accepted; provisional |
 | Deceive | Create, present, or maintain false or misleading information, identity, appearance, or implication. | Accepted; existing Task |
 | Conceal | Hide, obscure, or suppress revealing signs to prevent detection or discovery. | Accepted; provisional |
 | Perform | Execute a practiced sequence for an audience's experience or appreciation. | Accepted; provisional |
+
+### Create Scope Revision
+
+Jamie approved this revised provisional definition on 2026-10-21:
+
+> Create: Produce a work by forming, assembling, or composing materials, components, or ideas.
+
+Verified in LENS system tests (`01a09cd1-7d0f-74c0-90a6-0059d86fed1b`):
+the evaluation in turn `01a16093-2602-73d3-b78a-2c2ee4c43c42` proposed removing
+"or reshape"; Jamie approved and requested its return in turn
+`01a16095-c11d-7bc3-ad52-6084f3bfc9e3`. Jamie subsequently supplied the explicit
+main-chat handoff for integration. This supersedes the earlier recommendation
+to retain the whole old definition with companion clarification.
+
+Shaping remains a method within making, not an independent Create function.
+This narrows the prior provisional scope. Preserved examples include carving
+a chair, preparing a meal, composing music or software, integrated forging and
+tempering, fabricating replacement components, and forming a permitted
+extraordinary barrier. Existing works can still involve creation, such as
+making a replacement section or composing a revised passage. No originality,
+brand-new-object, compulsory physical assembly, or creation-from-nothing
+permission follows. Actual means and Access still govern inputs.
+
+Earlier generic "reshape a tool" and "alter armor to fit" examples require
+actual fabrication or constructive work; shape change alone no longer qualifies.
+Making and fitting a new tool component or producing a protective armor lining
+can qualify. Do not automatically exclude every alteration or assign all of
+them to another Task. Preserve genuine overlap without duplicate factors,
+and integrated work without compulsory constituent-step purchases or rolls.
+Neighboring Task definitions, numerical rules, app, and character ranks are
+unchanged. The September Create/Craft comparison below is retained as history,
+superseded where it independently permits reshaping.
+
+### Transmute Retention
+
+Jamie accepted Transmute provisionally on 2026-10-21 with the definition in
+the consolidated list. This resolves the practiced-conversion candidate, not
+every earlier Transform/Convert proposal. The tested scope includes experiential
+shapeshifting, flesh to stone, partial and reversible conversion, and deliberately
+managing juice-to-wine conversion. No compulsory anatomy or universal permanence
+requirement follows. Mere automatic change is not practiced activity.
+
+Create's revised scope retains cooking and wood-to-chair creation, with shaping
+within making rather than an independent reshaping function. Tanning remains a challenged
+example, not an accepted Transmute exemplar. Illusory stone appearance,
+unchanged-subject direction, and configuration changes do not establish
+material conversion merely by changing a result. Genuine practiced conversion
+can overlap other Tasks without duplicate credit or extra constituent-step
+rolls. Social conversion is excluded. Physical phase changes and energy-form
+conversion remain unresolved. Enhance is separately retained below.
+
+The source evaluation and later decision are recorded in
+`../tests/lens-transmute-enhance-task-boundary-test-v0.1.md`; the current
+baseline and terminology carry the accepted provisional scope. No numerical,
+permission, action, app, or existing-character changes follow.
+
+### Enhance Retention
+
+Jamie accepted Enhance provisionally on 2026-10-21 with the definition in the
+consolidated list, its tested applications, and the restoration distinction.
+Tempering an existing blade for improved performance, reinforcing a support,
+tuning an intact engine for improved output, and permitted enhancement of
+strength or senses can qualify. Relevant expertise and Access must actually
+apply; a favorable outcome alone is not a practiced Enhance contribution.
+
+Restoration alone belongs to Repair or the appropriate treatment/recovery
+activity. A genuine upgrade during restoration can overlap Enhance and Create.
+Reconfigure may improve, diminish, or merely change operation; Create retains
+fabrication and shaping within creation, including integrated blade-making. Improvement is
+relative to intended capability or use, may involve tradeoffs, and needs no
+new numerical baseline or historical-best requirement.
+
+Separate support need not improve the supported subject itself. Passively
+possessing an enhancement or using enhanced bodily strength does not
+automatically add Enhance; actual bodily exertion remains Exert. Directing
+unchanged flame does not automatically enhance it. Accidental damage during
+improvement does not establish practiced Weaken.
+
+Count the same contribution once even where several Tasks fit. No compulsory
+rolls or purchases for constituent steps, new formula, Effect grant, permission,
+price, rank, or action rule follows. See the baseline's Enhance Task Definition
+and `../tests/lens-transmute-enhance-task-boundary-test-v0.1.md` for the tested
+boundaries and subsequent acceptance. Transmute's phase-change and energy-form
+questions remain unresolved.
 
 ### Weaken Retention
 
@@ -299,12 +474,12 @@ compound Expression, or require a roll for every listed activity.
 
 | Entry | Current position |
 |---|---|
-| Exert | Current leading one-word name after the user reopened Physically Force under the universal naming convention on 2026-09-04. Its definition remains limited to applying physical force to move or hold a target against opposing force. Supporting and dragging remain included; bodily, mechanical, and permitted extraordinary routes remain available. Parenthetical scope notation remains open. |
+| Exert | Apply and control bodily force against physical resistance. Working definition accepted 2026-10-18; see the opening scope and supersession notice. Includes bodily-force-transmitting implements and enhancement, not crane operation or mental-only telekinesis merely because a load moves. |
 | Deceive | User identifies this as an existing Task, 2026-09-04. Misdirection examples belong under this entry, not a separate purchased Task. The earlier Deception teaching definition already explicitly includes misdirection. |
 | Strike | Provisionally retained by explicit user approval as "Deliver a blow." Covers forceful, precisely placed, and durable-body strikes; see the accepted Strike comparison below. |
 | Discharge | Provisionally retained by explicit user approval in place of Shooting, not alongside it. See the accepted Discharge scope below. |
 | Throwing | Remains distinct from Discharge by explicit user working decision; useful beyond hostile actions. |
-| Grapple | Provisionally retained by explicit user approval for establishing, maintaining, contesting, or escaping a hold. See the accepted Grapple scope below. |
+| Grapple | Retained; October 19 working definition requires bodily engagement to establish, maintain, contest, or escape a hold. See the accepted Grapple scope below. |
 | Evasion | Strong candidate; relationship to the earlier Dodging name remains open. |
 | Guarding / blocking / interposition | A shared interception Task is recommended for testing; no final name or adoption. |
 | Parrying | A valid method. Current recommendation is to distinguish specific mastery through Field/Specialty rather than require a second interception Task. |
@@ -328,7 +503,7 @@ adopted purchases.
 The original exploratory action families were:
 
 ```text
-Exert       Traverse    Position    Withstand
+Exert       Move    Position    Withstand
 Contest     Conceal     Operate     Produce
 Restore     Discover    Interpret   Prepare
 Convey      Relate      Sway        Direct
@@ -1026,8 +1201,10 @@ Anchor and accepted routes. Not a new Rank or action-economy rule.
 
 ### Existing Definition
 
-Learned direction and coordination of participants who are willing, assigned,
-subordinate, or otherwise available to be directed.
+October 19 working clarification: Direct and coordinate the actions of Beings
+available to be directed. This preserves the earlier availability boundary:
+willing, assigned, subordinate, or otherwise available participants. Being
+now has the agency-based definition in the integrated working package above.
 
 ### Planning And Command
 
@@ -1130,6 +1307,9 @@ Rank development remain outside this Task-scope decision.
 
 ## Next Group: Operating Devices And Vehicles
 
+Historical section. The October 19 working package above supersedes this
+deferral: Operate is retained, and piloting is one of its applications.
+
 Status: Deferred by the user after scope discussion. Operating still appears
 too general; no Operating Task, merger, split, or new Field/Specialty entry is
 adopted. Do not salvage the name by attaching an arbitrary vehicles-only or
@@ -1157,6 +1337,9 @@ This is a Task-scope question, not a reason to reopen vehicle Scale, equipment
 modifiers, Attribute definitions, or the Training budget.
 
 ## Piloting Versus General Operating: Scope Test
+
+Historical comparison. The October 19 decision places piloting under Operate;
+the original argument for a separate Task remains below as design history.
 
 Status: Conceptual test of the user's proposed distinction. The user considers
 Operating potentially too broad and identifies Piloting as a coherent activity
@@ -1250,7 +1433,12 @@ This clarifies the candidate's scope without adopting Creation as a Task.
 Boundaries with performance, modification, Repair, and Planning remain open.
 No costs, multipliers, or catalogue entries change through this clarification.
 
-## Traversing, Piloting, And Navigation: Working Scope Direction
+## Move, Piloting, And Navigation: Working Scope Direction
+
+Later decision, October 19: retain the distinctions between own locomotion,
+vehicle handling, and navigation, but treat piloting as an Operate application.
+The original separate-Pilot wording and flight-backpack examples below are
+historical on that Task placement, not authority for an extra Pilot purchase.
 
 Status: User clarification and narrative comparison. Preserve this direction
 for continued Task construction; final names, catalogue scope, and purchase
@@ -1261,7 +1449,7 @@ expertise belongs in Fields and Specialties. The internal/external locus
 distinction can help reveal different activities, but is not a mandatory
 Task-splitting rule or a restriction to one Attribute family.
 
-- Traversing describes the Character's own locomotion. Climbing, swimming,
+- Move describes the Character's own locomotion. Climbing, swimming,
   jumping, and permitted personal flight can be applications rather than
   mandatory separate Task purchases. Assisted locomotion remains possible.
 - Piloting describes guiding a vehicle or craft, explicitly including flight
@@ -1282,7 +1470,7 @@ is a stipulated narrative test, not a claim about external setting canon.
 
 Character A already has personal flight. A backpack enhances that existing
 flight, such as by increasing speed or contributing applicable Resonance.
-The Character expresses their own flight through Traversing; the backpack
+The Character expresses their own flight through Move; the backpack
 supports that activity. Removing the backpack leaves personal flight intact,
 but removes its enhancement.
 
@@ -1297,7 +1485,7 @@ Finding: the same item can support an existing capability for one Character
 and supply an apparatus another Character must direct. Task selection follows
 the actual activity and relationship, not an exclusive Task tag on the item.
 The test distinguishes permission from enhancement without automatically
-requiring both Traversing and Piloting or creating a Compound Expression.
+requiring both Move and Piloting or creating a Compound Expression.
 It does not establish that every item granting Access must use Piloting.
 
 ## Convey And The Return To Attack And Defense
@@ -1456,7 +1644,7 @@ Ranks, and a high Task Rank does not supply extraordinary force or machinery.
 | Fire a permitted force bolt that drives someone away. | Discharge | The outgoing release is the activity. Its displacement effect does not require a second Task or contest. |
 | Hurl an object across a gap. | Throwing | Repositioning is too broad to identify the practiced activity by itself. |
 | Maintain control of a captive's resisting grip or hold. | Existing hold-management candidate | When the hold is what is contested, use that activity rather than classify everything as moving a load. No Grab/Grapple naming decision is made here. |
-| Move one's own body through an opening. | Traversing working scope | Own locomotion is already represented. A shared load-handling candidate need not absorb it merely because position changes. |
+| Move one's own body through an opening. | Move working scope | Own locomotion is already represented. A shared load-handling candidate need not absorb it merely because position changes. |
 
 These comparisons do not make impacts, throws, and direct pressure mutually
 exclusive in every conceivable description. Establish the practiced
@@ -1918,7 +2106,7 @@ are demonstrations, not proposed final renames.
 | Arrange a usable course of action. | Plan Action | Plan |
 | Direct available participants. | Command Participants | Command |
 | Develop another's understanding or practice. | Teach Subject | Teach |
-| Move through an environment under one's own locomotion. | Traverse Terrain | Traverse |
+| Move through an environment under one's own locomotion. | Traverse Terrain | Move |
 | Guide a vehicle or comparable conveyance. | Pilot Vehicle | Pilot |
 | Determine or follow a route. | Navigate Route | Navigate |
 | Get a deliberate message across. | Convey Message | Convey |
@@ -1953,7 +2141,7 @@ than a compact set of practiced activities.
 
 The one-word model produces a consistent action vocabulary: Force, Modify,
 Repair, Treat, Recover, Observe, Research, Infer, Plan, Command, Teach,
-Traverse, Pilot, Navigate, Convey, Discharge, Strike, Throw, Grapple, Block,
+Move, Pilot, Navigate, Convey, Discharge, Strike, Throw, Grapple, Block,
 Dodge, and Withstand.
 
 Under this model, every capitalized Task is a defined mechanical term. Its
@@ -2019,6 +2207,12 @@ activity and purpose; a rigid method-versus-outcome split is not required.
 
 ### Application Tests
 
+The Exert definition and mappings in this September 5 test are historical.
+The October 18 definition above governs current use: bodily application and
+control of force, without requiring an external load. In particular, the
+crane/telekinesis row below no longer establishes Exert applicability from
+force handling alone. Other Tasks' findings retain their existing status.
+
 | Stipulated activity | Applicable Task contribution | Finding |
 |---|---|---|
 | Push a crate, support a descending gate, or pull someone clear. | Exert: manage physical force against a load. | Recurring uses survive without separate push, pull, and lift purchases. |
@@ -2076,6 +2270,11 @@ The user has provisionally accepted Create. Relative purchase value remains
 a later character-build question once more of the Task landscape is settled.
 
 ## Create And Craft Comparison
+
+Historical comparison: the October 21 Create Scope Revision above supersedes
+the independent "or reshape" function and generic alteration examples below.
+The original wording and findings remain here as decision history, not the
+current definition. Making and shaping within actual creation remain supported.
 
 Date: 2026-09-05.
 Status: Create explicitly accepted by the user as a provisional Task on
@@ -2177,7 +2376,7 @@ Different subjects or techniques alone do not require separate Tasks.
 
 | Attempt | Applicable contribution | Finding |
 |---|---|---|
-| Move past a listening guard while suppressing footfall noise. | Conceal: prevent revealing sound. | A clear concealment activity without a required false account. Traverse may also apply to movement; walking does not require a second Task factor or roll automatically. |
+| Move past a listening guard while suppressing footfall noise. | Conceal: prevent revealing sound. | A clear concealment activity without a required false account. Move may also apply to movement; walking does not require a second Task factor or roll automatically. |
 | Hide a document inside an available recess. | Conceal: prevent discovery. | Ordinary concealment does not require the searcher to believe a particular false story. Building a hidden compartment could involve Create through the actual fabrication. |
 | Keep fear from showing in expression and posture. | Conceal: suppress revealing signs. | Internal fear remains; hiding its outward signs is distinct from recovery or removal of Mental Load. An invented display of confidence could overlap Deceive. |
 | Give a false delivery address or sell a false opening in combat. | Deceive: establish a misleading cue or account. | Neither act requires suppressing detection of the speaker or weapon. Conceal does not replace all deceptive practice. |
@@ -2633,12 +2832,12 @@ to sustained output; these are related but different uses of the word.
 
 | Example | Actual activity and coverage | Finding |
 |---|---|---|
-| Run a long distance while managing pace. | Traverse through Vigor when sustained output carries the Expression. | Practiced pacing can belong to the activity and applicable expertise. The history of training is not an automatic additional Task multiplier. |
+| Run a long distance while managing pace. | Move through Vigor when sustained output carries the Expression. | Practiced pacing can belong to the activity and applicable expertise. The history of training is not an automatic additional Task multiplier. |
 | Continue hauling a heavy load. | Exert through Vigor when sustained force application carries the work. | Duration does not by itself require a separate Conditioning purchase. |
 | Develop a workable training regimen. | Planning with applicable expertise. | Creating a plan does not automatically grant its intended physical benefits. |
 | Coach another person through a regimen. | Teaching with applicable expertise. | This preserves practiced instruction without treating every exercise as a required teaching roll. |
 | Notice excessive strain during effort. | Observation where noticing cues is the actual activity; it may be included in a broader Expression when appropriate. | The earlier Awareness example survives without requiring a separate monitoring roll during every exertion. |
-| Deliberately regulate breathing or physiological arousal as the immediate activity. | A residual candidate for active bodily regulation. | This is not automatically Traverse, Recover, or Observation. Preserve it without inventing a Task or Field in passing. |
+| Deliberately regulate breathing or physiological arousal as the immediate activity. | A residual candidate for active bodily regulation. | This is not automatically Move, Recover, or Observation. Preserve it without inventing a Task or Field in passing. |
 | Manage sustained output made possible by a cybernetic or other extraordinary Lens. | The actual exertion or other activity supplies the applicable Task. | Permission and training can both contribute. Extraordinary duration does not prove a separate Conditioning Task. |
 
 ### Finding And Recommendation
@@ -2678,19 +2877,19 @@ machinery, or arbitrary systems. Such expertise is not inferred from the name.
 | Example | Applicable activity | Finding |
 |---|---|---|
 | Stay poised on a narrow ledge while waiting for rescue. | Balance through Stability when equilibrium carries the Expression. | The Character need not be traveling or handling an external load. |
-| Walk a tightrope. | Balance or Traverse can fit the actual practiced contribution. | Shared coverage is allowed; the same crossing does not automatically multiply both or require two rolls. |
+| Walk a tightrope. | Balance or Move can fit the actual practiced contribution. | Shared coverage is allowed; the same crossing does not automatically multiply both or require two rolls. |
 | Keep footing on a rolling deck. | Balance; Withstanding may also fit responding to disruptive force. | Ordinary sea legs remain possible through ordinary capability and expertise. |
 | Regain equilibrium after being staggered. | Balance through Resilience preserves the accepted Anchor route; Recover can overlap. | This identifies the recovery activity without declaring every stagger removed automatically or changing condition-recovery rules. |
 | Stay upright while receiving a shove. | Balance or Withstanding according to the trained response. | The presence of an opponent does not force a separate balance subsystem. |
 | Keep an external load suspended. | Exert for supporting the load; Balance only if a distinct bodily-equilibrium contribution actually matters. | Standing while lifting does not automatically add another multiplier. |
-| Run over ordinary ground, haul a crate, or endure pain while lying down. | Traverse, Exert, or Withstanding respectively. | Balance does not replace the full scope of its neighboring Tasks. |
+| Run over ordinary ground, haul a crate, or endure pain while lying down. | Move, Exert, or Withstanding respectively. | Balance does not replace the full scope of its neighboring Tasks. |
 | Remain poised on the head of a pin through a permitted extraordinary Lens. | Balance when trained equilibrium management contributes. | The Lens supplies extraordinary permission; Balance Rank alone does not supply that feat. |
 
 ### Finding And Recommendation
 
 Balance describes a coherent practiced activity with recurring applications.
 Stationary equilibrium management gives it a clearer identity than a generic
-claim of concentrating or being conditioned. Its overlap with Traverse,
+claim of concentrating or being conditioned. Its overlap with Move,
 Withstanding, and Recover is acceptable under the current Task rule.
 
 Recommend provisional retention of Balance with the tested definition. Its
@@ -2704,7 +2903,7 @@ The recommendation and proposed wording await user judgment.
 
 The user rejected the separate Balance recommendation. Stability already
 supplies maintenance of orientation, footing, trajectory, or position against
-disruption. Traverse can represent crossing a tightrope; Recover can represent
+disruption. Move can represent crossing a tightrope; Recover can represent
 regaining equilibrium after a stagger. Do not require a separate Balance
 purchase merely to repeat Stability's capability. The recommendation above is
 withdrawn; the examples remain teaching material, not an adopted Task.
@@ -2739,7 +2938,7 @@ overlap Convey. An acrobatic exhibition or juggling display demonstrates the
 candidate's additional coverage: practiced execution for appreciation need
 not communicate particular content. Maneuverability or Coordination can supply
 the relevant capability without owning the Task. Some movements can also fit
-Traverse; identical contributions are not counted twice.
+Move; identical contributions are not counted twice.
 
 Being watched does not automatically make an action a Perform application.
 Retain the candidate for construction testing; conceptual coverage does not
@@ -2775,7 +2974,7 @@ scope, purchasing, and final names remain deferred.
 Status: User agreed to treating Acrobatics as a possible Field rather than a
 separate Task. Its final Field scope and Specialty relationships remain open.
 
-Vaulting a railing can use Traverse; twisting clear of a strike can use Dodge;
+Vaulting a railing can use Move; twisting clear of a strike can use Dodge;
 regaining disrupted footing with a roll can use Recover; a tumbling exhibition
 can use Perform. Applicable acrobatic knowledge and technique can support these
 different activities without creating a compulsory Acrobatics Task multiplier.
@@ -2794,12 +2993,12 @@ Field catalogue entry.
 Status: User agreed to retaining these as broader reference candidates rather
 than separate Task purchases. Possible Field scopes remain undecided.
 
-Athletic running, climbing, and swimming can use Traverse; a javelin throw can
+Athletic running, climbing, and swimming can use Move; a javelin throw can
 use Throw; a competition lift can use Exert. Athletic knowledge and techniques
 remain applicable without a universal Athletics Task multiplier.
 
 Stunt examples likewise retain their actual activities: Perform for an
-exhibition, Pilot for a controlled vehicle jump, Withstand when practiced
+exhibition, Operate for a controlled vehicle jump, Withstand when practiced
 impact management preserves bodily function, and the relevant planning,
 construction, or adjustment activity for preparation. Danger alone does not
 establish a different Task. This does not require separate rolls for every
@@ -2867,18 +3066,29 @@ No Task Rank creates permission, and comparative purchase value remains open.
 
 ## Grapple: Accepted Provisional Scope
 
-Status: Explicit user approval to retain Grapple provisionally and preserve
-its overlap with Exert and extraordinary applications. This supersedes
-candidate-only status without adopting a final catalogue or new combat rules.
+Status: Explicit provisional retention followed by the October 19 accepted
+bodily working definition. Preserve overlap with Exert and extraordinary
+bodily applications without adopting a final catalogue or new combat rules.
 
-> Grapple: Establish, maintain, contest, or escape a hold.
+> Grapple: Use bodily engagement to establish, maintain, contest, or escape a hold.
 
 | Tested example | Application and boundary |
 |---|---|
 | Pin someone's arm or work free of their grip. | Grapple: managing the hold is the practiced activity. |
 | Lift someone clear of danger. | Exert: having a grip does not automatically turn lifting into Grapple. |
 | Wrest an object from someone's grasp. | Grapple or Exert can fit the actual approach. Shared coverage does not produce duplicate multipliers for the same contribution. |
-| Restrain someone with a permitted telekinetic grip. | Grapple can apply when controlling the hold is the practiced contribution. Extraordinary permission remains separate from Task training. |
+| Restrain someone through mental-only external telekinetic force. | Direct for active regulation of that restraint; a hold-shaped result does not establish bodily Grapple. |
+| Grapple through an enhanced limb or a genuinely embodied extraordinary extension. | Grapple where bodily technique carries the attempt. Appearance or name alone does not establish bodily engagement. |
+| Bodily escape controlled vines or a telekinetic restraint. | Grapple can apply where its technique actually works; the controller may use Direct. Opponents need not use the same Task. |
+
+Historical definition: "Establish, maintain, contest, or escape a hold." The
+older example allowed a telekinetic grip when hold control was practiced.
+The October 19 decision supersedes that interpretation insofar as it admitted
+mental-only external regulation without bodily engagement; it does not remove
+extraordinary bodily applications. Mere contact by separately controlled vines
+does not make them bodily. An implement can transmit or extend genuine bodily
+engagement. Positioning, balance, coordination, leverage, and escape technique
+can contribute; bodily does not mean Strength-only.
 
 Grapple does not absorb every use of force, every touch, or every form of
 control. Its supplying Derived Attribute and applicable Field follow the

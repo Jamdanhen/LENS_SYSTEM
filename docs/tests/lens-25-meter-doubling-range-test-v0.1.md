@@ -1,7 +1,55 @@
 # Universal Range: 25-Meter Doubling Comparison
 
 Date: 2026-09-12
-Status: Requested comparison completed; no range rule adopted.
+Status: Original comparison completed without adoption. The ladder was later
+adopted as a working rule on 2026-10-08; see the subsequent decision below.
+
+## Subsequent Decision and Probability Check - 2026-10-08
+
+After the range review, record-shot comparison, and 70-shot simulation, the user
+said "Ok proceed." Adopt the 25-increment doubling ladder as a working distance
+reference, preserving consistent Profile/Lens increments, actual reach and
+Access, component aggregation, and existing 20% surplus extension. Meter-based
+tests do not make meters universal. No beyond-D10 resolution or app change is
+adopted. Earlier candidate language below is retained as historical evidence.
+
+The approximately 7,100-meter target hit described by the Nomad Rifleman team
+falls at D10 (over 6,400 through 12,800). Source:
+https://nomadrifleman.com/world-record-shot/
+This was a reported extreme hit after 69 attempts, not repeatable first-shot
+accuracy. At neutral other factors, matched Scale, and pre-Difficulty Rating320,
+floor(320 x 0.98 x 0.6^9) = 3. Natural01-03 succeed; no extra success chance is
+added for01. Special continuations do not change this hit/miss classification.
+
+An initial 70 independent percentile trials produced one hit, on trial22 with
+roll02. There were no01 or00 rolls. Expected hits:2.1; exact probability of at
+least one hit:88.1417%. This was one random run, not a fitted model.
+
+The user then requested 100 batches of100 rolls. A single 10,000-roll run
+produced300 hits (3.00%), exactly the mathematical expectation by coincidence.
+Batch totals ranged0-8; three batches had no hits. Exact probability of at least
+one hit in100 shots is95.2447%, predicting4.7553 empty batches per100 batches.
+The standard deviation of the total hit count is sqrt(10000 x .03 x .97),
+approximately17.06. These are probability checks, not real-world calibration.
+
+| Hits in a 100-shot batch | Observed batches |
+| --- | --- |
+| 0 | 3 |
+| 1 | 15 |
+| 2 | 27 |
+| 3 | 24 |
+| 4 | 13 |
+| 5 | 8 |
+| 6 | 5 |
+| 7 | 3 |
+| 8 | 2 |
+
+Raw rolls and batch counts are retained in
+`lens-distance-d10-probability-trials-v0.1.json`. Each roll is uniform1-100;
+100 represents00. No changing preparation, support, opposition, ammunition
+limits, paid rerolls, or stopping on a first hit was simulated. A special-result
+continuation is not another shot and was not generated for this binary test.
+No rerunning or selecting batches was used to obtain the displayed outcome.
 
 ## User Request and Controls
 

@@ -1,7 +1,30 @@
 # First Area Difficulty Anchor Comparison v0.1
 
 Date: 2026-09-12.
-Status: Candidate area-band comparison. No anchor or growth rate adopted.
+Status: Historical candidate comparison; subsequent area-anchor adoption below.
+
+## Subsequent Decision - 2026-10-08
+
+Jamie selected ten as the first expanded-area ceiling: "Let's use ten one zero."
+The adopted working ladder is 10, 20, 40, 80, 160, and continued doubling of
+covered area, adding +1, +2, +3, +4, +5 respectively. The ordinary one-unit
+target adds no area component. Exact upper boundaries remain in their band.
+This follows discussion of five, seven, ten, twenty-five, and radius doubling;
+it does not adopt radius doubling or require rings/circular footprints.
+
+The existing 20%-of-original-footprint surplus rule is unchanged. At a ten-unit
+declaration, additional Levels give 12, 14, 16, 18, 20 covered units. Lines,
+waves, and other supported shapes need not produce partial hexes; the existing
+half-hex rule applies where boundaries actually cross cells. Actual area-unit
+physical calibration, distance thresholds, and duration increments remain open.
+
+Baseline Area Difficulty Progression and the terminology reference govern.
+Adoption verification checked 43 boundary, ordinary-reference, and five-Effect
+doubling cases through the +10 area band; all passed. The refreshed 16-page
+packet passed its 57 numeric checks, 65 foundation comparisons, and print-bound
+checks. Changed content pages were visually inspected.
+The original comparison below retains its historical figures and status at the
+time of testing; it is not evidence that unselected alternatives were adopted.
 
 ## Current Position
 

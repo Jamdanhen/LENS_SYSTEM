@@ -63,7 +63,7 @@ Assets 1, Network 2, Authority 1, Reputation 1, Background 1 = 6
 
 TASKS: 52
 Persuade 8, Convey 6, Observation 5, Inference 4, Planning 4,
-Deceive 4, Command 3, Pilot 3, Navigate 2, Traverse 3,
+Deceive 4, Command 3, Pilot 3, Navigate 2, Move 3,
 Block 3, Dodge 3, Research 2, Teaching 2
 
 FIELDS: 40

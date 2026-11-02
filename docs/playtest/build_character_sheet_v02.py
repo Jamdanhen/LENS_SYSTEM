@@ -30,7 +30,7 @@ ATTR = [
     ('INFLUENCE',5,['Presence','Projection','Connection','Manipulation','Control'],[2,0,1,1,2]),
     ('LEVERAGE',5,['Assets','Network','Authority','Reputation','Background'],[5,2,2,1,0]),
 ]
-TASKS = [('Exert','7'),('Traverse','5'),('Block','5'),('Observation','5'),('Repair','5'),('Persuade','5')]
+TASKS = [('Exert','7'),('Move','5'),('Block','5'),('Observation','5'),('Repair','5'),('Persuade','5')]
 FIELDS = [('Mechanics','5'),('Athletics','5'),('Seamanship','5'),('Medicine','5'),('Commerce','5')]
 NARROW = [('Specialty','Rigging','Mechanics','6'),('Specialty','Load Handling','Athletics','6'),
     ('Specialty','Dock Work','Seamanship','6'),('Specialty','First Aid','Medicine','6'),

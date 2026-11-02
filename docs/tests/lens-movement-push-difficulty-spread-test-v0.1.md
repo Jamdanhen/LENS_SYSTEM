@@ -43,7 +43,7 @@ unresolved. No world-record speed or physiological calibration is claimed.
 
 ## Builds and Formula
 
-Rank order: Mobility / Movement / Traverse / applicable Field / Specialty /
+Rank order: Mobility / Movement / Move / applicable Field / Specialty /
 Precision. Labels describe these fixtures, not adopted population benchmarks.
 Both narrow layers must actually apply to the attempted movement.
 

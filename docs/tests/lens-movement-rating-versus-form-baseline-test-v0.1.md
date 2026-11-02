@@ -17,7 +17,7 @@ a simulation of real travel, a population study, or a complete movement system.
 Sources:
 - `../system/lens-system-baseline-draft-v0.1.md`: Movement, Classification, Scale,
   ordinary movement and actions, ordinary Rank progression, and applicability.
-- `../design/lens-task-landscape-working-map-v0.1.md`: Traversing, Piloting,
+- `../design/lens-task-landscape-working-map-v0.1.md`: Move, Piloting,
   Navigation, and the same-backpack/different-relationship example.
 - `lens-character-creation-vertical-slice-v0.3.md`: unresolved translation from
   movement Expressions to distance, positioning, or movement per turn.
@@ -32,7 +32,7 @@ actions. More independent actions do not multiply the allowance. Additional
 movement activities use ordinary action accounting. Routine movement can be
 Automatic; a computed Rating is not a reason to roll for an ordinary journey.
 
-Traverse describes the Character's own available locomotion. Piloting describes
+Move describes the Character's own available locomotion. Piloting describes
 guiding a vehicle or apparatus. The actual relationship determines routing.
 Neither training nor Scale alone creates a missing movement permission.
 
@@ -116,9 +116,9 @@ applicable routes, not fixed Task ownership or adopted movement allowances.
 | Fixture | Calculation | Raw Rating | Final-only floor |
 | --- | --- | ---: | ---: |
 | Mobility 5, Movement 4, unranked Task and Field | 5 x 1.4 | 7 | 7 |
-| Same capability, applicable Traverse 5 and Field 5 | 5 x 1.4 x 1.5 x 1.5 | 15.75 | 15 |
+| Same capability, applicable Move 5 and Field 5 | 5 x 1.4 x 1.5 x 1.5 | 15.75 | 15 |
 | Mobility 6, Movement 6, unranked Task and Field | 6 x 1.6 | 9.6 | 9 |
-| Same developed capability, applicable Traverse 5 and Field 5 | 6 x 1.6 x 1.5 x 1.5 | 21.6 | 21 |
+| Same developed capability, applicable Move 5 and Field 5 | 6 x 1.6 x 1.5 x 1.5 | 21.6 | 21 |
 | Pilot: Mobility 5, Responsiveness 4, Piloting 5, relevant Field 5 | 5 x 1.4 x 1.5 x 1.5 | 15.75 | 15 |
 
 The first runner's training increases raw effectiveness by x2.25 while the

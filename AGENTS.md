@@ -37,6 +37,94 @@ Inherited defaults include:
 
 Local project guidance controls when it is more specific.
 
+## Main Organization Task
+
+Adopted by Jamie on 2026-10-12; main-task designation updated by Jamie on
+2026-10-25. **LENS MAIN** (task `01a1762e-aaf6-7792-86f4-d4daa10b31c4`) is
+the LENS organization, integration, and master-document task. The earlier main
+discussion, task `019f0219-7b92-7163-91e5-12178d2a6007`, remains a source of
+historical decisions; verify their current status against written records and
+explicit user decisions.
+
+As subject discussions arise, use focused tasks named **LENS – [Subject]**,
+with uppercase `LENS`. Reuse a suitable existing subject task when available;
+create new subject tasks as needed for a concrete discussion. LENS MAIN
+coordinates their questions and returned results. Detailed rule development
+belongs in those focused tasks, which retain their assigned design and testing
+roles.
+
+Applied by Jamie's approval on 2026-10-26: the five existing subject tasks are
+now **LENS – Rules Testing**, **LENS – Combat Testing**,
+**LENS – Equipment and Protection**, **LENS – HOLTs**, and **LENS – App**.
+The new **LENS – Playtest Materials** task
+(`01a1794c-1ba3-73d3-9a54-9073bd5f6789`) carries the approved packet,
+recovery-reference, sheet, and PDF refresh assignment. Current task IDs and
+the assignment boundary are recorded in `NEXT_STEPS.md`, Applied Subject-Task
+Layout - 2026-10-26. LENS MAIN retains manuscript ownership and integration;
+the renames preserve the existing conversations and their decision histories.
+
+The main task must:
+
+- organize and collect focused-task results, quantifying their implications
+  where useful and checking their viability against the rest of LENS
+- verify explicit user acceptance and the exact status of each returned decision
+  before integrating it; a test or recommendation is not adoption
+- maintain the authoritative baseline, terminology, and final table-use documents
+  coherently, preserving unresolved questions and accepted provisional status
+- route individual rule questions to a suitable existing task in this project,
+  or recommend creation of a focused task when none fits, rather than restarting
+  a long rule-design conversation here
+- provide a concise question note naming the destination, question, governing
+  sources, accepted constraints, and expected returned output; obtain applicable
+  user authorization before creating or messaging a task
+- assess returned work for integration, identify specific conflicts or decisions
+  needing Jamie's judgment, and return further detailed investigation to its
+  focused task rather than silently resolving or adopting it here.
+
+Use written sources and explicit decisions as authority, not this task's long
+conversation history alone. Preserve existing project authority and document
+paths; this role change does not authorize file restructuring, app changes,
+automatic adoption, or cross-project propagation. No new reporting process or
+recurring audit is required merely because this role has been established.
+
+## Mandatory Rule-Source Check Before Answering
+
+Adopted by Jamie on 2026-10-03. Applies to every agent working on LENS,
+including delegated work and ongoing conversational development.
+
+Before each substantive answer about existing or proposed LENS rules:
+
+1. Read the relevant current passages in the system baseline and terminology
+   reference. Check the applicable proposal, adoption record, and later user
+   decisions or corrections where needed to establish status. Read enough of
+   the surrounding procedure and dependencies to evaluate the actual system,
+   not an isolated sentence. Memory, summaries, and this guidance's state digest
+   are finding aids, not substitutes for checking the governing sources.
+2. Establish each material rule's status: adopted; accepted as provisional or
+   working; proposed/tested but not adopted; explicitly rejected; deferred; or
+   superseded. Not adopted does NOT mean rejected. A successful test, an assistant
+   recommendation, or approval to run a test is not approval to adopt its rule.
+3. Begin the substantive answer with a concise rule-status statement and source
+   references identifying what has and has not been accepted. Label any new
+   recommendation as a proposal, not an existing rule. Keep this scoped to the
+   question; do not dump unrelated decision history into every answer.
+4. Evaluate using the accepted rules together, preserving their scope and
+   exceptions. Do not reopen a settled decision or invent a missing subsystem
+   because an existing rule was overlooked. Identify the specific sourced
+   conflict before recommending a change to an accepted rule.
+5. If sources conflict or status cannot be verified, say so explicitly. A later
+   explicit user decision governs older text; identify the stale text rather
+   than asking the user to approve the same decision again. If the conflict
+   cannot be resolved from evidence, do not guess or present a conclusion that
+   depends on an unverified premise.
+
+Supply applicable source references and decision statuses in delegated rule
+work, and verify the returned analysis against them before presenting it.
+Keep checks targeted to the active question to avoid unnecessary token use.
+This rule does not authorize broad audits, new tracking documents, cross-project
+propagation, or changes to game rules. Checking sources is the agent's work;
+do not shift it to the user or require the user to reorganize files first.
+
 ## Sparky Delegation - Included-Allocation Helper
 
 For bounded routine work inside an already-approved project lane, consider the
@@ -123,6 +211,7 @@ Known waypoints:
 - `lens-current-development-waypoint-v0.3.md`
 - `lens-current-development-waypoint-v0.4.md`
 - `lens-current-development-waypoint-v0.5.md`
+- `lens-current-development-waypoint-v0.6.md`
 
 When the user says `establish waypoint` or `create a waypoint`, follow the
 Crucible Registry Project Waypoint Synchronization Rule and do not stop at local
@@ -138,6 +227,59 @@ For this project, a waypoint is not complete until:
 - any intentionally unfinished work is named
 
 ## Current Development State
+
+Reconciled by user direction, 2026-10-11: the Scale results are now integrated
+into the baseline and terminology at their actual working status. Main scope
+1-50; each comparable magnitude unit grows tenfold per step; higher extensions
+remain available. Final damage conversion/rounding is settled: preserve precision
+through comparison, convert once into target units, then floor Wounds. Do not
+reopen fractional-Wound handling or introduce banked fractions. Existing matching
+mitigation retains amount, Scale, scope, and limits; no armor catalogue is adopted.
+The packet's area-based travel comparison crosses the circular end-to-end area
+span every three seconds, without a giant physical field or added volume budget.
+It does not change ordinary movement or the six-second duration increment.
+Bounded maximum fixtures use 01 followed by 02, not repeated-01 chains; the core
+continuation rule itself is unchanged. The old x1.6 before-roll model is retained
+research, not an automatic second benefit. Its integration, classification bands,
+warp/drive placements, and called-shot/increased-damage candidates remain distinct
+unadopted questions. The star and planetary region is the accepted working Star
+System benchmark; rounded reference sizes are fixtures. Full source packet:
+`docs/handoffs/lens-scale-complete-results-2026-10-11-v0.1.md`.
+
+Revised and adopted 2026-10-08: the ordinary Profile duration increment is six
+seconds, superseding the earlier three-second choice. Combat rounds remain
+three seconds. Retain tenfold duration ceilings, existing
+initial lookup, no duration component for instantaneous effects, 20% surplus
+extension, and defined Profile/Lens departures. Do not reopen the ordinary
+starting increment as unresolved or impose it universally on other Profiles.
+
+Adopted 2026-10-08: working distance ceilings are 25, 50, 100, 200, 400, 800,
+1,600, 3,200, 6,400, and 12,800 applicable increments for D1-D10. Use inclusive
+upper bounds and the smallest covering band for the initial declaration.
+Preserve Profile/Lens units, actual reach, Access, existing aggregation, and
+20% noncompounding surplus extension. Meter-based tests do not make meters
+universal or adopt a beyond-D10 procedure. The record-shot and random-trial
+checks are supporting illustrations, not empirical accuracy calibration.
+See baseline Distance Difficulty Progression and the range test decision trail.
+No app, character, equipment-price, or award changes follow.
+
+Adopted 2026-10-08: expanded-area Difficulty starts at ten covered area units
+for +1, then doubles (20/+2, 40/+3, 80/+4, and onward). The ordinary one-unit
+target adds no area component. Preserve covered-footprint measurement, supported
+shapes without a ring requirement, exact inclusive upper bounds, and 20% surplus
+growth from the original declaration. User clarified the starting spatial
+reference is one meter, adjusted by Scale; do not reopen that as unresolved.
+The area adoption itself does not adopt distance thresholds or radius doubling. See baseline Area
+Difficulty Progression and the terminology reference. No app changes follow.
+
+Adopted 2026-10-04: **Move** is the Task name formerly called Traverse /
+Traversing. Preserve the same Task scope, ranks, costs, and factors. Movement
+remains the Derived Attribute under Mobility; do not rename it or merge it with
+Move. Navigate remains distinct; the October 19 working Task package places
+piloting under Operate. Legacy names are aliases for the same
+Task, not duplicate purchases. See
+`docs/design/lens-move-task-rename-adoption-v0.1.md`. This naming change does not
+adopt movement values or the separate resilience/lethality candidates.
 
 Current system reference:
 
@@ -198,16 +340,18 @@ test price. HOLD/species balancing and deferred Aspect extensions remain parked.
 No automatic changes to existing character records, other prices, awards, or
 protected allocations follow. Do not reopen framework adoption as pending.
 
-Current Scale math record:
+Current Scale results and decision-status record:
 
 ```text
-C:\LENS-System\docs\math\lens-scale-x1.6-test-record-v0.1.md
+C:\LENS-System\docs\handoffs\lens-scale-complete-results-2026-10-11-v0.1.md
 ```
+
+The x1.6 math record remains historical research, not the current magnitude ladder.
 
 Current active development waypoint:
 
 ```text
-C:\LENS-System\waypoints\lens-current-development-waypoint-v0.5.md
+C:\LENS-System\waypoints\lens-current-development-waypoint-v0.6.md
 ```
 
 Retained 2026-09-20: foundations remain parent-paired. Mixed Attribute-Derived
@@ -216,11 +360,137 @@ flexibility is preserved. Do not resume the mixed-foundation Function follow-up
 without new user direction. The baseline and terminology also retain the
 working D1-D10 Difficulty titles without changing the curve or Access rules.
 
-First playable packet: `docs/playtest/README.md`, with printable outputs under
-`output/pdf/`, v0.2/v0.3 character-sheet drafts and Mara examples, the retained
-original five-page sheet, and app-facing data requirements.
-The next validation is actual table use. Do not infer app-implementation
-authorization or new core values from the packet's scenario fixtures.
+First playable packet: `docs/playtest/README.md`, with the completed October 26
+packet, recovery reference, and v0.4 sheet/Mara PDFs under `output/pdf/`.
+Earlier sheet drafts and app-facing requirements remain available. These table
+outputs predate the October 27 direct-injury adoption; their dependent refresh
+remains with LENS – Playtest Materials. Current baseline and terminology govern.
+Actual table use remains the next empirical validation. Do not infer app
+implementation authorization or new core values from scenario fixtures.
+
+Approved 2026-09-25: proportional encumbrance is a provisional playtest rule.
+Q = Might + Strength; 20Q lb unencumbered, Q lb per encumbrance level, 30Q lb
+fully engaged, and 20 lb per allocated successful Effect Level above 30Q for
+a dedicated push. Encumbrance affects other physical activity and movement
+through existing Function Bands, not the Expression lifting/holding that same
+load. Independent injury remains. Ten encumbrance levels mean full engagement,
+not unconsciousness; relieving weight removes that source only. Routine carrying
+requires no roll; D1 is the working default for a straightforward controlled
+dedicated push. Distinct demands use existing rules without double-charging
+weight through Difficulty. Total worn and carried weight first, then count
+completed Q-pound increments above 20Q; no fractional boxes or item-by-item
+rounding. Exceptional calibration remains open; sustaining scope follows
+existing fiction-based rules. Current baseline and terminology
+govern; older fixed-box and separate 25-pound-reference tests are historical.
+Do not infer app implementation or automatic changes to existing characters.
+
+Record correction, 2026-10-24: overwhelming defeat was REMOVED. Do not apply or
+reopen its separate Attribute-based threshold or consequence-exchange prohibition
+in any locus. Ordinary Physical/Mental damage resolves ordinary protection,
+fills empty damage boxes, applies one full-capability D1 survival cancellation
+against overflow, then escalates slashes to Xs and Xs to asterisks before any
+eligible exchange. The integrated baseline and terminology govern that accepted
+working procedure and recovery; direct or mixed applications follow the
+October 27 extension below. Historical discarded damaging overage is superseded;
+do not infer Framework lethality or restore the removed cutoff from older tests.
+
+Adopted provisionally 2026-10-27; verified and integrated 2026-10-28: direct
+injury applies to one permitted damaging application to one Physical or Mental
+column. Allocate surviving whole target-unit Effects between ordinary damage
+and direct injury before survival cancellation. Fill ordinary damage first;
+use at most one full-capability D1 survival result against ordinary overflow
+first, then unused cancellation against direct Effects. Resolve ordinary
+escalation before direct purchases. Each full five surviving direct Effects
+buys one placement: empty box to X, otherwise eligible slash to X, otherwise
+X to asterisk. Keep the five-Effect price at every tier; discard direct
+remainders without fallback, reassignment, or banking. No roll is needed if
+there is no ordinary overflow and fewer than five direct Effects. Stop
+immediately at ten combined asterisks; otherwise complete all injury before
+any eligible shared consequence exchange. Preserve statuses, inflicted marks,
+actual injury requirements, mortal care, recovery, and ordinary defeat. No
+automatic Difficulty surcharge, arbitrary disabling Condition, new target/locus
+permission, or extra attack follows. Source: `docs/tests/lens-direct-wound-purchase-test-v0.1.md`,
+current adopted section. Earlier unadopted labels for this bundle are superseded;
+separate called-shot/power-attack candidates and Framework lethality remain
+outside this adoption. App, character, and playtest-material changes do not
+follow automatically from this MAIN integration.
+
+Preserved 2026-09-29 provisional Accepted Consequence procedure:
+One exchange per continuous struggle restores 25/50/75% general Function from
+loss for one/two/three lasting Xs PLUS the agreed debilitating Condition and its
+distinct recovery. Count ordinary slashes and Xs once on the same track; remove
+ordinary Load to reach nine/seven/five occupied boxes after including all Xs.
+Old Xs cannot be exchanged again or cleared by ordinary recovery. Specific
+restrictions still apply; no separate Function ceiling, duplicate general penalty,
+or repeated-exchange allowance. User clarified availability at any time during
+the struggle, including before ten; no waiting for functional loss. Early relief
+is measured from current Function, with Xs included and no result above 100%.
+No retrospective reversal of defeat. Baseline and terminology govern.
+Subsequently approved 2026-09-29: extend the exchange to Mental and Framework.
+One shared exchange per Character
+per continuous struggle, NOT one per locus. Preserve anytime availability,
+graded Xs PLUS actual Conditions and the Function calculation from combined
+damage and relevant statuses for each applicable locus. Defeat follows declared stakes: Mental
+defeat does not itself compel beliefs or actions, and Framework defeat does not
+automatically erase contacts or destroy/confiscate property. Valid Effects and
+actual losses still stand; relief does not undo a completed loss or create new
+resources. Keep the
+shared Condition ledger and existing Function scope. User clarification,
+2026-09-29: defeat takes the Character out of that fight; they cannot bring
+themselves back and must accept the actual terms of the resolved defeat.
+Preserve established stakes, Effects, Access, and agency; do not invent extra
+losses or permit self-recovery or a later exchange to negate defeat. Outside
+return is governed by the subsequent 2026-09-30 rule below. Appropriate recovery
+after the struggle is not prohibited. The integrated Physical/Mental mortality
+and recovery procedure now governs its stated working scope; setting-specific
+healing still requires its actual permissions.
+No app or existing-character changes follow automatically.
+
+Approved 2026-09-30: the GM establishes defeat terms from stakes and actual
+outcome. Players may suggest equivalent alternatives, not insist on lesser losses.
+Lost position, contested possessions, capture/retreat, an opponent's escape,
+rejected support, and lost resource arrangements are examples, not a compulsory
+bundle. Individual defeat does not automatically defeat surviving allies.
+No automatic extra injury or lasting X is charged for defeat. Preserve Access,
+agency, and actual consequences; capability recovery does not undo completed
+losses. This does not grant a final Expression.
+
+Subsequently approved 2026-09-30: appropriate outside intervention can permit
+return by addressing the actual Load-producing Condition, reducing the relevant
+occupied total below ten and restoring usable Function. Healing or release from
+Load-producing restraint can each suffice; do not require both by inventing a
+second obstacle. One matching level can suffice. No extra significance toll,
+healing minimum, action count, or rescue-count limit is introduced. Preserve actual
+Access, time, actions, opposition, remaining restrictions, completed losses,
+and lasting X/Condition recovery. No self-return, extra action, or shared exchange
+refresh. Repeated rapid rescue remains a playtest pacing concern, not pending
+adoption of outside-return permission. No app or setting changes follow.
+
+Approved 2026-09-30: a full suitable rest after the struggle clears all matching
+ordinary Exhausted Load without a roll. It must answer the actual cause and circumstances;
+stopping alone is not automatic removal. Wounds, lasting Xs, and other Conditions
+retain their own recovery. A full suitable rest is a complete restorative rest
+appropriate to the Character, with their necessary needs met and no continuing
+circumstances preventing recovery. Subsequently approved ordinary human baseline:
+one matching ordinary Exhausted level per completed suitable hour, without a roll;
+eight hours of full suitable rest clears all remaining matching ordinary Exhausted
+Load. Seven hours remove up to seven levels; full-rest completion clears any
+remainder. Profiles and applicable Lenses may establish different rest needs and
+timing. Partial rest does not remove Wounds, lasting Xs or their Conditions,
+undo completed losses, or refresh the shared Accepted Consequence exchange.
+Passing a night alone does not establish suitability; do not infer
+universal Node timing or same-fight self-return. Full clearance itself is adopted.
+
+Approved 2026-09-30: one ordinary Wounded level per suitable recovery day
+(24 hours) is the provisional ordinary recovery baseline. No roll for routine
+recovery; suitability requires the care, rest, and protection the actual injury
+needs. Preserve injury-specific requirements and Profile/Lens departures. Agree
+lasting Accepted Consequence recovery requirements and approximate timing with
+the consequence. Ordinary residual Load can recover normally, but lasting Xs
+and their actual Condition require defined recovery. Multiple Xs can represent
+one Condition; no universal per-X timer or automatic staged-removal schedule.
+Existing Recovery Expressions, defeat restrictions, completed losses, and the
+shared exchange limit are unchanged. No app, setting, or character changes follow.
 
 ## Output Rules
 

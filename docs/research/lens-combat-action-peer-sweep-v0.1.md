@@ -26,7 +26,7 @@ separately established that Shooting and Throwing are distinct Tasks.
 
 The active [Task map](../design/lens-task-landscape-working-map-v0.1.md)
 subsequently adds Block regardless of recipient, Parry within Block, and
-Toughness-based bodily interception. Traversing, Piloting, Navigation, Creation,
+Toughness-based bodily interception. Move, Piloting, Navigation, Creation,
 Conceal, and Convey provide current scope comparisons.
 
 Different techniques are not independently sufficient grounds to split Tasks.
@@ -136,7 +136,7 @@ list of purchases. The classifications are this sweep's design inferences.
 | Feint, distract, bait, or misdirect | Underdeveloped Task boundary | Compare Conceal, Convey, Presentation, and the unresolved Sway group; do not assign all deception to one Attribute. |
 | Aim, assess an opponent, or find an opening | Preparation and information coverage | Use existing scene-support and information ideas; no automatic extra targeting multiplier. |
 | Suppress movement, cover an ally, or control an approach | Missing purpose/effect examples | A shot, barrier, threat, or positional action may supply the actual Task. |
-| Advance, withdraw, pursue, charge, or take cover | Movement and exposure examples | Apply Traversing or Piloting as appropriate; timing and combined effects remain separate questions. |
+| Advance, withdraw, pursue, charge, or take cover | Movement and exposure examples | Apply Move or Piloting as appropriate; timing and combined effects remain separate questions. |
 | Draw, ready, reload, swap, release, or retrieve equipment | Turn and equipment procedure coverage | An action cost does not imply a new ranked Task; test genuinely uncertain skilled handling when relevant. |
 | Assist, set up, coordinate, or communicate during combat | Existing cooperation rules; Command and Convey | Demonstrate the contributor's actual activity and intended benefit; no automatic universal Help multiplier. |
 | Wait, delay, interrupt, or counterattack | Timing or compound-procedure lane | Do not settle these through the Task inventory. |

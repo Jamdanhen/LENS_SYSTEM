@@ -19,7 +19,7 @@ parent cap, Training applicability, and ordinary movement; and
 ## Model
 
 ```text
-E = floor(Mobility x (1 + Movement/10) x (1 + Traverse/10)
+E = floor(Mobility x (1 + Movement/10) x (1 + Move/10)
     x (1 + Field/10) x (1 + Specialty/10) x (1 + Precision/10))
 
 Movement accompanying another action = E x seconds / 40 meters
@@ -44,7 +44,7 @@ action until actual gait and expertise applicability are settled.
 
 ## Builds and Results
 
-Rank order: Mobility / Movement / Traverse / Field / Specialty / Precision.
+Rank order: Mobility / Movement / Move / Field / Specialty / Precision.
 Distances below are meters. Displayed decimals are the actual calculated values.
 
 | Build | Ranks | Raw Expression | Final E |
@@ -73,12 +73,12 @@ Distances below are meters. Displayed decimals are the actual calculated values.
 
 The action relationship is consistent: dedicating the action doubles total
 movement in every case. It does not add the sprint distance on top of the
-ordinary distance. Traverse and applicable expertise affect both options
+ordinary distance. Move and applicable expertise affect both options
 without making routine travel require a roll.
 
 The calibration problem is the lower end. A Mobility-5 character without ranked
 locomotion training gets only 0.25 m/s at the proposed full sprint. Giving
-Mobility, Movement, Traverse, and Field all Rank 5 still produces only 0.8 m/s.
+Mobility, Movement, Move, and Field all Rank 5 still produces only 0.8 m/s.
 That is a poor default portrayal of ordinary clear-ground running by an otherwise
 unimpaired character. This is a design plausibility judgment, not a claim that a
 particular Rank allocation has been established as an average real-world adult.

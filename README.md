@@ -59,6 +59,14 @@ implementation substance.
 
 ## Current Records
 
+Reader-facing core manuscript, opening chapters:
+
+[LENS Core Manuscript v0.1](docs/system/lens-core-manuscript-v0.1.md)
+
+Introduces play, character architecture, and ordinary Expression resolution.
+This is a sourced prose draft, not a replacement rules authority or complete
+playable packet. Working and provisional statuses remain explicit.
+
 Earlier working reference, preserved with a subsequent-adoption notice:
 
 ```text
@@ -114,24 +122,37 @@ The existing terminology `.docx` is an older export and is not synchronized with
 the current Markdown. Use the `.md` reference for current rules. Word-export
 refresh and visual verification remain pending an available document renderer.
 
-Current Scale math record:
+Current Scale results and status record:
 
 ```text
-docs\math\lens-scale-x1.6-test-record-v0.1.md
+docs\handoffs\lens-scale-complete-results-2026-10-11-v0.1.md
 ```
+
+Reconciled into the baseline and terminology on 2026-10-11: working Scales 1-50
+with tenfold magnitude units, settled final target-scale Wound flooring, and
+the clarified three-second area-based travel comparison. Classification and
+called-shot/increased-damage proposals remain unadopted. The older x1.6 math
+record remains historical research; no automatic second Scale benefit follows.
+The app-facing requirements and printable packet also include previously missed
+affirmed decisions. See `NEXT_STEPS.md` for the reconciliation and live boundaries.
 
 Current waypoint:
 
 ```text
-waypoints\lens-current-development-waypoint-v0.4.md
+waypoints\lens-current-development-waypoint-v0.6.md
 ```
 
 First playable packet and companion records:
 
-[Playtest package](docs/playtest/README.md), including printable rules and
-character sheet, two costed rank builds, the River Archive scenario, and
-app-facing data requirements. This is ready for table feedback; the app has
-not been implemented or modified by that deliverable.
+[Playtest package](docs/playtest/README.md), including the completed October 26
+packet, recovery aid, v0.4 sheets, two costed rank builds, the River Archive
+scenario, and app-facing data requirements. The table outputs predate the
+October 27 provisional direct-injury adoption, integrated into the baseline,
+terminology, and manuscript on October 28. Their dependent refresh remains
+with LENS – Playtest Materials; current rules authority takes precedence.
+The [v0.6 waypoint](waypoints/lens-current-development-waypoint-v0.6.md)
+records the preserved outputs, task layout, and unfinished work. Actual table
+feedback is still needed; the separate app prototype retains its own scope.
 
 Current Derived Attribute research record:
 

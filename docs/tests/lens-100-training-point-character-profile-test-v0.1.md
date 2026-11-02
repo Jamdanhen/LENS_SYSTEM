@@ -54,7 +54,7 @@ plays music. No dedicated combat or advanced specialist training is assumed.
 
 Tasks, all Rank 4 (15 x 4 = 60):
 
-    Exert, Traverse, Pilot, Navigate, Create, Repair, Observation, Research,
+    Exert, Move, Pilot, Navigate, Create, Repair, Observation, Research,
     Inference, Planning, Teaching, Convey, Persuade, Conceal, Perform.
 
 Fields, all Rank 5 (8 x 5 = 40):
@@ -87,7 +87,7 @@ firearm experience. Veteran is the intended story role, not a Rank conversion.
 
 Tasks, all Rank 4 (12 x 4 = 48):
 
-    Exert, Traverse, Pilot, Navigate, Discharge, Block, Dodge, Withstand,
+    Exert, Move, Pilot, Navigate, Discharge, Block, Dodge, Withstand,
     Observation, Planning, Command, Treat.
 
 Fields, all Rank 6 (6 x 6 = 36):

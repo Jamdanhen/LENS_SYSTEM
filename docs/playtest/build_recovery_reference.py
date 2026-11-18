@@ -18,7 +18,7 @@ def footer(canvas, doc):
     canvas.line(MARGIN, 35, WIDTH - MARGIN, 35)
     canvas.setFillColor(INK)
     canvas.setFont("Helvetica", 8)
-    canvas.drawString(MARGIN, 23, "LENS / Recovery reference / v0.1 / 2026-10-26")
+    canvas.drawString(MARGIN, 23, "LENS / Recovery reference / v0.1 / 2026-11-08")
     canvas.drawRightString(WIDTH - MARGIN, 23, str(doc.page))
     canvas.restoreState()
 
@@ -90,9 +90,13 @@ def build():
         combined = re.sub(r"\s+", " ", "\n".join(texts))
         for required in ["Eight", "hours of full suitable rest", "24 hours", "Lasting", "Framework",
                          "Defeat and Outside Return", "TEN COMBINED", "D2", "D1", "readiness",
-                         "Conversion frees no boxes", "OFF in this packet", "SHARED"]:
+                         "Conversion frees no boxes", "OFF in this packet", "SHARED",
+                         "direct injury provisionally adopted October 27",
+                         "overflow FIRST and direct Effects second", "each full FIVE surviving direct Effects",
+                         "failed direct purchase adds no severity and resets nothing"]:
             assert required in combined, required
         assert "Death thresholds" not in combined
+        assert "direct-X purchases remain unadopted" not in combined
     qa = ROOT / "tmp/pdfs/lens-recovery-reference-v0.1"
     qa.mkdir(parents=True, exist_ok=True)
     (qa / "text.txt").write_text("\n\n".join(texts), encoding="utf-8")

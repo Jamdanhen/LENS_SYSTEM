@@ -2,6 +2,78 @@
 
 This document records the current decision queue for LENS System.
 
+## Waypoint v0.7 - 2026-11-17
+
+Jamie requested `Establish waypoint.` The [v0.7 checkpoint](waypoints/lens-current-development-waypoint-v0.7.md)
+preserves the November 8 provisional Transmute scope integration and completed
+direct-injury table refresh reviewed by MAIN on November 9. The remaining
+manuscript chapters and actual-player validation remain unfinished.
+
+Current Registry guidance was reviewed. Its November 16 deferred-rollout
+authorization applies at this waypoint, so the OpenAI API Opportunity Review
+section was installed from the current reusable block in local AGENTS.md.
+Existing LENS-specific guidance and authority remain intact; no API use,
+spending, implementation, or cross-project update follows.
+
+The checkpoint uses an explicit reviewed file list and the existing
+`origin/main`. Its synchronization is complete only after the containing commit
+is pushed and local/tracking/remote alignment is verified; the task closeout
+supplies that commit. App work, setting/HOS candidates, imports, other local
+exports, and scratch files remain outside the checkpoint as listed in v0.7.
+
+## Transmute Scope Clarification Integrated - 2026-11-08
+
+Jamie explicitly approved including physical phase changes and conversion
+between energy forms within provisional Transmute when conversion is the
+practiced activity. Authority: LENS MAIN user message
+`01a1be0d-02ae-7411-9a27-662d2c909f11`. The accompanying request for in-game
+examples expressly preserved adoption.
+
+Integrated into the baseline, terminology, Task map, and core manuscript;
+the [decision record](docs/tests/lens-transmute-enhance-task-boundary-test-v0.1.md#subsequent-transmute-scope-decision---2026-11-08)
+preserves the approval and supersedes the original evaluation's open labels.
+Both scope questions are closed at provisional status. The definition, Access,
+expertise, legitimate overlap, and resolution remain unchanged. Available
+abilities, ordinary processes, or equipment must supply actual means; an
+automatic conversion alone establishes neither Task applicability nor a
+required roll. No new absorption, storage, generation, unrestricted conversion
+permission, numerical rule, app change, setting adoption, or character update
+follows. The separately dispatched playtest refresh concerns direct injury.
+
+## Playtest Direct-Injury Follow-up - Reviewed 2026-11-09
+
+Jamie agreed in LENS MAIN to address the playtest-material mismatch. MAIN sent
+the bounded follow-up to **LENS – Playtest Materials**
+(`01a1794c-1ba3-73d3-9a54-9073bd5f6789`); receipt was verified in turn
+`01a1bdfc-f203-7560-a1b6-5a88e37e628a`. The task completed the refresh on
+November 8. MAIN retrieved its return and completed the bounded integration
+review on November 9; the direct-injury document mismatch is closed.
+
+The assignment updates the affected packet, recovery reference, guide, builders,
+and generated PDFs for the already adopted provisional direct-injury procedure.
+The current v0.4 sheets require changes only where their instructions are
+actually affected. It includes affected-example checks and full visual QA of
+changed PDFs. Baseline, terminology, manuscript, historical tests, app, settings,
+and actual character records remain outside this document-refresh assignment.
+
+MAIN compared the changed instructions and worked allocations with the current
+baseline and terminology. The packet is now 22 pages and the recovery reference
+three pages. Both PDF hashes and all 25 render hashes match the owner's
+[final QA record](tmp/pdfs/playtest-direct-injury-refresh-2026-11-08/final-qa.json).
+MAIN visually checked packet pages 5-7 and all three recovery pages; no layout
+or rule discrepancy was found. The owner recorded all-page inspection, 109
+packet checks, and 317,523 focused arithmetic assertions. The v0.4 blank/Mara
+PDFs and builder match their unchanged hashes and need no regeneration.
+The [current table guide](docs/playtest/README.md) supplies the final outputs.
+This review completes the approved document correction, not balance testing
+or a new adoption. Actual player use remains the next empirical validation.
+
+Jamie's accompanying Transmute question concerns an accepted provisional LENS
+**Task**, not a Domain. Its scope/status reconciliation remains with LENS.
+This routing clarification itself adopted no rule; Jamie's subsequent explicit
+scope approval is integrated in the entry above. No Domain decision or Transmute
+scope change is included in the playtest assignment.
+
 ## Waypoint v0.6 - 2026-11-02
 
 Jamie requested `Establish waypoint.` The [v0.6 checkpoint](waypoints/lens-current-development-waypoint-v0.6.md)
@@ -163,19 +235,19 @@ to immediate work by this review. Higher ranks and temporary Aspect enhancement
 retain their explicit expansion deferrals. Setting-owned lore stays with its
 owning project; only explicitly supplied system-neutral questions return here.
 
-### Latest Transmute Feedback To Reconcile
+### Transmute Scope Feedback - Resolved 2026-11-08
 
 In **LENS system tests**, Jamie's user message
 `01a16b45-47d8-7c43-b3e2-7680dfa75efd` says, "I would see both as viable,"
 in response to the phase-change and energy-conversion comparison. This verifies
 positive user direction on both applications. The task's reply carried them
-forward as viable while calling formal inclusion pending. The baseline,
-terminology, and original evaluation still say these boundaries are unresolved.
-Preserve the exact distinction: viability is endorsed in discussion; formal
-scope integration is not recorded. Main should reconcile the returned decision
-status in that specific integration lane, not classify the applications as
-rejected, silently adopt broader conversion permission, or commission a repeat
-test merely because the written references have not caught up.
+forward as viable while calling formal inclusion pending. Jamie subsequently
+explicitly approved both inclusions in LENS MAIN on 2026-11-08, user message
+`01a1be0d-02ae-7411-9a27-662d2c909f11`. MAIN integrated that scope clarification
+into the baseline, terminology, Task map, and manuscript, preserving Access,
+expertise, overlap, and resolution. Both scope questions are now closed at
+provisional status; the original viability response is not misrepresented as
+the later adoption. No repeat test or Domain decision is needed for this scope.
 
 ### Proposed Playtest Materials Assignment
 
@@ -387,7 +459,8 @@ Task map, and the manuscript, with the subsequent decision recorded in
 `docs/tests/lens-transmute-enhance-task-boundary-test-v0.1.md`.
 That decision preserved Create; the later Create revision above narrows its
 independent reshaping scope. Transmute's social conversion is excluded.
-Physical phase changes and energy-form conversion remain unresolved.
+Physical phase changes and energy-form conversion remained unresolved at that
+time; their subsequent provisional inclusion is recorded on 2026-11-08 above.
 Enhance subsequently received separate provisional approval below. No numerical
 rules, app, character records, or HOS files changed.
 
@@ -401,7 +474,8 @@ Repair, Create, Reconfigure, Direct, and Weaken retain their scopes. Legitimate
 overlap does not create duplicate factors or compulsory constituent-step rolls.
 Enhance does not grant power Access, bonus Effects, or new numerical mechanics.
 Both Task-retention decisions are complete at provisional status; Transmute's
-physical phase changes and energy-form conversion remain unresolved. No app,
+then-open physical phase-change and energy-form questions were subsequently
+resolved by the 2026-11-08 scope adoption above. No app,
 character records, or HOS files changed.
 
 ## Mixed-Compound Eligibility Adopted - 2026-10-20

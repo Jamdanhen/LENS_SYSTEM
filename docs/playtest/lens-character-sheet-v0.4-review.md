@@ -44,8 +44,13 @@ The [current baseline](../system/lens-system-baseline-draft-v0.1.md) and
 Damage/status separation, overflow cancellation, mortal care, conversion, and
 recovery are integrated accepted working rules with provisional D1/D2
 benchmarks. The shared exchange and ordinary Wounded day remain provisional.
-The October 24 removal of overwhelming defeat governs; direct-X purchases are
-unadopted. Optional D5 natural self-stabilization is off in the table packet.
+The October 24 removal of overwhelming defeat governs. Status corrected
+2026-11-08: direct injury was provisionally adopted October 27 and integrated
+October 28; the original review's unadopted label is superseded for that bundle.
+Its five-Effect price, fixed placement order, and shared cancellation priority
+remain provisional; separate called-shot/power-attack candidates remain outside
+adoption. See the [accepted procedure](../tests/lens-direct-wound-purchase-test-v0.1.md#complete-procedure-provisionally-adopted-october-27).
+Optional D5 natural self-stabilization is off in the table packet.
 
 Selected-target strength and surplus expansion are accepted working rules;
 recipient-count bands are provisional. The five-item equipment set is accepted
@@ -81,6 +86,16 @@ points, no Conditions), not this staged aftermath. Neither the desk example nor
 its arithmetic is actual-player evidence.
 
 ## Verification and remaining presentation question
+
+Direct-injury follow-up, 2026-11-08: both existing v0.4 PDFs and their builder
+were checked and retained unchanged. The Expression's allocation/spending field
+can record committed ordinary/direct amounts; the damage boxes and ledger
+already support Xs, asterisks, separate statuses, and actual recovery. Neither
+PDF contains the stale unadopted claim or an ordinary-only cancellation rule.
+Use packet section 4 for the full sequence and note intermediate cancellation
+on the Expression's existing allocation space. The filled rescue is unaffected;
+its later three ordinary slashes do not become a direct-injury example. No new
+sheet layout or regeneration is required for this correction.
 
 Builder validation checks all character totals, parent caps, training funding,
 boost accounting, raw/resolved Expressions, required labels, module order, page

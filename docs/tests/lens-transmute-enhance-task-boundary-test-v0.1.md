@@ -10,10 +10,11 @@ Jamie explicitly approved provisional LENS retention on 2026-10-21:
 
 > Transmute: Change an existing subject into a different form or material nature.
 
-The approval integrates the tested scope and counterexamples, preserves existing
-Create applications, excludes social conversion, and leaves physical phase
-changes and energy-form conversion unresolved. That approval did not adopt
-Enhance or either recommended edge-case inclusion; Enhance was subsequently
+The October 21 approval integrated the tested scope and counterexamples,
+preserved existing Create applications, excluded social conversion, and left
+physical phase changes and energy-form conversion unresolved at that time.
+The November 8 scope decision below subsequently resolves both. That original
+approval did not adopt Enhance or either recommended edge-case inclusion; Enhance was subsequently
 accepted in its own decision below. The baseline, terminology, Task map,
 and manuscript now reflect Transmute's accepted provisional status. Earlier
 references below to its pending retention describe the original evaluation,
@@ -33,8 +34,9 @@ accepted provisional status. Restoration alone is not enhancement; genuine
 upgrades may overlap restoration, fabrication, or reconfiguration. Earlier
 candidate labels and recommendations below retain the original evaluation
 history, not a pending retention decision for either Task. Transmute's physical
-phase-change and energy-form boundaries remain unresolved. No prices, formulas,
-action rules, app, character records, or HOS files changed.
+phase-change and energy-form boundaries were still unresolved at that stage;
+the November 8 scope decision below governs their subsequent inclusion. No
+prices, formulas, action rules, app, character records, or HOS files changed.
 
 ## Later Create Revision
 
@@ -47,6 +49,39 @@ point. Generic armor/tool alteration needs actual constructive work, not merely
 changed shape. Transmute and Enhance retain their definitions and status.
 See the Task map's Create Scope Revision for verified decision provenance and
 the baseline's Create Task Definition for the current scope.
+
+## Subsequent Transmute Scope Decision - 2026-11-08
+
+Jamie explicitly approved both remaining applications at provisional status
+in LENS MAIN (`01a1762e-aaf6-7792-86f4-d4daa10b31c4`), user message
+`01a1be0d-02ae-7411-9a27-662d2c909f11`:
+
+> APPROVE: Include physical phase changes and conversion between energy forms within provisional Transmute when conversion is the practiced activity, preserving existing Access, expertise, overlap, and resolution rules.
+
+The requested output was integration into the governing LENS references and
+closure of both open scope questions. Jamie's accompanying question explicitly
+preserved adoption and asked where the applications would occur in play.
+
+The definition remains "Change an existing subject into a different form or
+material nature." Available abilities, ordinary processes, or equipment must
+actually support the conversion; Task training grants no additional Access.
+An available freezing ability or a permitted ability converting an existing
+electrical input into light illustrates the applications without adopting a
+particular Domain's powers. Conversion through machinery is not excluded:
+actual practiced conversion can overlap Operate, while merely switching on an
+automatic converter or leaving water in a freezer does not establish that
+contribution. No roll is required merely because conversion occurs.
+
+Preserve applicable expertise, legitimate overlap without duplicate factors,
+and existing resolution. No new absorption, storage, generation, unrestricted
+conversion permission, numerical rule, compulsory extra roll, or character
+conversion follows. Social conversion remains excluded. The baseline,
+terminology, Task map, and manuscript now reflect the inclusion; NEXT_STEPS.md
+closes the two scope questions. No app or setting files are changed.
+
+The original evaluation below retains its test-time recommendations and open
+labels as history. They no longer describe either application's current status;
+no repeat test or reapproval of Transmute's original retention is required.
 
 ## Finding
 

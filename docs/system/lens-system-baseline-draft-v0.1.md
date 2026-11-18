@@ -1505,8 +1505,24 @@ Genuine conversion may overlap Create, Reconfigure, or Weaken when the actual
 practice supports them. Count the same contribution once; preserve existing
 compound eligibility, action accounting, and the shared Effect budget. Social
 conversion of beliefs, allegiance, relationships, or institutions is excluded.
-Physical phase changes and energy-form conversion remain unresolved, not
-implicitly included or rejected. Enhance is separately retained below.
+
+Scope clarification accepted provisionally, 2026-11-08: physical phase changes
+and conversion between energy forms are included when conversion is the
+practiced activity. The existing definition is unchanged. Turning water into
+ice through an available ability, or converting an available electrical input
+into light through permitted means, can qualify. The actual Access, means,
+subject/input, and applicable expertise must support the attempted conversion;
+the Task supplies no additional absorption, storage, generation, or unrestricted
+conversion permission.
+
+Conversion can be practiced through ordinary processes, equipment, or available
+extraordinary abilities. Using equipment does not exclude Transmute: actively
+managing conversion through controls can legitimately overlap Operate. Merely
+switching on an automatic converter or leaving water in a freezer does not,
+by itself, establish practiced conversion. Routine automatic use requires no
+roll merely because conversion occurs; existing resolution rules still govern.
+No duplicate Task factor or compulsory constituent-step roll follows. Enhance
+is separately retained below.
 
 This retention changes no formula, price, rank, Difficulty, Access permission,
 or existing character record. Tested scope and counterexamples:

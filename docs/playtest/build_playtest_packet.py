@@ -70,7 +70,7 @@ def footer(c, doc):
     c.line(MARGIN, 35, WIDTH - MARGIN, 35)
     c.setFillColor(INK)
     c.setFont("Helvetica", 8)
-    c.drawString(MARGIN, 23, "LENS / First Playable Packet / v0.1 / 2026-10-26")
+    c.drawString(MARGIN, 23, "LENS / First Playable Packet / v0.1 / 2026-11-08")
     c.drawRightString(WIDTH - MARGIN, 23, str(doc.page))
     c.restoreState()
 
@@ -364,6 +364,26 @@ def check_math():
     check("zero cancellation leaves seven slashes three Xs", (10 - 3, 3), (7, 3))
     check("supported two-X exchange preserves three inflicted Xs", (7 - 5, 3 + 2), (2, 5))
     check("same exchange reaches Load7", (7 - 5) + (3 + 2), 7)
+    # Printed mixed fixture: eight slashes, ordinary four/direct seven, D1 three.
+    mixed_fill = min(4, 10 - 8)
+    mixed_overflow = 4 - mixed_fill
+    cancel_ordinary = min(3, mixed_overflow)
+    cancel_direct = min(7, 3 - cancel_ordinary)
+    direct_left = 7 - cancel_direct
+    purchases, remainder = divmod(direct_left, 5)
+    check("mixed ordinary fill", mixed_fill, 2)
+    check("mixed overflow before cancellation", mixed_overflow, 2)
+    check("mixed ordinary cancellation first", cancel_ordinary, 2)
+    check("mixed unused cancellation to direct", cancel_direct, 1)
+    check("mixed cancellation used once", cancel_ordinary + cancel_direct, 3)
+    check("mixed surviving direct", direct_left, 6)
+    check("mixed purchased placements", purchases, 1)
+    check("mixed discarded direct remainder", remainder, 1)
+    check("mixed final slashes and Xs", (8 + mixed_fill - purchases, purchases), (9, 1))
+    check("failed direct six minus three has no purchase", max(0, 6 - 3) // 5, 0)
+    check("ten direct buys two placements at every tier", 10 // 5, 2)
+    check("no overflow and direct four needs no roll", 0 > 0 or 4 >= 5, False)
+    check("no overflow and direct five needs shared roll", 0 > 0 or 5 >= 5, True)
     for removed, xs, total in [(2, 1, 9), (5, 2, 7), (8, 3, 5)]:
         check(f"exchange {xs} lasting Xs", 10 - removed + xs, total)
     check("early exchange one X at eight", 8 - 2 + 1, 7)
@@ -421,7 +441,7 @@ def main():
     checks = check_math()
     packet = packet_pdf()
     sheet = None if args.packet_only else sheet_pdf()
-    targets = [(packet, 21)]
+    targets = [(packet, 22)]
     if sheet:
         targets.append((sheet, 5))
     page_counts = {}
@@ -444,10 +464,14 @@ def main():
             text = " ".join(" ".join(p.extract_text().split()) for p in reader.pages)
             for required in ["Damage and Mortal Danger", "Emergency Care", "Selected Recipients",
                              "Equipment and Scale", "Combined Load", "five-round", "permanent removal",
-                             "floor(U x E / 5)", "Direct-X purchases remain unadopted"]:
+                             "floor(U x E / 5)", "Direct and Mixed Injury",
+                             "Complete procedure provisionally adopted October 27",
+                             "Cancel ordinary overflow FIRST", "every full FIVE surviving direct Effects",
+                             "no fallback, reassignment, or banking", "nine slashes and one X"]:
                 assert required in text, required
             for stale in ["Death thresholds", "Death, universal rest", "does not regenerate the older PDF",
-                          "overwhelming threshold", "below overwhelming discard"]:
+                          "overwhelming threshold", "below overwhelming discard",
+                          "Direct-X purchases remain unadopted", "Direct-X purchases are not part"]:
                 assert stale not in text, stale
         with pdfplumber.open(path) as pdf:
             for index, page in enumerate(pdf.pages, 1):

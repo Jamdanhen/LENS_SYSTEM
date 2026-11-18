@@ -195,8 +195,14 @@ requires them; training grants no power permission.
 Create retains cooking and wood-to-chair creation, with shaping as part of making.
 A changed result alone does not add Transmute. Preserve legitimate overlap
 without duplicate factors or compulsory extra rolls for integrated steps.
-Tanning is not an accepted exemplar. Social conversion is excluded; physical
-phase changes and energy-form conversion remain unresolved.
+Tanning is not an accepted exemplar. Social conversion is excluded.
+Scope clarification accepted provisionally, 2026-11-08: physical phase changes
+and conversion between energy forms are included when conversion is the
+practiced activity. Ordinary processes, equipment, or available extraordinary
+abilities can supply the actual means. Practiced conversion through controls
+can overlap Operate; an automatic machine's conversion alone does not establish
+Transmute or require a roll. No additional absorption, storage, generation,
+unrestricted conversion permission, or change to existing resolution follows.
 See the baseline's Transmute Task Definition and
 `../tests/lens-transmute-enhance-task-boundary-test-v0.1.md`.
 

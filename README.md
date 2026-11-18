@@ -139,20 +139,20 @@ affirmed decisions. See `NEXT_STEPS.md` for the reconciliation and live boundari
 Current waypoint:
 
 ```text
-waypoints\lens-current-development-waypoint-v0.6.md
+waypoints\lens-current-development-waypoint-v0.7.md
 ```
 
 First playable packet and companion records:
 
-[Playtest package](docs/playtest/README.md), including the completed October 26
-packet, recovery aid, v0.4 sheets, two costed rank builds, the River Archive
-scenario, and app-facing data requirements. The table outputs predate the
-October 27 provisional direct-injury adoption, integrated into the baseline,
-terminology, and manuscript on October 28. Their dependent refresh remains
-with LENS – Playtest Materials; current rules authority takes precedence.
-The [v0.6 waypoint](waypoints/lens-current-development-waypoint-v0.6.md)
-records the preserved outputs, task layout, and unfinished work. Actual table
-feedback is still needed; the separate app prototype retains its own scope.
+[Playtest package](docs/playtest/README.md), including the November 8 packet
+and recovery-aid refresh, unchanged October 26 v0.4 sheets, two costed rank
+builds, and the River Archive scenario. LENS MAIN reviewed the direct-injury
+correction on November 9; that document mismatch is closed. Current baseline
+and terminology remain the rules authority. The [v0.7 waypoint](waypoints/lens-current-development-waypoint-v0.7.md)
+preserves the accepted provisional Transmute scope clarification, corrected
+table materials, current guidance, and unfinished work. Actual table feedback
+is still needed. App-facing requirements and the separate app prototype retain
+their own update and implementation scope.
 
 Current Derived Attribute research record:
 

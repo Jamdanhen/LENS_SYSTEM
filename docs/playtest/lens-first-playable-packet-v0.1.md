@@ -1,6 +1,6 @@
 # LENS / First Playable Packet
 
-Version 0.1, revised 2026-10-26 | Current working-core playtest, not a final rulebook
+Version 0.1, revised 2026-11-08 | Current working-core playtest, not a final rulebook
 
 ## A Story at the Table
 
@@ -17,7 +17,7 @@ This packet is for one GM and two players, approximately 60-90 minutes. Use the 
 
 ## Authority and Status
 
-Authority: the current system baseline and terminology reference. This refresh includes the integrated accepted working damage/recovery and selected-target procedures. D1 survival/recovery, D2 stabilization, recipient-count bands, the five-item equipment set, carrying, Accepted Consequences, and ordinary wound timing retain their working/provisional status. The tenfold Scale model is working; final target-unit Wound flooring is settled. Overwhelming defeat and its separate exchange prohibition were removed. Direct-X purchases remain unadopted. This packet adds no mechanics or final calibration.
+Authority: the current system baseline and terminology reference. This refresh includes the accepted working damage/recovery and selected-target procedures, plus direct injury provisionally adopted October 27 and integrated October 28. Its five-Effect price, placement order, and shared cancellation remain provisional. D1 survival/recovery, D2 stabilization, recipient-count bands, equipment, carrying, Accepted Consequences, and ordinary wound timing retain their working/provisional status. The tenfold Scale model is working; final target-unit Wound flooring is settled. Overwhelming defeat and its separate exchange prohibition were removed. This packet adds no mechanics or final calibration.
 
 The scenario's people, equipment, stakes, and Difficulty assignments are new playtest fixtures. They are not universal valuations or a new Campaign Profile. The two characters demonstrate protected ordinary construction, not the only sensible allocation or a claim of encounter balance.
 
@@ -171,17 +171,19 @@ Empty damage boxes S = 10 - damage occupancy
 
 Combined Load determines Function and can exceed ten. Only damage occupancy determines damaging overflow. Framework retains its existing Condition accounting; this procedure does not give it a mortal-damage column.
 
-## Resolve Incoming Damage in Order
+## Resolve Ordinary Damage in Order
+
+For ordinary damage alone, use these steps. For direct or mixed damage, use the next page instead, with ONE shared survival result for the whole application.
 
 1. Finish opposition, matching protection, eligible replacement, and Scale comparison once. Let H be the surviving whole damage amount in target units. Do not apply armor or Scale again here.
 
-2. Fill up to S empty Physical/Mental damage boxes with ordinary slashes. Only `max(0, H - S)` faces survival cancellation. With no overflow, there is no extra roll.
+2. Fill up to S empty Physical/Mental damage boxes with ordinary slashes. Only `max(0, H - S)` faces survival cancellation. For ordinary damage alone, no overflow means no extra roll.
 
 3. Against overflow, make ONE provisional D1 survival Expression at full applicable capability: normally Might + Resilience or Psyche + Resolve, with genuinely applicable training and Lenses. A specific Mental Condition may support another appropriate parent-paired route. Damage-track Function loss does not reduce this roll. Each successful Effect cancels one overflow Effect, without removing the slashes just filled.
 
 4. Spend each remaining overflow Effect once: change a slash to X; when no eligible slashes remain, change an X to `*`. New Xs may deepen during the same event. Do not roll again at a severity boundary. Check the permanent-removal endpoint immediately.
 
-5. If the endpoint has not occurred, allow any supported unused Accepted Consequence before finalizing ordinary functional defeat. Preserve every inflicted X and asterisk. Then apply any affected mortal countdown and care procedure. Hit size supplies no separate cutoff or exchange prohibition. Direct-X purchases are not part of this procedure.
+5. If the endpoint has not occurred, allow any supported unused Accepted Consequence before finalizing ordinary functional defeat. Preserve every inflicted X and asterisk. Then apply any affected mortal countdown and care procedure. Hit size supplies no separate cutoff or exchange prohibition.
 
 ## Mortal Countdown and Endpoint
 
@@ -192,11 +194,44 @@ New damage adding mortal severity replaces the affected countdown with five fres
 TEN COMBINED Physical/Mental asterisks immediately cause permanent removal from the story under the established fiction, including death where supported. No fresh countdown or unfinished treatment grants grace. Ordinary defeat is not this endpoint; Framework is excluded. Recovery or a later exchange cannot reverse it.
 
 <!-- PAGE -->
+# 4 continued / Direct and Mixed Injury
+
+## One Application, One Shared Cancellation
+
+Complete procedure provisionally adopted October 27. It applies to one permitted damaging application to ONE Physical or Mental column. Declare the actual injury and means; preserve Access, execution Difficulty, actions, and scope. No automatic Difficulty surcharge applies. An X alone grants no arbitrary disabling or lethal Condition.
+
+1. Resolve opposition, matching protection, eligible replacement, and Scale comparison ONCE. Before survival cancellation, commit surviving whole target-unit Effects between ordinary and direct injury. Use each Effect once, within the declaration; do not change allocations afterward.
+
+2. Fill empty damage boxes from the ordinary allocation. Only its excess is ordinary overflow. Direct Effects do not fill ordinary slashes.
+
+3. Use at most ONE full-capability D1 survival Expression, with the preceding page's applicable routes and narrow Function exemption. Cancel ordinary overflow FIRST, then spend only unused cancellation against direct Effects, one for one. Do not cancel slashes just filled or reuse the whole result. With no overflow and fewer than five direct Effects, no survival roll is needed.
+
+4. Resolve surviving ordinary overflow first: each Effect deepens a slash to X, otherwise X to asterisk. Then every full FIVE surviving direct Effects buys one placement below. Keep that price at every tier. Discard remainders: no fallback, reassignment, or banking.
+
+| Current state for each direct purchase | Placement |
+| --- | --- |
+| An empty damage box remains | Empty box to X |
+| No empty box; an eligible slash remains | Slash to X |
+| No empty box or eligible slash; an X remains | X to asterisk |
+
+5. Stop immediately at ten combined Physical/Mental asterisks, even during ordinary escalation or before further purchases. Otherwise finish ALL injury before any eligible shared exchange, then finalize ordinary defeat and apply mortal care. Preserve all inflicted lasting marks and separate statuses. No extra attack, target, locus, defense, protection, Scale conversion, or survival roll follows.
+
+## Worked Allocations
+
+All amounts are past protection and Scale; results precede any exchange.
+
+- Eight slashes; ordinary four, direct seven, cancellation three: two ordinary fill and two overflow. Cancel both overflow, then one direct. Six direct remain: five deepen one slash; discard one. Result: nine slashes and one X.
+- Six direct minus three cancellation leaves three: no mark, temporary fallback, or new-severity reset, even at ten Xs. Separately allocated ordinary damage still remains.
+- Nine Xs and one empty box; direct ten, cancellation zero: buy the tenth X, then deepen one. Result: nine Xs and one asterisk. Each placement costs five.
+
+Purchased injuries retain their actual lasting-recovery requirements. Ten Xs starts the column's countdown; new mortal severity resets it and care readiness. Suitable continuous care still holds natural deterioration; new injury alone is not an interruption. Failed purchases reset nothing. See section 5.
+
+<!-- PAGE -->
 # 4 continued / Consequences and Return
 
 ## One Shared Exchange per Continuous Struggle
 
-The Character may accept one supported exchange at any time during the struggle, including before functional loss. This allowance is shared across Physical, Mental, and Framework. Its cost is lasting Xs PLUS an agreed debilitating Condition with actual restrictions, recovery requirements, and approximate timing. Xs alone are not the price.
+The Character may accept one supported exchange at any time during the struggle, including before functional loss. During incoming harm, complete all ordinary and direct injury first. This allowance is shared across Physical, Mental, and Framework. Its cost is lasting Xs PLUS an agreed debilitating Condition with actual restrictions, recovery requirements, and approximate timing. Xs alone are not the price.
 
 | Improvement in general Function | New Xs | Combined Load from lost Function |
 | --- | --- | --- |
@@ -378,7 +413,7 @@ Working magnitude scope is 1-50, with higher extensions available. Each step mul
 
 Compare matching impact, active opposition, and mitigation in one common denomination. Preserve full precision through subtraction, convert the remainder once into target units, then floor final Wounds. A remainder of 0.73 target units gives zero; 0.73 Scale-2 units against Scale 1 gives 7.3, floored to seven. No banked fractions or minimum-one harm. A matching block fixture does not establish magnitude weighting for every dodge.
 
-Those whole target-unit Wounds are incoming H for section 4, not automatic lasting Xs. Do not apply armor or Scale a second time during injury accounting.
+Those whole target-unit Wounds supply section 4's ordinary/direct allocation budget, not automatic lasting Xs. Do not apply armor or Scale again during injury accounting.
 
 ## Count All Carried Weight
 
@@ -665,7 +700,7 @@ An attack's travel need not be rolled separately. A successful area declaration 
 
 ## A Short Feedback Record
 
-Record at most six representative actual resolutions, not every incidental action. For damage/recovery, note damage occupancy, separate statuses, exchange use, actual care timing, and any return. If selected coverage or equipment is used, record recipients/expansion, personal versus whole-effect defense, coverage, hands, and total carried burden. Do not force these situations just to test a rule. Include the intention, complete applicable layers, Difficulty components, context sources, Function, raw and Final Ratings, dice sequence, Effects, opposition, allocations, and consequence. Time one or two assemblies rather than interrupting every scene with a stopwatch.
+Record at most six representative actual resolutions. For damage/recovery, note occupancy, separate statuses, exchange use, care timing, and return. For direct injury, include committed ordinary/direct allocations, shared cancellation, placements, and discarded remainder. For selected coverage/equipment, include recipients/expansion, defense scope, coverage, hands, and total carried burden. Do not force test situations. Include intention, applicable layers, Difficulty components, context, Function, raw/Final Ratings, dice, Effects, opposition, allocations, and outcome. Time one or two assemblies.
 
 Ask each player for: one choice the system supported; one moment they could not tell what to do; one time a number felt inconsistent with the fiction. Ask the GM what required a lookup or unsupported assumption. Separate an unclear explanation, an incorrect calculation, an unresolved value, and a disliked but correctly applied rule.
 
@@ -707,17 +742,17 @@ Choose one demonstrated obstacle to smooth play and its evidence: revise the pac
 | Surplus scope | Area/distance/time: 20% of original declaration per extra Effect. | Noncompounding; no universal growth ceiling or automatic repeated harm. |
 | Scale / equipment | Working tenfold Scale 1-50; target-unit Wound flooring settled. Five-item set provisional. | No automatic x1.6 bonus, universal catalogue, prices, or final classifications. |
 | Movement | Ordinary ground control 6 / 12 units and stated D2 push. | Flight and vehicle baselines are not inferred. |
-| Damage / recovery | Accepted working sequence, endpoint, care, conversion, and shared exchange. | D1/D2 and wound timing provisional; no Framework mortality, universal rest interruption, or per-X schedule. |
+| Damage / recovery | Accepted working sequence; direct/mixed injury provisionally adopted October 27. | Five-Effect price, placement, cancellation priority, D1/D2, and wound timing provisional; no Framework mortality or per-X schedule. |
 | Selected recipients | Full strength and original-ceiling expansion accepted; count ladder provisional. | No duplicate area charge or beyond-D10 procedure. |
 | Carrying | Provisional proportional model and same-load exemption. | Other forms, aids, and exceptional Scale calibration remain open. |
 | Starting provisions | Benefits framework adopted; catalogue prices provisional. | Species balancing deferred; no universal HOLT grant or fixture award. |
 
-Rank 10 is the core ceiling; higher ranks are deferred to an optional expansion. Three-or-more-component single-Source and unequal-Scale compounds, non-harm valuations, extreme limitation discounts, legacy conversion, and deferred Aspect extensions remain open. The two-component full-Expression mean is adopted. Direct-X purchases remain unadopted; overwhelming defeat is removed.
+Rank 10 is the core ceiling; higher ranks are deferred to an optional expansion. Three-or-more-component single-Source and unequal-Scale compounds, non-harm valuations, extreme limitation discounts, legacy conversion, and deferred Aspect extensions remain open. The two-component full-Expression mean is adopted. Separate called-shot/power-attack candidates remain unadopted; overwhelming defeat is removed.
 
 ## Companion Artifacts and Source Trail
 
 Table set, printable v0.4 sheets, recovery aid, and decision links: `docs/playtest/README.md`. The staged Mara example is a reference, not the scenario's starting state. Earlier sheets are retained.
 
-Authority: `docs/system/lens-system-baseline-draft-v0.1.md` and `docs/system/lens-terminology-quick-reference-v0.1.md`. Damage/recovery: `docs/tests/lens-emergency-stabilization-d2-test-v0.1.md`, current accepted sections and October 24 correction. Selected targets: `docs/tests/lens-selected-target-coverage-test-v0.1.md`. Equipment: `docs/tests/lens-equipment-protection-table-card-2026-10-14-v0.1.md`.
+Authority: `docs/system/lens-system-baseline-draft-v0.1.md` and `docs/system/lens-terminology-quick-reference-v0.1.md`. Damage/recovery: `docs/tests/lens-emergency-stabilization-d2-test-v0.1.md`, current accepted sections and October 24 correction. Direct injury: `docs/tests/lens-direct-wound-purchase-test-v0.1.md`, Complete procedure provisionally adopted October 27. Selected targets: `docs/tests/lens-selected-target-coverage-test-v0.1.md`. Equipment: `docs/tests/lens-equipment-protection-table-card-2026-10-14-v0.1.md`.
 
 Scale results: `docs/handoffs/lens-scale-complete-results-2026-10-11-v0.1.md`. Its three-second area-travel comparison is not ordinary movement. Historical proposals do not override later decisions. Tasks remain an open catalogue; no app implementation or character migration follows from this packet.

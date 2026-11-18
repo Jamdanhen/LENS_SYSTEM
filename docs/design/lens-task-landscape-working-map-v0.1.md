@@ -148,7 +148,7 @@ rename or resolve the broader noun/verb presentation question.
 | Withstand | Preserve function or intended purpose through punishment or adverse pressure. | Accepted; provisional |
 | Weaken | Deliberately reduce the integrity, strength, or functional capacity of something. | Accepted; provisional; further testing as needed |
 | Create | Produce a work by forming, assembling, or composing materials, components, or ideas. | Accepted; provisional scope revised 2026-10-21 |
-| Transmute | Change an existing subject into a different form or material nature. | Accepted; provisional, 2026-10-21 |
+| Transmute | Change an existing subject into a different form or material nature. | Accepted; provisional, 2026-10-21; scope clarified 2026-11-08 |
 | Enhance | Deliberately improve an existing subject's capability or useful qualities. | Accepted; provisional, 2026-10-21 |
 | Repair | Correct faults or damage in equipment, structures, or mechanisms to restore intended function. | Direction |
 | Reconfigure | Change existing connections, settings, or component arrangements to alter how something operates. | Accepted; provisional |
@@ -213,8 +213,15 @@ example, not an accepted Transmute exemplar. Illusory stone appearance,
 unchanged-subject direction, and configuration changes do not establish
 material conversion merely by changing a result. Genuine practiced conversion
 can overlap other Tasks without duplicate credit or extra constituent-step
-rolls. Social conversion is excluded. Physical phase changes and energy-form
-conversion remain unresolved. Enhance is separately retained below.
+rolls. Social conversion is excluded. On 2026-11-08, Jamie explicitly included
+physical phase changes and conversion between energy forms in the provisional
+scope when conversion is the practiced activity. This closes both former scope
+questions without changing the definition, Access, expertise, or resolution.
+Equipment and extraordinary abilities can supply the actual means; practiced
+conversion through controls can overlap Operate, while automatic conversion
+alone establishes neither Transmute applicability nor a required roll. No
+additional absorption, storage, generation, or unrestricted conversion
+permission follows. Enhance is separately retained below.
 
 The source evaluation and later decision are recorded in
 `../tests/lens-transmute-enhance-task-boundary-test-v0.1.md`; the current
@@ -248,7 +255,7 @@ rolls or purchases for constituent steps, new formula, Effect grant, permission,
 price, rank, or action rule follows. See the baseline's Enhance Task Definition
 and `../tests/lens-transmute-enhance-task-boundary-test-v0.1.md` for the tested
 boundaries and subsequent acceptance. Transmute's phase-change and energy-form
-questions remain unresolved.
+questions were subsequently resolved at provisional status on 2026-11-08 above.
 
 ### Weaken Retention
 

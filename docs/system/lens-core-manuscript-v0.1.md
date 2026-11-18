@@ -288,8 +288,23 @@ nor automatic success.
 Changing a result is not enough by itself. Cooking a dish and shaping wood into
 a chair remain Create because making carries those activities. Legitimate
 overlap does not add another factor or require a separate roll for every step.
-Transmute excludes social conversion. Physical phase changes and energy-form
-conversion remain unresolved. See the [accepted provisional scope](lens-system-baseline-draft-v0.1.md#transmute-task-definition).
+Transmute excludes social conversion. Its provisional scope includes physical
+phase changes and conversion between energy forms when conversion is the
+practiced activity, as clarified on 2026-11-08.
+
+For example, a character with an established freezing ability can practice
+turning water into ice; a character with an established energy-conversion
+ability can practice turning an available electrical input into light. Their
+abilities supply the means. Transmute represents applicable training in
+performing the conversion, without granting either ability or further powers
+such as absorption, storage, or generation.
+
+Equipment can also supply the means. Actively managing a difficult conversion
+through its controls can overlap Operate, without duplicate credit or a
+compulsory extra roll. Simply putting water in an automatic freezer and leaving
+it to freeze does not establish a practiced Transmute contribution. Neither a
+phase change nor the use of an extraordinary ability automatically requires a
+roll; existing resolution rules govern. See the [accepted provisional scope](lens-system-baseline-draft-v0.1.md#transmute-task-definition).
 
 **Enhance is provisional:** Deliberately improve an existing subject's capability
 or useful qualities. Tempering an existing blade for better performance,

@@ -37,6 +37,27 @@ Inherited defaults include:
 
 Local project guidance controls when it is more specific.
 
+## OpenAI API Opportunity Review
+
+When a requested feature could benefit from the OpenAI API, explain the
+practical benefit, estimate its cost against Jamie's monthly API credits,
+and flag it before implementation. Do not create work merely to consume credits.
+
+Apply this to concrete requested features and active project needs, not
+speculative work or a standing search for ways to spend credits. Check current
+benefit eligibility, remaining credits when available, and current official
+pricing at the time of the proposal. Do not assume a fixed allowance, continued
+eligibility, or that an app subscription includes API usage. If account details
+are unavailable, say so and make the estimate conditional rather than inventing
+a balance. State usage assumptions and distinguish estimated gross cost from
+any verified eligible credit coverage.
+
+This is an opportunity-identification and explanation rule only. It does not
+authorize API activation, spending, purchase of credits, credential changes,
+data transmission, or API implementation. Obtain explicit approval for the
+proposed implementation and cost boundary before proceeding. Preserve local
+authority, privacy requirements, and overrides.
+
 ## Main Organization Task
 
 Adopted by Jamie on 2026-10-12; main-task designation updated by Jamie on
@@ -212,6 +233,7 @@ Known waypoints:
 - `lens-current-development-waypoint-v0.4.md`
 - `lens-current-development-waypoint-v0.5.md`
 - `lens-current-development-waypoint-v0.6.md`
+- `lens-current-development-waypoint-v0.7.md`
 
 When the user says `establish waypoint` or `create a waypoint`, follow the
 Crucible Registry Project Waypoint Synchronization Rule and do not stop at local
@@ -351,7 +373,7 @@ The x1.6 math record remains historical research, not the current magnitude ladd
 Current active development waypoint:
 
 ```text
-C:\LENS-System\waypoints\lens-current-development-waypoint-v0.6.md
+C:\LENS-System\waypoints\lens-current-development-waypoint-v0.7.md
 ```
 
 Retained 2026-09-20: foundations remain parent-paired. Mixed Attribute-Derived
@@ -360,13 +382,14 @@ flexibility is preserved. Do not resume the mixed-foundation Function follow-up
 without new user direction. The baseline and terminology also retain the
 working D1-D10 Difficulty titles without changing the curve or Access rules.
 
-First playable packet: `docs/playtest/README.md`, with the completed October 26
-packet, recovery reference, and v0.4 sheet/Mara PDFs under `output/pdf/`.
-Earlier sheet drafts and app-facing requirements remain available. These table
-outputs predate the October 27 direct-injury adoption; their dependent refresh
-remains with LENS – Playtest Materials. Current baseline and terminology govern.
-Actual table use remains the next empirical validation. Do not infer app
-implementation authorization or new core values from scenario fixtures.
+First playable packet: `docs/playtest/README.md`, with the November 8
+direct-injury refresh of the packet and recovery reference, plus the unchanged
+October 26 v0.4 sheet/Mara PDFs under `output/pdf/`. LENS MAIN reviewed the
+returned correction on November 9; the direct-injury document mismatch is
+closed. Earlier sheet drafts and app-facing requirements remain available.
+Current baseline and terminology govern. Actual table use remains the next
+empirical validation. Do not infer app implementation authorization or new
+core values from scenario fixtures.
 
 Approved 2026-09-25: proportional encumbrance is a provisional playtest rule.
 Q = Might + Strength; 20Q lb unencumbered, Q lb per encumbrance level, 30Q lb

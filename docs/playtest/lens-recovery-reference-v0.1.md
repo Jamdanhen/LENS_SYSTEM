@@ -1,8 +1,8 @@
 # LENS / Recovery Reference
 
-Table aid | v0.1 refreshed 2026-10-26 | Ordinary ten-Capacity playtest
+Table aid | v0.1 refreshed 2026-11-08 | Ordinary ten-Capacity playtest
 
-Accepted working damage/recovery and shared consequence rules. D1 recovery, D2 stabilization, ordinary wound timing, and the exchange remain working/provisional. The system baseline and terminology govern. Examples are accounting fixtures, not actual-player evidence or new Condition packages.
+Accepted working damage/recovery and shared consequence rules, including direct injury provisionally adopted October 27. D1 recovery, D2 stabilization, ordinary wound timing, and the exchange remain working/provisional. The baseline and terminology govern. Examples are accounting fixtures, not actual-player evidence or new Condition packages.
 
 ## Start with the Cause
 
@@ -32,7 +32,7 @@ Full suitable rest meets the Character's restorative needs without continuing ci
 
 Routine recovery stays automatic. Ordinary temporary or lasting recovery uses provisional D1 WHEN uncertain, with normal Function and context. Declare stabilization, removal, conversion, or Access restoration and the actual interval. A roll does not make a lengthy method instantaneous. Success supplies one matching Effect plus one per complete ten points of positive Margin.
 
-Each allocated removal Effect clears one eligible temporary level. Lasting recovery success completes the declared treatment step; Xs clear only when that result and the Condition's requirements support removal. Surplus cannot bypass care, time, or materials, or automatically clear a column. No compulsory X-to-slash stage is added. Ordinary failure does not inherit emergency care's worsening event.
+Each allocated removal Effect clears one eligible temporary level. Lasting recovery success completes the declared treatment step; Xs, including purchased direct injuries, clear only when that result and the actual requirements support removal. Surplus cannot bypass care, time, or materials, or automatically clear a column. No compulsory X-to-slash stage is added. Ordinary failure does not inherit emergency care's worsening event.
 
 <!-- PAGE -->
 # Recovery / Mortal Danger and Care
@@ -41,7 +41,7 @@ Each allocated removal Effect clears one eligible temporary level. Lasting recov
 
 Ten injury Xs in ONE Physical or Mental column starts its five-round (15-second) countdown. Ten Xs split between columns do not trigger either clock. Each completed untreated interval changes one X to an asterisk and starts the next. A running clock does not stop when an X deepens. The two columns' countdowns are independent.
 
-New damage adding mortal severity replaces the affected countdown with five fresh rounds, active or previously stabilized. Fully cancelled damage does not reset it. TEN COMBINED Physical/Mental asterisks immediately cause permanent removal from the story under the established fiction, including death where supported. No fresh clock or unfinished treatment grants grace. Framework is excluded; ordinary functional defeat is not this endpoint.
+New damage adding mortal severity replaces the affected countdown with five fresh rounds, active or previously stabilized. Fully cancelled damage or a failed direct purchase adds no severity and resets nothing. TEN COMBINED Physical/Mental asterisks immediately cause permanent removal from the story under the established fiction, including death where supported. No fresh clock or unfinished treatment grants grace. Framework is excluded; ordinary functional defeat is not this endpoint.
 
 ## Suitable Continuous Care
 
@@ -72,11 +72,11 @@ Rapid healing follows the same order: stabilize active deterioration, convert as
 
 ## One Shared Accepted Consequence
 
-One supported exchange per Character per continuous struggle, SHARED across Physical, Mental, and Framework. It may occur at any time before resolved defeat, including early. During incoming Physical/Mental damage, first fill empty damage boxes, cancel overflow once at full-capability D1, and escalate surviving overflow from slashes to Xs to asterisks. Preserve all lasting marks before considering an exchange. No separate hit-size cutoff applies; direct-X purchases remain unadopted.
+One supported exchange per Character per continuous struggle, SHARED across Physical, Mental, and Framework. It may occur before resolved defeat, including early. For one permitted damaging application to ONE Physical or Mental column, resolve opposition, matching protection, eligible replacement, and Scale once; commit whole target-unit ordinary/direct allocations before survival cancellation. Fill ordinary boxes, then use at most one full-capability D1 result against overflow FIRST and direct Effects second. No overflow and fewer than five direct Effects needs no roll. Resolve surviving ordinary escalation first; each full FIVE surviving direct Effects then buys empty-to-X, otherwise slash-to-X, otherwise X-to-asterisk. Discard remainders without fallback, reassignment, or banking. Finish all injury before an eligible exchange; preserve every lasting mark and separate status. Stop immediately at ten combined asterisks. Full permissions and examples: packet section 4. No overwhelming-defeat cutoff applies.
 
 The price is one/two/three NEW lasting Xs PLUS an agreed debilitating Condition, actual restrictions, and defined recovery requirements with approximate timing. From lost Function, those tiers restore 25/50/75 percentage points, ending at combined Load nine/seven/five. Remove only supported ordinary Load after including all lasting marks and unrelieved statuses. From ten ordinary levels and no prior Xs, remove two/five/eight and add one/two/three Xs.
 
-Early use improves current Function by the chosen amount, to the destination band's highest combined total. At eight ordinary levels, one new X can leave six ordinary plus one X: Load seven, 50% Function. No result above 100%; lasting marks and unrelieved statuses must fit. Numerical room does not guarantee a supported bargain. Declining adds no punitive Condition. Recovery, a new locus, session breaks, or cosmetic scene changes do not refresh the shared use.
+Early use improves current Function by the chosen amount, to the destination band's highest combined total. Eight ordinary levels with one new X can become six ordinary plus one X: Load seven, 50% Function. Never exceed 100%; lasting marks and unrelieved statuses must fit. Room alone is no guarantee; declining adds no punitive Condition. Recovery, another locus, session breaks, or cosmetic scene changes do not refresh the use.
 
 ## Defeat and Outside Return
 
@@ -96,4 +96,4 @@ All recovery examples assume suitable circumstances after the struggle and no ne
 | Five ordinary Framework levels + two Xs for a pledged warehouse | A supported restoration with Final 63 and roll 40 gives three matching Effects. Two ordinary + two Xs remain (75%). The pledge still needs actual release. |
 | Care starts round 0; new severity at round 3 | Readiness moves to round 8 with no automatic natural worsening. Continuous handoff at 6 leaves two rounds. Failure at 8 releases one natural asterisk; suitable continued care permits another check from 13. |
 
-No universal rest-interruption rule, per-X schedule, or setting-specific healing is supplied. Actual table use must test recovery pacing and rapid outside rescue. Sources: current baseline, Damage and Mortal Danger / Accepted Consequence / Recovery; current terminology; Combat Testing's accepted recovery package, with the October 24 correction. Full paths and decision links are in docs/playtest/README.md.
+Sources: current baseline and terminology, accepted recovery package, and October 27 direct-injury adoption; links in docs/playtest/README.md. No universal rest-interruption rule, per-X schedule, or setting healing is supplied. Actual play must test recovery pacing and rapid outside rescue.

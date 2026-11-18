@@ -1,15 +1,16 @@
 # First Playable LENS Packet
 
-Current table set refreshed 2026-10-26 in **LENS - Playtest Materials**, under
-Jamie's approved assignment. Sources, builders, and the four final PDFs are
-complete. LENS MAIN retains manuscript ownership, rule integration, and final
-cross-document review. The earlier guide is retained below as dated history.
+Current packet and recovery reference refreshed 2026-11-08 in **LENS - Playtest
+Materials**, under Jamie's approved direct-injury correction. The October 26
+v0.4 blank sheet and Mara example remain current and unchanged. LENS MAIN
+retains manuscript ownership, rule integration, and final cross-document
+review. Earlier refresh records are retained below as dated history.
 
 ## Use This Table Set
 
 | Artifact | Current output | Editable source / presentation record |
 | --- | --- | --- |
-| Playable packet | [21-page PDF](../../output/pdf/lens-first-playable-packet-v0.1.pdf) | [Packet source](lens-first-playable-packet-v0.1.md) |
+| Playable packet | [22-page PDF](../../output/pdf/lens-first-playable-packet-v0.1.pdf) | [Packet source](lens-first-playable-packet-v0.1.md) |
 | Recovery reference | [Three-page PDF](../../output/pdf/lens-recovery-reference-v0.1.pdf) | [Recovery source](lens-recovery-reference-v0.1.md) |
 | Current blank sheet | [Eight-page v0.4 PDF](../../output/pdf/lens-character-sheet-v0.4.pdf) | [v0.4 presentation and rehearsal record](lens-character-sheet-v0.4-review.md) |
 | Filled Mara example | [Seven-page v0.4 PDF](../../output/pdf/lens-character-sheet-mara-example-v0.4.pdf) | Same record; staged example, not the scenario's starting state |
@@ -20,8 +21,10 @@ five-item equipment supplement and selected-target procedure, so neither needs
 development chat at the table. The [original equipment card](../tests/lens-equipment-protection-table-card-2026-10-14-v0.1.md)
 remains its accepted source supplement.
 
-For the existing 60-90-minute session, use Mara and Ilen on packet pages 16-17,
-the River Archive scenario on page 18, and the feedback procedure on page 20.
+For the existing 60-90-minute session, use Mara and Ilen on packet pages 17-18,
+the River Archive scenario on page 19, and the feedback procedure on page 21.
+Ordinary damage is on page 5, direct/mixed injury on page 6, consequences and
+return on page 7, and recovery/care on pages 8-9.
 Use actual dice and at most six representative resolution records. Print only
 the sheet modules needed: 01 play, 03 Expression, and 08 Condition/recovery are
 the immediate recording surfaces; training/identity/provisions/development and
@@ -45,14 +48,67 @@ preserves their statuses; it is not a new adoption or final calibration.
 | --- | --- |
 | Damage, separate statuses, overflow, mortal clocks, care, conversion, and recovery | Integrated accepted working procedure; D1 survival/recovery and D2 stabilization remain provisional benchmarks. [Baseline procedure](../system/lens-system-baseline-draft-v0.1.md#damage-and-mortal-danger), [recovery](../system/lens-system-baseline-draft-v0.1.md#recovery), [accepted source package](../tests/lens-emergency-stabilization-d2-test-v0.1.md). |
 | Shared Accepted Consequence and ordinary Wounded timing | Accepted provisional rules; one exchange across loci, lasting Xs PLUS actual debilitating Condition, and cause-matched recovery retained. [Exchange](../system/lens-system-baseline-draft-v0.1.md#one-time-accepted-consequence-exchange). |
-| Overwhelming defeat / direct-X / D5 option | Separate overwhelming-defeat threshold and exchange prohibition removed by the October 24 correction. Direct-X purchases remain unadopted. Optional D5 natural self-stabilization is off in this packet. |
+| Direct injury and mixed damage | Complete procedure provisionally adopted October 27; integrated October 28. Five Effects per placement, fixed placement order, ordinary-overflow-first shared cancellation, and no fallback are included. [Baseline](../system/lens-system-baseline-draft-v0.1.md#direct-injury-and-mixed-damage), [adoption](../tests/lens-direct-wound-purchase-test-v0.1.md#complete-procedure-provisionally-adopted-october-27), [integration summary](../tests/lens-direct-injury-integration-summary-2026-10-27-v0.1.md). Earlier unadopted labels for this bundle are superseded. |
+| Overwhelming defeat / separate candidates / D5 option | Overwhelming-defeat threshold and exchange prohibition removed October 24. Separate called-shot/power-attack candidates remain unadopted; Framework lethality remains deferred. Optional D5 natural self-stabilization is off in this packet. |
 | Selected recipients | Full remaining strength and original-band-ceiling surplus expansion accepted working; count ladder provisional. [Integrated procedure](../system/lens-system-baseline-draft-v0.1.md#selected-target-expressions), [decision record](../tests/lens-selected-target-coverage-test-v0.1.md). |
 | Equipment | Five-item set accepted for provisional table testing; fixture weights, no acquisition prices or universal catalogue. [Accepted card](../tests/lens-equipment-protection-table-card-2026-10-14-v0.1.md). |
 | Scale and spatial scope | Working tenfold Scale 1-50; target-unit Wound flooring settled. Adopted area/distance and ordinary six-second duration references retained. No automatic x1.6 roll bonus. [Scale record](../handoffs/lens-scale-complete-results-2026-10-11-v0.1.md). |
 
-## Refresh Record - 2026-10-26
+## Direct-Injury Refresh - 2026-11-08
 
-The packet now supplies complete incoming-damage, countdown, stabilization,
+The packet adds the complete accepted provisional direct/mixed sequence and
+three worked allocations. Its ordinary-only no-overflow rule now explicitly
+defers to the shared procedure for direct/mixed damage. Recovery instructions
+preserve purchased lasting injuries, distinguish failed purchases from new
+mortal severity, and place any shared exchange after all injury accounting.
+The five-Effect price remains fixed through asterisk placement. This correction
+does not adopt separate combat candidates or restore overwhelming defeat.
+
+The v0.4 sheets and their builder were checked and need no regeneration: their
+allocation space, damage marks, separate statuses, and recovery ledger already
+support the procedure, and neither PDF states the stale direct-X exclusion.
+The [review record](lens-character-sheet-v0.4-review.md) now identifies the later
+adoption. Record ordinary/direct allocations and shared cancellation in the
+existing Expression allocation space; use packet section 4 for the instructions.
+The staged Mara rescue and ordinary shoulder injury remain unchanged.
+
+Changed editable files: this guide, the packet and recovery sources and their
+two builders, and the v0.4 review's status/compatibility note. Only the packet
+and recovery PDFs are regenerated. Clean construction/character/scenario text
+is preserved; no app, character, authority, manuscript, or historical test file
+is changed by this correction.
+
+Completed validation:
+
+- 109 packet arithmetic/example checks and 65 foundation comparisons passed;
+  the recovery builder passed heading, page-count, required-rule, and print-bound
+  checks. The packet-only build left historical sheet generation disabled.
+- The unchanged focused direct-injury diagnostic passed 317,523 assertions
+  across 24,167 bounded cases and 16 worked fixtures. Its output was redirected
+  to this refresh's QA folder; the historical script and result retain their
+  original test-time labels and bytes. This rerun checks arithmetic, not balance.
+- All **25 changed-PDF pages** (22 packet, three recovery) were rendered at
+  120 dpi and visually inspected. Initial page spills were corrected without
+  reducing type size. Final tables, headings, footers, glyphs, and page transitions
+  have no clipping or overlap. The final wording edits affected only packet
+  page 12 and recovery page 3; those were reinspected after a full rerender,
+  with the other render hashes unchanged.
+- Twenty protected files were checked by SHA-256, including the two v0.4 PDFs,
+  older sheet outputs/builders, app-facing requirements, baseline, terminology,
+  adoption/test records, root guidance/next steps, and the pre-existing app-plan
+  edit. The packet's construction, both clean characters, and scenario text
+  (sections 9-12) were also verified unchanged.
+
+Completion evidence and final PDF/render hashes:
+[November 8 QA](../../tmp/pdfs/playtest-direct-injury-refresh-2026-11-08/final-qa.json).
+No source-status conflict or presentation decision remains within this refresh.
+Actual player use, direct-injury balance, lookup speed, and recovery pacing
+remain unverified. The existing River Archive session is the next empirical
+validation; this completion does not open another design or audit lane.
+
+## Retained Refresh Record - 2026-10-26
+
+The October 26 packet supplied then-current incoming-damage, countdown, stabilization,
 conversion, shared exchange, and outside-return instructions. It removes the
 stale claim that the Physical/Mental endpoint is still undefined. Separate
 pages cover equipment/Scale, spatial scope, and selected recipients. Existing
@@ -85,7 +141,7 @@ setting sources, and actual user character records were outside this write lane.
 Existing unrelated workspace edits were preserved. No folders or older drafts
 were removed or restructured.
 
-## Verification and Rebuild
+## Retained Verification - 2026-10-26
 
 Completed checks: 96 packet arithmetic/purchase/example checks and 65 legal
 foundation comparisons; sheet allocation/cap/route/boost/balance checks; all
@@ -102,6 +158,8 @@ page 5; those pages were reinspected after a full rerender, with the other rende
 unchanged. The final PDF hashes and per-page render hashes are in
 [final QA](../../tmp/pdfs/playtest-refresh-2026-10-26/final-qa.json).
 These are artifact and arithmetic checks, not empirical balance or player feedback.
+
+## Rebuild
 
 Using Python with ReportLab, pypdf, and pdfplumber, run from the project root:
 

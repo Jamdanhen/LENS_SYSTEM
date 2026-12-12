@@ -146,6 +146,21 @@ This rule does not authorize broad audits, new tracking documents, cross-project
 propagation, or changes to game rules. Checking sources is the agent's work;
 do not shift it to the user or require the user to reorganize files first.
 
+## Shared Operational Folders And Continuation
+
+For authorized shared work, keep routine staff inputs and outputs easy to find
+in their established formats. Keep notes, sources, validation, maintenance and
+recovery material in private project storage. If dependencies require support
+files beside the package, group them in `_Internal Support - Do Not Edit`.
+Labels provide no privacy. Preserve actual permissions, dependencies and file
+conventions. This guidance grants no permission to reorganize unrelated files,
+change access or contact anyone.
+
+In action mode, when several useful paths exist at a decision, offer separate
+copyable `ADD TO CHAT` blocks, each with one action and its expected output.
+Apply local overrides. Follow the Registry waypoint rule at
+`C:\CRUCIBLE_REGISTRY\PROJECT_WAYPOINT_SYNCHRONIZATION_RULE.MD`.
+
 ## Sparky Delegation - Included-Allocation Helper
 
 For bounded routine work inside an already-approved project lane, consider the
